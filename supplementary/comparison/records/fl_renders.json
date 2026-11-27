@@ -1,0 +1,238 @@
+{
+ "rule": "one normal orientation for the whole sheet: the side most of its cells face toward the scroll axis (the volume's centre; no axis is published for these scrolls)",
+ "sheets": {
+  "PHerc0343": {
+   "mesh": "concat_w047-w048_R5B2_z9500-11000",
+   "credit": "Erwin Nieuwlaar",
+   "source": "https://github.com/Nieuwlaar/pherc343-first-letters",
+   "origin": "https://raw.githubusercontent.com/Nieuwlaar/pherc343-first-letters/main/outputs/concat_w047-w048_R5B2_z9500-11000.tifxyz/",
+   "mesh_sha256": {
+    "x.tif": "8f31c8d7bc79ef79a39677274f0f80cbcc4066b5c92b8aa47e8b938b1f9d1fc4",
+    "y.tif": "7d4161972cb7e90a0d6d8203040c2e515ce6fb29c172091b21facace315545fc",
+    "z.tif": "04feacf27806f6653d85bb10b53068f0c37cecea209dc739a3b8b3b5c4363c65",
+    "meta.json": "76dce1781a09108632d15711bc75f43ad963aeddf22b1426954b160638f87e7e"
+   },
+   "volume": "PHerc0343/volumes/20250521140437-8.640um-1.2m-116keV-masked.zarr",
+   "um": 8.64,
+   "rows_flipped": false,
+   "shown_turned_180": true,
+   "cells": [
+    128,
+    336
+   ],
+   "valid_cells": 27598,
+   "render": {
+    "layers_x_rows_x_cols": [
+     33,
+     2541,
+     6701
+    ],
+    "pitch_um": 8.64,
+    "surface_mm2": 809.0
+   },
+   "normals": {
+    "cells_facing_the_axis": 0.9094,
+    "recto_from_front": 0.8984
+   },
+   "reader_v3_forward_vs_reversed": {
+    "p99_forward": 0.796,
+    "p99_reversed": 0.507,
+    "share_above_0.5_forward": 0.1162,
+    "share_above_0.5_reversed": 0.0109
+   },
+   "per_cell_rule_check": {
+    "flipped_share_of_valid_px": 0.0887,
+    "models": {
+     "D": {
+      "old_vs_new_where_agreeing": 0.995,
+      "old_vs_new_where_flipped": 0.101,
+      "highpass_old_vs_new_where_agreeing": 0.974,
+      "highpass_old_vs_new_where_flipped": 0.195
+     },
+     "RV3": {
+      "old_vs_new_where_agreeing": 0.991,
+      "old_vs_new_where_flipped": 0.52,
+      "highpass_old_vs_new_where_agreeing": 0.956,
+      "highpass_old_vs_new_where_flipped": 0.242,
+      "old_vs_new_reversed_where_flipped": 0.948,
+      "highpass_old_vs_new_reversed_where_flipped": 0.857,
+      "highpass_old_vs_new_reversed_where_agreeing": 0.112,
+      "new_forward_p99_minus_p50": 0.515,
+      "new_reversed_p99_minus_p50": 0.233
+     }
+    }
+   }
+  },
+  "PHerc0306B": {
+   "mesh": "PHerc0306B_20250521133212_w074own_touchup_V5Rc",
+   "credit": "Liam Warner, Nicola Bodill",
+   "source": "https://github.com/SirProdigle/pherc0306b-first-letters",
+   "origin": "https://raw.githubusercontent.com/SirProdigle/pherc0306b-first-letters/main/submission/mesh/PHerc0306B_20250521133212_w074own_touchup_V5Rc/",
+   "mesh_sha256": {
+    "x.tif": "e6f14ec22d3c5cf2b37836cbb9141bae08c55b5bc1f89f4e07c202d424d64c29",
+    "y.tif": "60d0807ee8574cdc39f9710b9866f1c3a3e6f611357cd611e17f8deb39fd1c42",
+    "z.tif": "243d236048a9bb04293bae77473740d479824cc551ed67a355b21199f9bd0596",
+    "meta.json": "6fbf2200e1ac55a6cef7232ee4d9098919dc8185b9204e9ea08017e58f0c1ac1"
+   },
+   "volume": "PHerc0306B/volumes/20250521133212-8.640um-1.2m-116keV-masked.zarr",
+   "um": 8.64,
+   "rows_flipped": true,
+   "shown_turned_180": false,
+   "cells": [
+    245,
+    389
+   ],
+   "valid_cells": 74343,
+   "render": {
+    "layers_x_rows_x_cols": [
+     33,
+     4881,
+     7761
+    ],
+    "pitch_um": 8.64,
+    "surface_mm2": 2203.2
+   },
+   "normals": {
+    "cells_facing_the_axis": 0.9574,
+    "recto_from_front": 0.9521
+   },
+   "reader_v3_forward_vs_reversed": {
+    "p99_forward": 0.731,
+    "p99_reversed": 0.576,
+    "share_above_0.5_forward": 0.0434,
+    "share_above_0.5_reversed": 0.0233
+   }
+  },
+  "PHerc0211_line2": {
+   "mesh": "PHerc0211-crop1711-manual-20261026-1237-legacyuv20-v6-line2",
+   "credit": "Priyank Aranke",
+   "source": "https://github.com/priyankaranke/vesuvius-studio-multiscroll-cpt",
+   "origin": "https://drive.google.com/drive/folders/1bvKolL_TIE3k5Ixi1qlOiAmofQ6r2ocH mesh_PHerc0211-crop1711-manual-20261026-1237-legacyuv20-v6-line2/",
+   "mesh_sha256": {
+    "x.tif": "89cbc380eda421bf9c7db601d6f7d1b9c1f8103d9723b1479c0f6d0e96896fc6",
+    "y.tif": "1646effe9a2883e4057ce6b1265cd8a192c5eed3f7740aadb85d2ff5eca2f500",
+    "z.tif": "a53207bd711403f5eac6b2d9dc3c193268369adbe099a5e77ce12f0b812e62b3",
+    "meta.json": "6da46dcedcad539eda19a6cf98ae7db512b6d1bbc1857bdba11ec7cf64b1ef8e"
+   },
+   "volume": "PHerc0211/volumes/20250821151803-9.362um-1.2m-113keV-masked.zarr",
+   "um": 9.362,
+   "rows_flipped": false,
+   "shown_turned_180": false,
+   "cells": [
+    31,
+    303
+   ],
+   "valid_cells": 7590,
+   "render": {
+    "layers_x_rows_x_cols": [
+     33,
+     601,
+     6041
+    ],
+    "pitch_um": 9.362,
+    "surface_mm2": 251.7
+   },
+   "normals": {
+    "cells_facing_the_axis": 1.0,
+    "recto_from_front": 0.9977
+   },
+   "reader_v3_forward_vs_reversed": {
+    "p99_forward": 0.771,
+    "p99_reversed": 0.694,
+    "share_above_0.5_forward": 0.114,
+    "share_above_0.5_reversed": 0.0729
+   }
+  },
+  "PHerc0846A": {
+   "mesh": "PRIZESHEET_11_19_flatboi",
+   "credit": "Jeff Chen, David Chen",
+   "source": "https://github.com/jeff-j-chen/HercUeNet",
+   "origin": "https://github.com/jeff-j-chen/HercUeNet utils/tifxyz_0846A.tar.enc (openssl aes-256-cbc, passphrase published in its README) -> tifxyz/PRIZESHEET_11_19_flatboi/",
+   "mesh_sha256": {
+    "x.tif": "7e41aaeb8362465e912a4a295a7ca8a04ffec86a894cbb554ec051d75d17ce38",
+    "y.tif": "3876539f01dc8d28bf7fb5b5029e661322591f336cb8fc121e9adc61e020dc0b",
+    "z.tif": "4918a91f21a18a598b04be9c35365e32c00be7fcb3673e498be334df9c656559",
+    "meta.json": "c47a48c95489667df0d874134c70a969592bd762ffcd9206dce97f7107e9c9b0"
+   },
+   "volume": "PHerc0846A/volumes/20250728152254-9.362um-1.2m-113keV-masked.zarr",
+   "um": 9.362,
+   "rows_flipped": false,
+   "shown_turned_180": false,
+   "cells": [
+    105,
+    293
+   ],
+   "valid_cells": 26785,
+   "render": {
+    "layers_x_rows_x_cols": [
+     33,
+     2081,
+     5841
+    ],
+    "pitch_um": 9.362,
+    "surface_mm2": 924.6
+   },
+   "normals": {
+    "cells_facing_the_axis": 0.8543,
+    "recto_from_front": 0.8509
+   },
+   "reader_v3_forward_vs_reversed": {
+    "p99_forward": 0.74,
+    "p99_reversed": 0.614,
+    "share_above_0.5_forward": 0.0854,
+    "share_above_0.5_reversed": 0.0301
+   }
+  },
+  "PHerc0846B": {
+   "mesh": "PHerc0846B-s20mm-b03-g08-t2-01-grow20261020153902-grow20261021205750",
+   "credit": "Brian Koenders",
+   "source": "https://github.com/brkzak/Pherc0846B_submission",
+   "origin": "https://raw.githubusercontent.com/brkzak/Pherc0846B_submission/main/input/PHerc0846B-s20mm-b03-g08-t2-01-grow20261020153902-grow20261021205750/",
+   "mesh_sha256": {
+    "x.tif": "60a283da94459775a4d600913beb2504c76db3b6df121f48a510698cc0eaae8d",
+    "y.tif": "79ae0a751d2bdc2aec49fcd02c3c1bce9e525e8dbe9d26dd9c749c4955650e8e",
+    "z.tif": "5f007c3d081c6f63c868e33c90baa9171560382c0fe44675f428d6da1034bbd2",
+    "meta.json": "cd95c951515a09db1785fb97d1335b6ee43ab28c21fd6c993db25ce763fc6f20"
+   },
+   "volume": "PHerc0846B/volumes/20250804142305-9.362um-1.2m-113keV-masked.zarr",
+   "um": 9.362,
+   "rows_flipped": false,
+   "shown_turned_180": false,
+   "cells": [
+    316,
+    316
+   ],
+   "valid_cells": 56167,
+   "render": {
+    "layers_x_rows_x_cols": [
+     33,
+     6301,
+     6301
+    ],
+    "pitch_um": 9.362,
+    "surface_mm2": 1947.0
+   },
+   "normals": {
+    "cells_facing_the_axis": 0.7878,
+    "recto_from_front": 0.7869
+   },
+   "reader_v3_forward_vs_reversed": {
+    "p99_forward": 0.783,
+    "p99_reversed": 0.53,
+    "share_above_0.5_forward": 0.0949,
+    "share_above_0.5_reversed": 0.0127
+   },
+   "per_cell_rule_check": {
+    "flipped_share_of_valid_px": 0.2102,
+    "models": {
+     "D": {
+      "old_vs_new_where_agreeing": 0.999,
+      "old_vs_new_where_flipped": 0.806,
+      "highpass_old_vs_new_where_agreeing": 0.998,
+      "highpass_old_vs_new_where_flipped": 0.156
+     }
+    }
+   }
+  }
+ }
+}

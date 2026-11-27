@@ -1,0 +1,49 @@
+mean over items: AUC | ink found at FPR 0.5 % | labelled ink >= 0.6 | labelled no-ink >= 0.6
+  A   base     AUC 0.906 | found 0.341 | ink>=0.6 0.62 | no-ink>=0.6 0.052  (n 7) 
+  A   k050     AUC 0.885 | found 0.276 | ink>=0.6 0.59 | no-ink>=0.6 0.060  (n 7) reference (real neighbour moved in)
+  A   k025     AUC 0.845 | found 0.211 | ink>=0.6 0.47 | no-ink>=0.6 0.059  (n 7) reference (real neighbour moved in)
+  A   k000     AUC 0.776 | found 0.156 | ink>=0.6 0.36 | no-ink>=0.6 0.049  (n 7) reference (real neighbour moved in)
+  A   contact  AUC 0.730 | found 0.113 | ink>=0.6 0.28 | no-ink>=0.6 0.044  (n 7) augmented
+  A   packed   AUC 0.749 | found 0.156 | ink>=0.6 0.26 | no-ink>=0.6 0.035  (n 7) augmented
+  A   near     AUC 0.719 | found 0.129 | ink>=0.6 0.29 | no-ink>=0.6 0.041  (n 7) augmented
+  A   default  AUC 0.760 | found 0.180 | ink>=0.6 0.28 | no-ink>=0.6 0.038  (n 7) augmented
+  A   back     AUC 0.889 | found 0.335 | ink>=0.6 0.55 | no-ink>=0.6 0.042  (n 7) augmented
+  A   both     AUC 0.747 | found 0.206 | ink>=0.6 0.30 | no-ink>=0.6 0.032  (n 7) augmented
+  A   flatten  AUC 0.893 | found 0.289 | ink>=0.6 0.56 | no-ink>=0.6 0.047  (n 7) augmented
+  A   oblique15 AUC 0.897 | found 0.363 | ink>=0.6 0.61 | no-ink>=0.6 0.055  (n 7) augmented
+  A   oblique25w AUC 0.881 | found 0.351 | ink>=0.6 0.58 | no-ink>=0.6 0.048  (n 7) augmented
+  A   quality  AUC 0.905 | found 0.344 | ink>=0.6 0.63 | no-ink>=0.6 0.057  (n 7) augmented
+  C   base     AUC 0.908 | found 0.381 | ink>=0.6 0.67 | no-ink>=0.6 0.062  (n 7) 
+  C   k050     AUC 0.897 | found 0.336 | ink>=0.6 0.61 | no-ink>=0.6 0.062  (n 7) reference (real neighbour moved in)
+  C   k025     AUC 0.877 | found 0.301 | ink>=0.6 0.55 | no-ink>=0.6 0.054  (n 7) reference (real neighbour moved in)
+  C   k000     AUC 0.790 | found 0.200 | ink>=0.6 0.42 | no-ink>=0.6 0.060  (n 7) reference (real neighbour moved in)
+  C   contact  AUC 0.703 | found 0.092 | ink>=0.6 0.28 | no-ink>=0.6 0.059  (n 7) augmented
+  C   packed   AUC 0.750 | found 0.132 | ink>=0.6 0.31 | no-ink>=0.6 0.056  (n 7) augmented
+  C   near     AUC 0.712 | found 0.088 | ink>=0.6 0.29 | no-ink>=0.6 0.059  (n 7) augmented
+  C   default  AUC 0.747 | found 0.157 | ink>=0.6 0.30 | no-ink>=0.6 0.054  (n 7) augmented
+  C   back     AUC 0.904 | found 0.342 | ink>=0.6 0.62 | no-ink>=0.6 0.048  (n 7) augmented
+  C   both     AUC 0.737 | found 0.190 | ink>=0.6 0.29 | no-ink>=0.6 0.032  (n 7) augmented
+  C   flatten  AUC 0.897 | found 0.327 | ink>=0.6 0.62 | no-ink>=0.6 0.068  (n 7) augmented
+  C   oblique15 AUC 0.904 | found 0.382 | ink>=0.6 0.66 | no-ink>=0.6 0.055  (n 7) augmented
+  C   oblique25w AUC 0.888 | found 0.358 | ink>=0.6 0.61 | no-ink>=0.6 0.047  (n 7) augmented
+  C   quality  AUC 0.903 | found 0.383 | ink>=0.6 0.66 | no-ink>=0.6 0.058  (n 7) augmented
+  D   base     AUC 0.904 | found 0.356 | ink>=0.6 0.60 | no-ink>=0.6 0.047  (n 7) 
+  D   k050     AUC 0.878 | found 0.336 | ink>=0.6 0.49 | no-ink>=0.6 0.024  (n 7) reference (real neighbour moved in)
+  D   k025     AUC 0.835 | found 0.292 | ink>=0.6 0.39 | no-ink>=0.6 0.022  (n 7) reference (real neighbour moved in)
+  D   k000     AUC 0.783 | found 0.243 | ink>=0.6 0.34 | no-ink>=0.6 0.026  (n 7) reference (real neighbour moved in)
+  D   contact  AUC 0.718 | found 0.083 | ink>=0.6 0.24 | no-ink>=0.6 0.048  (n 7) augmented
+  D   packed   AUC 0.690 | found 0.113 | ink>=0.6 0.27 | no-ink>=0.6 0.047  (n 7) augmented
+  D   near     AUC 0.728 | found 0.110 | ink>=0.6 0.26 | no-ink>=0.6 0.041  (n 7) augmented
+  D   default  AUC 0.724 | found 0.151 | ink>=0.6 0.27 | no-ink>=0.6 0.042  (n 7) augmented
+  D   back     AUC 0.882 | found 0.343 | ink>=0.6 0.51 | no-ink>=0.6 0.033  (n 7) augmented
+  D   both     AUC 0.736 | found 0.184 | ink>=0.6 0.26 | no-ink>=0.6 0.035  (n 7) augmented
+  D   flatten  AUC 0.895 | found 0.327 | ink>=0.6 0.54 | no-ink>=0.6 0.040  (n 7) augmented
+  D   oblique15 AUC 0.903 | found 0.354 | ink>=0.6 0.58 | no-ink>=0.6 0.047  (n 7) augmented
+  D   oblique25w AUC 0.895 | found 0.350 | ink>=0.6 0.57 | no-ink>=0.6 0.048  (n 7) augmented
+  D   quality  AUC 0.905 | found 0.361 | ink>=0.6 0.60 | no-ink>=0.6 0.044  (n 7) augmented
+  A   scale080 AUC 0.844 | found 0.265 | ink>=0.6 0.56 | no-ink>=0.6 0.064  (n 7) augmented
+  A   scale125 AUC 0.890 | found 0.299 | ink>=0.6 0.55 | no-ink>=0.6 0.041  (n 7) augmented
+  C   scale080 AUC 0.868 | found 0.293 | ink>=0.6 0.59 | no-ink>=0.6 0.079  (n 7) augmented
+  C   scale125 AUC 0.893 | found 0.321 | ink>=0.6 0.60 | no-ink>=0.6 0.051  (n 7) augmented
+  D   scale080 AUC 0.847 | found 0.331 | ink>=0.6 0.48 | no-ink>=0.6 0.033  (n 7) augmented
+  D   scale125 AUC 0.895 | found 0.365 | ink>=0.6 0.61 | no-ink>=0.6 0.059  (n 7) augmented

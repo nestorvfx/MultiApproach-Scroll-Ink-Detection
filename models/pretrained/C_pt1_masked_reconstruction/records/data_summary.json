@@ -1,0 +1,212 @@
+{
+ "patches": 63389,
+ "volumes": 41,
+ "crop_origins": 5552216,
+ "per_volume": {
+  "PHerc0009B_20260319104112": {
+   "patches": 1091,
+   "crop_origins": 55583,
+   "share": 0.01
+  },
+  "PHerc0125_20250821151825": {
+   "patches": 1886,
+   "crop_origins": 159908,
+   "share": 0.0288
+  },
+  "PHerc0139_20250728140407": {
+   "patches": 1339,
+   "crop_origins": 100497,
+   "share": 0.0181
+  },
+  "PHerc0175A_20250521115057": {
+   "patches": 1945,
+   "crop_origins": 207906,
+   "share": 0.0374
+  },
+  "PHerc0175B_20250521125822": {
+   "patches": 2043,
+   "crop_origins": 206301,
+   "share": 0.0372
+  },
+  "PHerc0191_20250821151635": {
+   "patches": 2007,
+   "crop_origins": 160566,
+   "share": 0.0289
+  },
+  "PHerc0211_20250821151803": {
+   "patches": 1941,
+   "crop_origins": 160704,
+   "share": 0.0289
+  },
+  "PHerc0257_20250821151750": {
+   "patches": 1913,
+   "crop_origins": 172470,
+   "share": 0.0311
+  },
+  "PHerc0268_20251110183117": {
+   "patches": 2021,
+   "crop_origins": 214333,
+   "share": 0.0386
+  },
+  "PHerc0306B_20250521133212": {
+   "patches": 2009,
+   "crop_origins": 206976,
+   "share": 0.0373
+  },
+  "PHerc0332_20251211183505": {
+   "patches": 1321,
+   "crop_origins": 89709,
+   "share": 0.0162
+  },
+  "PHerc0343P_20260304131111": {
+   "patches": 121,
+   "crop_origins": 8176,
+   "share": 0.0015
+  },
+  "PHerc0343_20250521140437": {
+   "patches": 1999,
+   "crop_origins": 206046,
+   "share": 0.0371
+  },
+  "PHerc0358_20250821151737": {
+   "patches": 2048,
+   "crop_origins": 157613,
+   "share": 0.0284
+  },
+  "PHerc0483A_20250521140913": {
+   "patches": 1931,
+   "crop_origins": 212182,
+   "share": 0.0382
+  },
+  "PHerc0483B_20251124083638": {
+   "patches": 1955,
+   "crop_origins": 212791,
+   "share": 0.0383
+  },
+  "PHerc0490A_20250521151210": {
+   "patches": 1958,
+   "crop_origins": 231428,
+   "share": 0.0417
+  },
+  "PHerc0490B_20250521151215": {
+   "patches": 1978,
+   "crop_origins": 212804,
+   "share": 0.0383
+  },
+  "PHerc0500P2_20250526151718": {
+   "patches": 270,
+   "crop_origins": 15802,
+   "share": 0.0028
+  },
+  "PHerc0500P2_20250820143440": {
+   "patches": 288,
+   "crop_origins": 18474,
+   "share": 0.0033
+  },
+  "PHerc0800_20250521135224": {
+   "patches": 1993,
+   "crop_origins": 204722,
+   "share": 0.0369
+  },
+  "PHerc0813_20250821151723": {
+   "patches": 1961,
+   "crop_origins": 165578,
+   "share": 0.0298
+  },
+  "PHerc0814_20250804134230": {
+   "patches": 1322,
+   "crop_origins": 114606,
+   "share": 0.0206
+  },
+  "PHerc0814_20260309142202": {
+   "patches": 1342,
+   "crop_origins": 101999,
+   "share": 0.0184
+  },
+  "PHerc0826_20250821151701": {
+   "patches": 2083,
+   "crop_origins": 143818,
+   "share": 0.0259
+  },
+  "PHerc0841_20250821151531": {
+   "patches": 1281,
+   "crop_origins": 104653,
+   "share": 0.0188
+  },
+  "PHerc0841_20260319124803": {
+   "patches": 1315,
+   "crop_origins": 96277,
+   "share": 0.0173
+  },
+  "PHerc0846A_20250728152254": {
+   "patches": 1967,
+   "crop_origins": 160314,
+   "share": 0.0289
+  },
+  "PHerc0846A_20260319102732": {
+   "patches": 1329,
+   "crop_origins": 102063,
+   "share": 0.0184
+  },
+  "PHerc0846B_20250804142305": {
+   "patches": 1954,
+   "crop_origins": 166850,
+   "share": 0.0301
+  },
+  "PHerc1203_20250820131727": {
+   "patches": 1954,
+   "crop_origins": 168904,
+   "share": 0.0304
+  },
+  "PHerc1203_20260319130212": {
+   "patches": 1316,
+   "crop_origins": 107039,
+   "share": 0.0193
+  },
+  "PHerc1218_20250521120456": {
+   "patches": 1942,
+   "crop_origins": 218463,
+   "share": 0.0393
+  },
+  "PHerc1299_20260309130042": {
+   "patches": 1463,
+   "crop_origins": 78848,
+   "share": 0.0142
+  },
+  "PHerc1447_20250521151220": {
+   "patches": 1343,
+   "crop_origins": 132728,
+   "share": 0.0239
+  },
+  "PHerc1451_20260319101107": {
+   "patches": 1319,
+   "crop_origins": 97844,
+   "share": 0.0176
+  },
+  "PHerc1545_20250821151648": {
+   "patches": 1925,
+   "crop_origins": 160950,
+   "share": 0.029
+  },
+  "PHercMAN5_20260311104824": {
+   "patches": 660,
+   "crop_origins": 32226,
+   "share": 0.0058
+  },
+  "PHercMANB_20260323091048": {
+   "patches": 1480,
+   "crop_origins": 95632,
+   "share": 0.0172
+  },
+  "PHercMANBp_20251216152116": {
+   "patches": 14,
+   "crop_origins": 781,
+   "share": 0.0001
+  },
+  "PHercParis4_20260411134726": {
+   "patches": 1362,
+   "crop_origins": 87652,
+   "share": 0.0158
+  }
+ }
+}

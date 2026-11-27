@@ -1,0 +1,26 @@
+[
+ {
+  "part": "test_block_pherc0139-w016-c936",
+  "shape": [
+   28,
+   1007,
+   2460
+  ],
+  "valid_px": 2477099,
+  "scored_px": 188397,
+  "scored_without_papyrus_here": 0,
+  "seconds": 26
+ },
+ {
+  "part": "test_block_pherc0814-46527-c936",
+  "shape": [
+   28,
+   783,
+   1088
+  ],
+  "valid_px": 589385,
+  "scored_px": 165567,
+  "scored_without_papyrus_here": 4102,
+  "seconds": 6
+ }
+]

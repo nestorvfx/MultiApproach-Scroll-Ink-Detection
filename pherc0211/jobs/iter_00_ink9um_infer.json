@@ -1,0 +1,105 @@
+{
+ "models": [
+  {
+   "id": "ink9um",
+   "path": "$INK_MODELS/ink9um_all1-w256/A_ckpt_035000.pth",
+   "views": [
+    "base",
+    "rot180"
+   ],
+   "directions": [
+    "f",
+    "r"
+   ],
+   "stored": true
+  },
+  {
+   "id": "B",
+   "path": "$INK_MODELS/ink9um_all1-p128/ckpt_035000.pth",
+   "views": [
+    "base",
+    "rot180"
+   ],
+   "directions": [
+    "f",
+    "r"
+   ],
+   "stored": true
+  },
+  {
+   "id": "C",
+   "path": "$INK_MODELS/ink9um_all1-w256-pt1/C_pt1_avg_20k-30k.pth",
+   "views": [
+    "rot180",
+    "flipy"
+   ],
+   "directions": [
+    "f",
+    "r"
+   ],
+   "stored": true
+  },
+  {
+   "id": "D",
+   "path": "$INK_MODELS/ink9um_all1-r3d50/D_greedy_5k-20k-25k.pth",
+   "views": [
+    "base",
+    "rs1.25_0.8",
+    "rot180"
+   ],
+   "directions": [
+    "f",
+    "r"
+   ],
+   "stored": true,
+   "arch": "r3d50"
+  },
+  {
+   "id": "D1",
+   "path": "$INK_MODELS/ink9um_all1-r3d50-geom/d1_avg_20k-25k.pth",
+   "views": [
+    "base",
+    "rot90",
+    "rot180",
+    "rot270",
+    "flipx",
+    "flipy",
+    "transpose",
+    "transverse",
+    "xy0.8",
+    "xy0.9",
+    "xy1.15",
+    "xy1.3",
+    "rs1.25_0.8",
+    "rs0.85_1",
+    "rs1.15_1",
+    "dz-2",
+    "dz-1",
+    "dz1",
+    "dz2",
+    "blur0.8"
+   ],
+   "directions": [
+    "f",
+    "r"
+   ],
+   "stored": true,
+   "arch": "r3d50"
+  }
+ ],
+ "renders": [
+  {
+   "id": "site3s1_QX58",
+   "dir": "ink_detection_iteration/data/renders/PHerc0211/PHerc0211_20250821151803_site3_sheet1_QX58",
+   "surface_layer": 16,
+   "out": "ink_detection_iteration/iterations/Custom/PHerc0211/history/iter_00/_sheets/PHerc0211_20250821151803_site3_sheet1_QX58/ink9um_views"
+  },
+  {
+   "id": "site1s2_sel_v3final",
+   "dir": "ink_detection_iteration/data/renders/PHerc0211/PHerc0211_20250821151803_site1_sheet2_sel_v3final",
+   "surface_layer": 16,
+   "out": "ink_detection_iteration/iterations/Custom/PHerc0211/history/iter_00/_sheets/PHerc0211_20250821151803_site1_sheet2_sel_v3final/ink9um_views"
+  }
+ ],
+ "batch_size": 64
+}

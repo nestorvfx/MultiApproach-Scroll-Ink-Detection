@@ -1,0 +1,28 @@
+{
+ "model": "D",
+ "checkpoint": "ink_detection_iteration/runs/PHerc0211/iter_01_D_w4_tta00v2r2_ink9um/run/ckpt_000500.pth",
+ "checkpoint_run": "iter_01_D_w4_tta00v2r2_ink9um/run/ckpt_000500.pth",
+ "checkpoint_mtime": 1795852923,
+ "checkpoint_bytes": 1333924437,
+ "views": [
+  "base",
+  "rs1.25_0.8",
+  "rot180"
+ ],
+ "directions": [
+  "f",
+  "r"
+ ],
+ "soup_of": null,
+ "window_px": 256,
+ "layers": 17,
+ "maps": [
+  "base",
+  "base|r",
+  "rot180",
+  "rot180|r",
+  "rs1.25_0.8",
+  "rs1.25_0.8|r"
+ ],
+ "seconds_render_all_models": 50.0
+}

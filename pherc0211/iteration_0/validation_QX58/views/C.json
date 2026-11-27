@@ -1,0 +1,24 @@
+{
+ "model": "C",
+ "checkpoint": "$INK_MODELS/ink9um_all1-w256-pt1/C_pt1_avg_20k-30k.pth",
+ "checkpoint_name": "C_pt1_avg_20k-30k.pth",
+ "checkpoint_bytes": 191638763,
+ "views": [
+  "rot180",
+  "flipy"
+ ],
+ "directions": [
+  "f",
+  "r"
+ ],
+ "soup_of": null,
+ "window_px": 256,
+ "layers": 17,
+ "maps": [
+  "flipy",
+  "flipy|r",
+  "rot180",
+  "rot180|r"
+ ],
+ "seconds_render_all_models": 779.7
+}

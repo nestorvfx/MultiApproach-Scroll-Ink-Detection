@@ -1,0 +1,12 @@
+{
+ "iteration": 0,
+ "sheet": "PHerc0211_20250821151803_site1_sheet2_sel_v3final",
+ "model": "A (ink9um_all1-w256)",
+ "checkpoint": "$INK_MODELS/ink9um_all1-w256/A_ckpt_035000.pth",
+ "display": "the model's probability p shown as (p - 0.25) / 0.5: black at 0.25 and below (the no-ink target of the 9 \u00b5m recipe, label smoothing 0.5), white at 0.75 and above (the ink target), mid-gray at 0.5; the same scale in every iteration",
+ "split": "training",
+ "rows": null,
+ "masked": false,
+ "mean_prob": 0.3508281409740448,
+ "share_above_0.5": 0.12729889087240673
+}

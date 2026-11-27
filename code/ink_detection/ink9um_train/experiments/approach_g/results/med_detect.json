@@ -1,0 +1,292 @@
+{
+ "MED100": {
+  "mean": 0.3883,
+  "se": 0.0311,
+  "vs_D": {
+   "diff": 0.0088,
+   "se": 0.0133
+  },
+  "vs_A20D20": {
+   "diff": 0.0031,
+   "se": 0.0088
+  },
+  "vs_E": {
+   "diff": 0.0219,
+   "se": 0.0089
+  },
+  "auc": 0.9295,
+  "ap": 0.8371,
+  "false_ink_by_strokes": 0.00094,
+  "per_item": {
+   "test_frag6": 0.3498,
+   "test_region_pherc0139-w016": 0.3013,
+   "test_region_pherc0814-46527": 0.3815,
+   "test_region_pherc1667-w029": 0.2179,
+   "test_block_pherc0139-w016-c936": 0.2981,
+   "test_block_pherc0814-46527-c936": 0.3945,
+   "sent_w02_fine": 0.6643,
+   "sent_w02_dls": 0.4992
+  }
+ },
+ "P5k4": {
+  "mean": 0.3668,
+  "se": 0.0312,
+  "vs_D": {
+   "diff": -0.0127,
+   "se": 0.0136
+  },
+  "vs_A20D20": {
+   "diff": -0.0184,
+   "se": 0.0075
+  },
+  "vs_E": {
+   "diff": 0.0004,
+   "se": 0.0072
+  },
+  "auc": 0.922,
+  "ap": 0.8235,
+  "false_ink_by_strokes": 0.00099,
+  "per_item": {
+   "test_frag6": 0.3341,
+   "test_region_pherc0139-w016": 0.2545,
+   "test_region_pherc0814-46527": 0.3966,
+   "test_region_pherc1667-w029": 0.1866,
+   "test_block_pherc0139-w016-c936": 0.2566,
+   "test_block_pherc0814-46527-c936": 0.4035,
+   "sent_w02_fine": 0.6369,
+   "sent_w02_dls": 0.4659
+  }
+ },
+ "mean5": {
+  "mean": 0.38,
+  "se": 0.0312,
+  "vs_D": {
+   "diff": 0.0005,
+   "se": 0.0142
+  },
+  "vs_A20D20": {
+   "diff": -0.0052,
+   "se": 0.0102
+  },
+  "vs_E": {
+   "diff": 0.0136,
+   "se": 0.0107
+  },
+  "auc": 0.928,
+  "ap": 0.836,
+  "false_ink_by_strokes": 0.00095,
+  "per_item": {
+   "test_frag6": 0.3444,
+   "test_region_pherc0139-w016": 0.2613,
+   "test_region_pherc0814-46527": 0.4173,
+   "test_region_pherc1667-w029": 0.1928,
+   "test_block_pherc0139-w016-c936": 0.3111,
+   "test_block_pherc0814-46527-c936": 0.3944,
+   "sent_w02_fine": 0.6454,
+   "sent_w02_dls": 0.4736
+  }
+ },
+ "A20D20": {
+  "mean": 0.3853,
+  "se": 0.0316,
+  "vs_D": {
+   "diff": 0.0057,
+   "se": 0.0106
+  },
+  "vs_A20D20": {
+   "diff": 0.0,
+   "se": 0.0
+  },
+  "vs_E": {
+   "diff": 0.0188,
+   "se": 0.0086
+  },
+  "auc": 0.9231,
+  "ap": 0.8225,
+  "false_ink_by_strokes": 0.00063,
+  "per_item": {
+   "test_frag6": 0.3387,
+   "test_region_pherc0139-w016": 0.2914,
+   "test_region_pherc0814-46527": 0.4468,
+   "test_region_pherc1667-w029": 0.1895,
+   "test_block_pherc0139-w016-c936": 0.259,
+   "test_block_pherc0814-46527-c936": 0.4113,
+   "sent_w02_fine": 0.6535,
+   "sent_w02_dls": 0.4919
+  }
+ },
+ "D": {
+  "mean": 0.3795,
+  "se": 0.0329,
+  "vs_D": {
+   "diff": 0.0,
+   "se": 0.0
+  },
+  "vs_A20D20": {
+   "diff": -0.0057,
+   "se": 0.0106
+  },
+  "vs_E": {
+   "diff": 0.0131,
+   "se": 0.0142
+  },
+  "auc": 0.8947,
+  "ap": 0.7812,
+  "false_ink_by_strokes": 0.00089,
+  "per_item": {
+   "test_frag6": 0.2642,
+   "test_region_pherc0139-w016": 0.3125,
+   "test_region_pherc0814-46527": 0.4511,
+   "test_region_pherc1667-w029": 0.1749,
+   "test_block_pherc0139-w016-c936": 0.2671,
+   "test_block_pherc0814-46527-c936": 0.4317,
+   "sent_w02_fine": 0.6279,
+   "sent_w02_dls": 0.5069
+  }
+ },
+ "E": {
+  "mean": 0.3665,
+  "se": 0.0305,
+  "vs_D": {
+   "diff": -0.0131,
+   "se": 0.0142
+  },
+  "vs_A20D20": {
+   "diff": -0.0188,
+   "se": 0.0086
+  },
+  "vs_E": {
+   "diff": 0.0,
+   "se": 0.0
+  },
+  "auc": 0.92,
+  "ap": 0.8214,
+  "false_ink_by_strokes": 0.00113,
+  "per_item": {
+   "test_frag6": 0.3544,
+   "test_region_pherc0139-w016": 0.2531,
+   "test_region_pherc0814-46527": 0.399,
+   "test_region_pherc1667-w029": 0.1738,
+   "test_block_pherc0139-w016-c936": 0.2318,
+   "test_block_pherc0814-46527-c936": 0.4235,
+   "sent_w02_fine": 0.6367,
+   "sent_w02_dls": 0.4594
+  }
+ },
+ "ED1": {
+  "mean": 0.3721,
+  "se": 0.0307,
+  "vs_D": {
+   "diff": -0.0074,
+   "se": 0.0147
+  },
+  "vs_A20D20": {
+   "diff": -0.0131,
+   "se": 0.0099
+  },
+  "vs_E": {
+   "diff": 0.0057,
+   "se": 0.008
+  },
+  "auc": 0.9276,
+  "ap": 0.8334,
+  "false_ink_by_strokes": 0.00109,
+  "per_item": {
+   "test_frag6": 0.3477,
+   "test_region_pherc0139-w016": 0.2386,
+   "test_region_pherc0814-46527": 0.3999,
+   "test_region_pherc1667-w029": 0.1965,
+   "test_block_pherc0139-w016-c936": 0.2525,
+   "test_block_pherc0814-46527-c936": 0.4137,
+   "sent_w02_fine": 0.6481,
+   "sent_w02_dls": 0.48
+  }
+ },
+ "MEDP5": {
+  "mean": 0.3742,
+  "se": 0.0314,
+  "vs_D": {
+   "diff": -0.0053,
+   "se": 0.0143
+  },
+  "vs_A20D20": {
+   "diff": -0.011,
+   "se": 0.0103
+  },
+  "vs_E": {
+   "diff": 0.0078,
+   "se": 0.0093
+  },
+  "auc": 0.9267,
+  "ap": 0.8294,
+  "false_ink_by_strokes": 0.00121,
+  "per_item": {
+   "test_frag6": 0.3532,
+   "test_region_pherc0139-w016": 0.3045,
+   "test_region_pherc0814-46527": 0.3289,
+   "test_region_pherc1667-w029": 0.2267,
+   "test_block_pherc0139-w016-c936": 0.2451,
+   "test_block_pherc0814-46527-c936": 0.3961,
+   "sent_w02_fine": 0.657,
+   "sent_w02_dls": 0.4823
+  }
+ },
+ "MEDP4": {
+  "mean": 0.3579,
+  "se": 0.0309,
+  "vs_D": {
+   "diff": -0.0217,
+   "se": 0.0159
+  },
+  "vs_A20D20": {
+   "diff": -0.0274,
+   "se": 0.0112
+  },
+  "vs_E": {
+   "diff": -0.0086,
+   "se": 0.0067
+  },
+  "auc": 0.92,
+  "ap": 0.8213,
+  "false_ink_by_strokes": 0.00121,
+  "per_item": {
+   "test_frag6": 0.3596,
+   "test_region_pherc0139-w016": 0.2612,
+   "test_region_pherc0814-46527": 0.3099,
+   "test_region_pherc1667-w029": 0.1852,
+   "test_block_pherc0139-w016-c936": 0.2198,
+   "test_block_pherc0814-46527-c936": 0.4135,
+   "sent_w02_fine": 0.6425,
+   "sent_w02_dls": 0.4711
+  }
+ },
+ "MED40": {
+  "mean": 0.3904,
+  "se": 0.0331,
+  "vs_D": {
+   "diff": 0.0109,
+   "se": 0.01
+  },
+  "vs_A20D20": {
+   "diff": 0.0052,
+   "se": 0.0053
+  },
+  "vs_E": {
+   "diff": 0.024,
+   "se": 0.0103
+  },
+  "auc": 0.9226,
+  "ap": 0.82,
+  "false_ink_by_strokes": 0.0012,
+  "per_item": {
+   "test_frag6": 0.3524,
+   "test_region_pherc0139-w016": 0.3014,
+   "test_region_pherc0814-46527": 0.442,
+   "test_region_pherc1667-w029": 0.1827,
+   "test_block_pherc0139-w016-c936": 0.2572,
+   "test_block_pherc0814-46527-c936": 0.4111,
+   "sent_w02_fine": 0.6581,
+   "sent_w02_dls": 0.5186
+  }
+ }
+}

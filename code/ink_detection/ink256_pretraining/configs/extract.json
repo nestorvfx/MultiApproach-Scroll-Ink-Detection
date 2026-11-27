@@ -1,0 +1,30 @@
+{
+ "_about": "Extraction settings (src/ink256_pretrain/extract.py). area_per_volume_cm2: the per-volume budget (x volume weight), docs/METHOD.md \u00a72.",
+ "area_per_volume_cm2": 450,
+ "layers": 21,
+ "window": 256,
+ "origin_stride": 32,
+ "origin_min_frac": 0.85,
+ "previews_per_volume": 3,
+ "plan": {
+  "site_dz_mm": 6.0,
+  "shell_dr_mm": 4.0,
+  "arc_mm": 8.0,
+  "z_margin_mm": 5.0,
+  "r_min_frac": 0.25,
+  "min_material": 0.15,
+  "box_mm": 6.0,
+  "half_depth_mm": 2.0,
+  "layer_spacing_um": 130.0,
+  "z_strata": 4,
+  "seed": 0
+ },
+ "fit": {
+  "box_mm": 6.0,
+  "half_depth_mm": 2.0
+ },
+ "texture_min_std": 5.0,
+ "max_consecutive_failures": 25,
+ "min_free_disk_gb": 20,
+ "http_workers": 128
+}

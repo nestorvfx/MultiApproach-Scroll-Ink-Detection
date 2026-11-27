@@ -1,0 +1,8 @@
+# Approach E as the pipeline reads it (config/iteration.yaml, references). Values as delivered.
+id: E
+label: "E"
+title: "E: mean of A, B, C, D (as stored)"
+combine: [ink9um, B, C, D]         # each one's probability: the mean of its forward views (decoy: of its reversed ones)
+views: [mean]
+directions: [f, r]
+certain: {smooth_mm: 0.05, almost_certain: 0.70, likely: 0.60, no_ink: 0.30, no_ink_radius_mm: 0.27}

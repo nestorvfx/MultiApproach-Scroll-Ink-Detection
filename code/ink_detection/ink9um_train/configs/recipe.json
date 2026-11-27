@@ -1,0 +1,17 @@
+{
+  "_comment": "Overrides of the official recipe (villa vesuvius/src/vesuvius/ink_detection/configs/aligned21_hybrid_3d2d.json at the pinned commit). Everything not listed here is the official value. config.py writes the full training JSON per run.",
+  "_num_iterations": "78,125 x 64/48: the official corpus gets the samples the official run gave it (48 of every 64), the added data come on top",
+  "num_iterations": 104167,
+  "_dataloader_workers": "16 workers (~1.1 CPU each) feed ~4.5 steps/s on an RTX 4090, below what the GPU takes (~6); 32 keep it busy",
+  "dataloader_workers": 32,
+  "target_batch_counts": {
+    "0139": 22,
+    "1667": 16,
+    "Paris4": 8,
+    "0814": 2,
+    "fragments": 8,
+    "0841": 4,
+    "0009B": 2,
+    "0500P2": 2
+  }
+}

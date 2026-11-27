@@ -1,0 +1,1149 @@
+{
+ "written": "2026-10-02T04:44:21Z",
+ "run": "all1-p128",
+ "layout": "all1",
+ "official_recipe": "/workspace/vesuvius/ink_detection/ink9um_train/third_party/villa/vesuvius/src/vesuvius/ink_detection/configs/aligned21_hybrid_3d2d.json",
+ "villa_commit": "542c6deac11a14986c471fdea97525aa030ef075",
+ "augmentation": "curated_v2_gpu",
+ "quotas": {
+  "0139": 20,
+  "1667": 14,
+  "Paris4": 7,
+  "0814": 2,
+  "fragments": 6,
+  "0841": 5,
+  "0009B": 6,
+  "0500P2": 4
+ },
+ "num_iterations": 104167,
+ "patch_size": [
+  17,
+  128,
+  128
+ ],
+ "batch_size": 64,
+ "grad_acc_steps": 1,
+ "effective_batch": 64,
+ "torch_compile": true,
+ "stop_at": 60000,
+ "save_every": 5000,
+ "overrides": {
+  "checkpoint": "/workspace/ink9um_all1/runs/all1-p128/ckpt_040000.pth"
+ },
+ "expected_patches_per_batch": {
+  "coarse_8p64_level0": 3.0,
+  "coarse_9p362_level0": 7.44,
+  "coarse_9p366_level0": 2.5,
+  "dls_7p91_level0": 8.17,
+  "fragment_3p24_resampled_9p6": 6.0,
+  "native_9p362_level0": 5.56,
+  "public_2p215_level2_zmean4": 2.0,
+  "public_2p401_level2_zmean4": 3.0,
+  "public_2p403_level2_zmean4": 2.5,
+  "public_2p4_level2_zmean4": 23.83
+ },
+ "splits": {
+  "layout": "all1",
+  "written": "2026-10-01T23:18:09Z",
+  "items": [
+   {
+    "name": "pherc0139-w016",
+    "role": "train",
+    "kind": "official_aligned",
+    "dir": "/workspace/ink9um_all1/data/labels/aligned-scrollprizeorg-21slices/pherc0139-w016"
+   },
+   {
+    "name": "pherc0139-w017",
+    "role": "train",
+    "kind": "official_aligned",
+    "dir": "/workspace/ink9um_all1/data/labels/aligned-scrollprizeorg-21slices/pherc0139-w017"
+   },
+   {
+    "name": "pherc0139-w028",
+    "role": "train",
+    "kind": "official_aligned",
+    "dir": "/workspace/ink9um_all1/data/labels/aligned-scrollprizeorg-21slices/pherc0139-w028"
+   },
+   {
+    "name": "pherc0139-w029",
+    "role": "train",
+    "kind": "official_aligned",
+    "dir": "/workspace/ink9um_all1/data/labels/aligned-scrollprizeorg-21slices/pherc0139-w029"
+   },
+   {
+    "name": "pherc0139-w035",
+    "role": "train",
+    "kind": "official_aligned",
+    "dir": "/workspace/ink9um_all1/data/labels/aligned-scrollprizeorg-21slices/pherc0139-w035"
+   },
+   {
+    "name": "pherc0139-w039",
+    "role": "train",
+    "kind": "official_aligned",
+    "dir": "/workspace/ink9um_all1/data/labels/aligned-scrollprizeorg-21slices/pherc0139-w039"
+   },
+   {
+    "name": "pherc0139-w040",
+    "role": "train",
+    "kind": "official_aligned",
+    "dir": "/workspace/ink9um_all1/data/labels/aligned-scrollprizeorg-21slices/pherc0139-w040"
+   },
+   {
+    "name": "pherc0139-w041",
+    "role": "train",
+    "kind": "official_aligned",
+    "dir": "/workspace/ink9um_all1/data/labels/aligned-scrollprizeorg-21slices/pherc0139-w041"
+   },
+   {
+    "name": "pherc0139-w043",
+    "role": "train",
+    "kind": "official_aligned",
+    "dir": "/workspace/ink9um_all1/data/labels/aligned-scrollprizeorg-21slices/pherc0139-w043"
+   },
+   {
+    "name": "pherc0814-46527",
+    "role": "train",
+    "kind": "official_aligned",
+    "dir": "/workspace/ink9um_all1/data/labels/aligned-scrollprizeorg-21slices/pherc0814-46527"
+   },
+   {
+    "name": "pherc1667-w013",
+    "role": "train",
+    "kind": "official_aligned",
+    "dir": "/workspace/ink9um_all1/data/labels/aligned-scrollprizeorg-21slices/pherc1667-w013"
+   },
+   {
+    "name": "pherc1667-w018",
+    "role": "train",
+    "kind": "official_aligned",
+    "dir": "/workspace/ink9um_all1/data/labels/aligned-scrollprizeorg-21slices/pherc1667-w018"
+   },
+   {
+    "name": "pherc1667-w023",
+    "role": "train",
+    "kind": "official_aligned",
+    "dir": "/workspace/ink9um_all1/data/labels/aligned-scrollprizeorg-21slices/pherc1667-w023"
+   },
+   {
+    "name": "pherc1667-w028",
+    "role": "train",
+    "kind": "official_aligned",
+    "dir": "/workspace/ink9um_all1/data/labels/aligned-scrollprizeorg-21slices/pherc1667-w028"
+   },
+   {
+    "name": "pherc1667-w029",
+    "role": "train",
+    "kind": "official_aligned",
+    "dir": "/workspace/ink9um_all1/data/labels/aligned-scrollprizeorg-21slices/pherc1667-w029"
+   },
+   {
+    "name": "pherc1667-w031",
+    "role": "train",
+    "kind": "official_aligned",
+    "dir": "/workspace/ink9um_all1/data/labels/aligned-scrollprizeorg-21slices/pherc1667-w031"
+   },
+   {
+    "name": "phercparis4-w00",
+    "role": "train",
+    "kind": "official_aligned",
+    "dir": "/workspace/ink9um_all1/data/labels/aligned-scrollprizeorg-21slices/phercparis4-w00"
+   },
+   {
+    "name": "phercparis4-w01",
+    "role": "train",
+    "kind": "official_aligned",
+    "dir": "/workspace/ink9um_all1/data/labels/aligned-scrollprizeorg-21slices/phercparis4-w01"
+   },
+   {
+    "name": "phercparis4-w02",
+    "role": "sentinel (online validation; never trained)",
+    "kind": "official_aligned",
+    "dir": "/workspace/ink9um_all1/data/labels/aligned-scrollprizeorg-21slices/phercparis4-w02"
+   },
+   {
+    "name": "phercparis4-w03",
+    "role": "train",
+    "kind": "official_aligned",
+    "dir": "/workspace/ink9um_all1/data/labels/aligned-scrollprizeorg-21slices/phercparis4-w03"
+   },
+   {
+    "name": "phercparis4-w05",
+    "role": "train",
+    "kind": "official_aligned",
+    "dir": "/workspace/ink9um_all1/data/labels/aligned-scrollprizeorg-21slices/phercparis4-w05"
+   },
+   {
+    "name": "phercparis4-w06",
+    "role": "train",
+    "kind": "official_aligned",
+    "dir": "/workspace/ink9um_all1/data/labels/aligned-scrollprizeorg-21slices/phercparis4-w06"
+   },
+   {
+    "name": "phercparis4-w07",
+    "role": "train",
+    "kind": "official_aligned",
+    "dir": "/workspace/ink9um_all1/data/labels/aligned-scrollprizeorg-21slices/phercparis4-w07"
+   },
+   {
+    "name": "phercparis4-w09",
+    "role": "train",
+    "kind": "official_aligned",
+    "dir": "/workspace/ink9um_all1/data/labels/aligned-scrollprizeorg-21slices/phercparis4-w09"
+   },
+   {
+    "name": "w035",
+    "role": "train",
+    "kind": "official_native",
+    "dir": "/workspace/ink9um_all1/data/labels/native9-scrollprizeorg-21slices/w035"
+   },
+   {
+    "name": "w039",
+    "role": "train",
+    "kind": "official_native",
+    "dir": "/workspace/ink9um_all1/data/labels/native9-scrollprizeorg-21slices/w039"
+   },
+   {
+    "name": "w040",
+    "role": "train",
+    "kind": "official_native",
+    "dir": "/workspace/ink9um_all1/data/labels/native9-scrollprizeorg-21slices/w040"
+   },
+   {
+    "name": "w041",
+    "role": "train",
+    "kind": "official_native",
+    "dir": "/workspace/ink9um_all1/data/labels/native9-scrollprizeorg-21slices/w041"
+   },
+   {
+    "name": "w044",
+    "role": "train",
+    "kind": "official_native",
+    "dir": "/workspace/ink9um_all1/data/labels/native9-scrollprizeorg-21slices/w044"
+   },
+   {
+    "name": "pherc0841-w00",
+    "role": "train",
+    "kind": "fine_s3",
+    "representation": "public_2p403_level2_zmean4:pherc0841-w00",
+    "group": "0841",
+    "dir": "/workspace/ink9um_all1/data/extra/PHerc0841/pherc0841-w00"
+   },
+   {
+    "name": "pherc0841-ag0144552896",
+    "role": "train",
+    "kind": "fine_s3",
+    "representation": "public_2p403_level2_zmean4:pherc0841-ag0144552896",
+    "group": "0841",
+    "dir": "/workspace/ink9um_all1/data/extra/PHerc0841/pherc0841-ag0144552896"
+   },
+   {
+    "name": "pherc0841-ag0174252405",
+    "role": "train",
+    "kind": "fine_s3",
+    "representation": "public_2p403_level2_zmean4:pherc0841-ag0174252405",
+    "group": "0841",
+    "dir": "/workspace/ink9um_all1/data/extra/PHerc0841/pherc0841-ag0174252405"
+   },
+   {
+    "name": "pherc0009b-ag0055754487",
+    "role": "train",
+    "kind": "fine_s3",
+    "representation": "public_2p401_level2_zmean4:pherc0009b-ag0055754487",
+    "group": "0009B",
+    "dir": "/workspace/ink9um_all1/data/extra/PHerc0009B/pherc0009b-ag0055754487"
+   },
+   {
+    "name": "pherc0500p2-1",
+    "role": "train",
+    "kind": "fine_s3",
+    "representation": "public_2p215_level2_zmean4:pherc0500p2-1",
+    "group": "0500P2",
+    "dir": "/workspace/ink9um_all1/data/validation/pherc0500p2-1"
+   },
+   {
+    "name": "pherc0009b-ag0055754487-c864",
+    "role": "train",
+    "kind": "coarse",
+    "representation": "coarse_8p64_level0:pherc0009b-ag0055754487-c864",
+    "physical": "0009B:pherc0009b-ag0055754487",
+    "group": "0009B",
+    "dir": "/workspace/ink9um_all1/data/coarse/PHerc0009B/pherc0009b-ag0055754487-c864"
+   },
+   {
+    "name": "pherc0841-w00-c936",
+    "role": "train",
+    "kind": "coarse",
+    "representation": "coarse_9p366_level0:pherc0841-w00-c936",
+    "physical": "0841:pherc0841-w00",
+    "group": "0841",
+    "dir": "/workspace/ink9um_all1/data/coarse/PHerc0841/pherc0841-w00-c936"
+   },
+   {
+    "name": "pherc0841-ag0144552896-c936",
+    "role": "train",
+    "kind": "coarse",
+    "representation": "coarse_9p366_level0:pherc0841-ag0144552896-c936",
+    "physical": "0841:pherc0841-ag0144552896",
+    "group": "0841",
+    "dir": "/workspace/ink9um_all1/data/coarse/PHerc0841/pherc0841-ag0144552896-c936"
+   },
+   {
+    "name": "pherc0841-ag0174252405-c936",
+    "role": "train",
+    "kind": "coarse",
+    "representation": "coarse_9p366_level0:pherc0841-ag0174252405-c936",
+    "physical": "0841:pherc0841-ag0174252405",
+    "group": "0841",
+    "dir": "/workspace/ink9um_all1/data/coarse/PHerc0841/pherc0841-ag0174252405-c936"
+   },
+   {
+    "name": "pherc0814-46527-c936",
+    "role": "train",
+    "kind": "coarse",
+    "representation": "coarse_9p362_level0:pherc0814-46527-c936",
+    "physical": "0814:46527",
+    "group": "0814",
+    "dir": "/workspace/ink9um_all1/data/coarse/PHerc0814/pherc0814-46527-c936"
+   },
+   {
+    "name": "pherc0139-w016-c936",
+    "role": "train",
+    "kind": "coarse",
+    "representation": "coarse_9p362_level0:pherc0139-w016-c936",
+    "physical": "0139:w016",
+    "group": "0139",
+    "dir": "/workspace/ink9um_all1/data/coarse/PHerc0139/pherc0139-w016-c936"
+   },
+   {
+    "name": "pherc0139-w017-c936",
+    "role": "train",
+    "kind": "coarse",
+    "representation": "coarse_9p362_level0:pherc0139-w017-c936",
+    "physical": "0139:w017",
+    "group": "0139",
+    "dir": "/workspace/ink9um_all1/data/coarse/PHerc0139/pherc0139-w017-c936"
+   },
+   {
+    "name": "pherc0139-w043-c936",
+    "role": "train",
+    "kind": "coarse",
+    "representation": "coarse_9p362_level0:pherc0139-w043-c936",
+    "physical": "0139:w043",
+    "group": "0139",
+    "dir": "/workspace/ink9um_all1/data/coarse/PHerc0139/pherc0139-w043-c936"
+   },
+   {
+    "name": "pherc0139-w029-c936",
+    "role": "train",
+    "kind": "coarse",
+    "representation": "coarse_9p362_level0:pherc0139-w029-c936",
+    "physical": "0139:w029",
+    "group": "0139",
+    "dir": "/workspace/ink9um_all1/data/coarse/PHerc0139/pherc0139-w029-c936"
+   },
+   {
+    "name": "pherc0500p2-1-c936",
+    "role": "train",
+    "kind": "coarse",
+    "representation": "coarse_9p362_level0:pherc0500p2-1-c936",
+    "physical": "0500P2:pherc0500p2-1",
+    "group": "0500P2",
+    "dir": "/workspace/ink9um_all1/data/validation/pherc0500p2-1-c936"
+   },
+   {
+    "name": "frag1",
+    "role": "train",
+    "kind": "fragment",
+    "dir": "/workspace/ink9um_all1/data/fragments/frag1"
+   },
+   {
+    "name": "frag2",
+    "role": "train",
+    "kind": "fragment",
+    "dir": "/workspace/ink9um_all1/data/fragments/frag2"
+   },
+   {
+    "name": "frag3",
+    "role": "train",
+    "kind": "fragment",
+    "dir": "/workspace/ink9um_all1/data/fragments/frag3"
+   },
+   {
+    "name": "frag4",
+    "role": "train",
+    "kind": "fragment",
+    "dir": "/workspace/ink9um_all1/data/fragments/frag4"
+   },
+   {
+    "name": "frag5",
+    "role": "train",
+    "kind": "fragment",
+    "dir": "/workspace/ink9um_all1/data/fragments/frag5"
+   },
+   {
+    "name": "frag6",
+    "role": "sentinel (test)",
+    "kind": "fragment",
+    "dir": "/workspace/ink9um_all1/data/test/frag6"
+   },
+   {
+    "name": "pherc1667-w013-dls791",
+    "role": "train",
+    "kind": "dls_7p91",
+    "representation": "dls_7p91_level0:pherc1667-w013-dls791",
+    "model_check": {
+     "checkpoint": "/workspace/ink9um/models/ink9um_r1/ckpt_095000.pth",
+     "auc_stored": 0.8647,
+     "best_shift": [
+      -5,
+      -6
+     ],
+     "auc_best": 0.8702,
+     "auc_reversed_at_best": 0.5169,
+     "applied": false,
+     "auc_final": 0.8647,
+     "passed": true
+    },
+    "all1_check": null,
+    "dir": "/workspace/ink9um_all1/data/gated/dls/pherc1667-w013-dls791"
+   },
+   {
+    "name": "pherc1667-w018-dls791",
+    "role": "train",
+    "kind": "dls_7p91",
+    "representation": "dls_7p91_level0:pherc1667-w018-dls791",
+    "model_check": {
+     "checkpoint": "/workspace/ink9um/models/ink9um_r1/ckpt_095000.pth",
+     "auc_stored": 0.7749,
+     "best_shift": [
+      -4,
+      -4
+     ],
+     "auc_best": 0.777,
+     "auc_reversed_at_best": 0.5116,
+     "applied": false,
+     "auc_final": 0.7749,
+     "passed": true
+    },
+    "all1_check": null,
+    "dir": "/workspace/ink9um_all1/data/gated/dls/pherc1667-w018-dls791"
+   },
+   {
+    "name": "pherc1667-w023-dls791",
+    "role": "train",
+    "kind": "dls_7p91",
+    "representation": "dls_7p91_level0:pherc1667-w023-dls791",
+    "model_check": {
+     "checkpoint": "/workspace/ink9um/models/ink9um_r1/ckpt_095000.pth",
+     "auc_stored": 0.811,
+     "best_shift": [
+      -1,
+      -4
+     ],
+     "auc_best": 0.8119,
+     "auc_reversed_at_best": 0.5405,
+     "applied": false,
+     "auc_final": 0.811,
+     "passed": true
+    },
+    "all1_check": null,
+    "dir": "/workspace/ink9um_all1/data/gated/dls/pherc1667-w023-dls791"
+   },
+   {
+    "name": "pherc1667-w031-dls791",
+    "role": "train",
+    "kind": "dls_7p91",
+    "representation": "dls_7p91_level0:pherc1667-w031-dls791",
+    "model_check": {
+     "checkpoint": "/workspace/ink9um/models/ink9um_r1/ckpt_095000.pth",
+     "auc_stored": 0.8702,
+     "best_shift": [
+      0,
+      -3
+     ],
+     "auc_best": 0.8709,
+     "auc_reversed_at_best": 0.488,
+     "applied": false,
+     "auc_final": 0.8702,
+     "passed": true
+    },
+    "all1_check": null,
+    "dir": "/workspace/ink9um_all1/data/gated/dls/pherc1667-w031-dls791"
+   },
+   {
+    "name": "phercparis4-w00-dls791",
+    "role": "train",
+    "kind": "dls_7p91",
+    "representation": "dls_7p91_level0:phercparis4-w00-dls791",
+    "model_check": {
+     "checkpoint": "/workspace/ink9um/models/ink9um_r1/ckpt_095000.pth",
+     "auc_stored": 0.7631,
+     "best_shift": [
+      -2,
+      1
+     ],
+     "auc_best": 0.7633,
+     "auc_reversed_at_best": 0.4864,
+     "applied": false,
+     "auc_final": 0.7631,
+     "passed": true
+    },
+    "all1_check": null,
+    "dir": "/workspace/ink9um_all1/data/gated/dls/phercparis4-w00-dls791"
+   },
+   {
+    "name": "phercparis4-w01-dls791",
+    "role": "train",
+    "kind": "dls_7p91",
+    "representation": "dls_7p91_level0:phercparis4-w01-dls791",
+    "model_check": {
+     "checkpoint": "/workspace/ink9um/models/ink9um_r1/ckpt_095000.pth",
+     "auc_stored": 0.7431,
+     "best_shift": [
+      -1,
+      0
+     ],
+     "auc_best": 0.7432,
+     "auc_reversed_at_best": 0.5132,
+     "applied": false,
+     "auc_final": 0.7431,
+     "passed": true
+    },
+    "all1_check": null,
+    "dir": "/workspace/ink9um_all1/data/gated/dls/phercparis4-w01-dls791"
+   },
+   {
+    "name": "phercparis4-w03-dls791",
+    "role": "train",
+    "kind": "dls_7p91",
+    "representation": "dls_7p91_level0:phercparis4-w03-dls791",
+    "model_check": {
+     "checkpoint": "/workspace/ink9um/models/ink9um_r1/ckpt_095000.pth",
+     "auc_stored": 0.6724,
+     "best_shift": [
+      6,
+      0
+     ],
+     "auc_best": 0.6739,
+     "auc_reversed_at_best": 0.5094,
+     "applied": false,
+     "auc_final": 0.6724,
+     "passed": true
+    },
+    "all1_check": null,
+    "dir": "/workspace/ink9um_all1/data/gated/dls/phercparis4-w03-dls791"
+   },
+   {
+    "name": "phercparis4-w05-dls791",
+    "role": "train",
+    "kind": "dls_7p91",
+    "representation": "dls_7p91_level0:phercparis4-w05-dls791",
+    "model_check": {
+     "checkpoint": "/workspace/ink9um/models/ink9um_r1/ckpt_095000.pth",
+     "auc_stored": 0.6928,
+     "best_shift": [
+      -4,
+      -1
+     ],
+     "auc_best": 0.6932,
+     "auc_reversed_at_best": 0.502,
+     "applied": false,
+     "auc_final": 0.6928,
+     "passed": true
+    },
+    "all1_check": null,
+    "dir": "/workspace/ink9um_all1/data/gated/dls/phercparis4-w05-dls791"
+   },
+   {
+    "name": "phercparis4-w06-dls791",
+    "role": "train",
+    "kind": "dls_7p91",
+    "representation": "dls_7p91_level0:phercparis4-w06-dls791",
+    "model_check": {
+     "checkpoint": "/workspace/ink9um/models/ink9um_r1/ckpt_095000.pth",
+     "auc_stored": 0.6963,
+     "best_shift": [
+      2,
+      -2
+     ],
+     "auc_best": 0.6967,
+     "auc_reversed_at_best": 0.5089,
+     "applied": false,
+     "auc_final": 0.6963,
+     "passed": true
+    },
+    "all1_check": null,
+    "dir": "/workspace/ink9um_all1/data/gated/dls/phercparis4-w06-dls791"
+   },
+   {
+    "name": "phercparis4-w07-dls791",
+    "role": "train",
+    "kind": "dls_7p91",
+    "representation": "dls_7p91_level0:phercparis4-w07-dls791",
+    "model_check": {
+     "checkpoint": "/workspace/ink9um/models/ink9um_r1/ckpt_095000.pth",
+     "method": "check tiles",
+     "tiles": 4,
+     "area_share": 0.023,
+     "scored_px": 3000000,
+     "auc_stored": 0.6339,
+     "best_shift": [
+      10,
+      -2
+     ],
+     "auc_best": 0.6357,
+     "auc_reversed_at_best": 0.5218,
+     "applied": false,
+     "auc_final": 0.6339,
+     "passed": false
+    },
+    "all1_check": {
+     "checkpoint": "/workspace/ink9um_prod/runs/prod1-w256/selection/chosen.pth",
+     "auc_stored": 0.8147,
+     "best_shift": [
+      -1,
+      0
+     ],
+     "auc_best": 0.8148,
+     "auc_reversed_at_best": 0.5177,
+     "trains": true
+    },
+    "dir": "/workspace/ink9um_all1/data/gated/dls/phercparis4-w07-dls791"
+   },
+   {
+    "name": "phercparis4-w09-dls791",
+    "role": "train",
+    "kind": "dls_7p91",
+    "representation": "dls_7p91_level0:phercparis4-w09-dls791",
+    "model_check": {
+     "checkpoint": "/workspace/ink9um/models/ink9um_r1/ckpt_095000.pth",
+     "method": "check tiles",
+     "tiles": 4,
+     "area_share": 0.086,
+     "scored_px": 2860651,
+     "auc_stored": 0.7885,
+     "best_shift": [
+      -5,
+      -4
+     ],
+     "auc_best": 0.7911,
+     "auc_reversed_at_best": 0.4677,
+     "applied": false,
+     "auc_final": 0.7885,
+     "passed": true
+    },
+    "all1_check": null,
+    "dir": "/workspace/ink9um_all1/data/gated/dls/phercparis4-w09-dls791"
+   },
+   {
+    "name": "pherc1667-w028-dls791",
+    "role": "excluded",
+    "kind": "dls_7p91",
+    "representation": "dls_7p91_level0:pherc1667-w028-dls791",
+    "model_check": null,
+    "all1_check": null,
+    "dir": "/workspace/ink9um_all1/data/gated/dls/pherc1667-w028-dls791"
+   },
+   {
+    "name": "pherc1667-w029-dls791",
+    "role": "excluded",
+    "kind": "dls_7p91",
+    "representation": "dls_7p91_level0:pherc1667-w029-dls791",
+    "model_check": null,
+    "all1_check": null,
+    "dir": "/workspace/ink9um_all1/data/gated/dls/pherc1667-w029-dls791"
+   },
+   {
+    "name": "phercparis4-w02-dls791",
+    "role": "sentinel (never trained)",
+    "kind": "dls_7p91",
+    "representation": "dls_7p91_level0:phercparis4-w02-dls791",
+    "model_check": {
+     "checkpoint": "/workspace/ink9um/models/ink9um_r1/ckpt_095000.pth",
+     "auc_stored": 0.6881,
+     "best_shift": [
+      6,
+      -1
+     ],
+     "auc_best": 0.6902,
+     "auc_reversed_at_best": 0.5339,
+     "applied": false,
+     "auc_final": 0.6881,
+     "passed": true
+    },
+    "all1_check": null,
+    "dir": "/workspace/ink9um_all1/data/gated/dls/phercparis4-w02-dls791"
+   }
+  ],
+  "sentinel": {
+   "official_regions": {
+    "pherc0139-w016": "/workspace/ink9um_all1/data/official_validation/pherc0139-w016",
+    "pherc0814-46527": "/workspace/ink9um_all1/data/official_validation/pherc0814-46527",
+    "pherc1667-w029": "/workspace/ink9um_all1/data/official_validation/pherc1667-w029"
+   },
+   "fragment": "/workspace/ink9um_all1/data/test/frag6",
+   "paris4": "phercparis4-w02",
+   "paris4_dls": "phercparis4-w02-dls791"
+  },
+  "quotas": {
+   "0139": 20,
+   "1667": 14,
+   "Paris4": 7,
+   "0814": 2,
+   "fragments": 6,
+   "0841": 5,
+   "0009B": 6,
+   "0500P2": 4
+  },
+  "build": {
+   "layout": "all1",
+   "steps": {
+    "link": {
+     "written": "2026-10-01T22:56:34Z",
+     "info": {
+      "from": "/workspace/ink9um_prod/data"
+     }
+    },
+    "fetch_dls": {
+     "written": "2026-10-01T23:00:57Z",
+     "info": {
+      "pherc1667-w013-dls791": "present",
+      "pherc1667-w018-dls791": "present",
+      "pherc1667-w023-dls791": "present",
+      "pherc1667-w031-dls791": "present",
+      "phercparis4-w00-dls791": "present",
+      "phercparis4-w01-dls791": "present",
+      "phercparis4-w02-dls791": "present",
+      "phercparis4-w03-dls791": "present",
+      "phercparis4-w05-dls791": "present",
+      "phercparis4-w06-dls791": "fetched",
+      "phercparis4-w07-dls791": "fetched",
+      "phercparis4-w09-dls791": "present"
+     }
+    },
+    "restore_blocks": {
+     "written": "2026-10-01T23:01:43Z",
+     "info": {
+      "pherc0841-w00": {
+       "fine_supervised_mm2": 140.49,
+       "pherc0841-w00-c936": 140.36
+      },
+      "pherc0841-ag0144552896": {
+       "fine_supervised_mm2": 86.26,
+       "pherc0841-ag0144552896-c936": 86.24
+      },
+      "pherc0841-ag0174252405": {
+       "fine_supervised_mm2": 112.23,
+       "pherc0841-ag0174252405-c936": 112.16
+      },
+      "pherc0009b-ag0055754487": {
+       "fine_supervised_mm2": 255.38,
+       "pherc0009b-ag0055754487-c864": 255.11
+      }
+     }
+    },
+    "release_0500p2": {
+     "written": "2026-10-01T23:01:43Z",
+     "info": [
+      "/workspace/ink9um_all1/data/validation/pherc0500p2-1/pherc0500p2-1_validation_mask.zarr",
+      "/workspace/ink9um_all1/data/validation/pherc0500p2-1-c936/pherc0500p2-1-c936_validation_mask.zarr"
+     ]
+    },
+    "hold_out_sentinel": {
+     "written": "2026-10-01T23:01:44Z",
+     "info": {
+      "validation_mask": "/workspace/ink9um_all1/data/labels/aligned-scrollprizeorg-21slices/phercparis4-w02/phercparis4-w02_validation_mask.zarr"
+     }
+    },
+    "guard_sentinel": {
+     "written": "2026-10-01T23:08:51Z",
+     "info": {
+      "pairs": [
+       {
+        "area": "phercparis4-w02",
+        "target": "phercparis4-w00",
+        "near_px": 0,
+        "removed_px": 0,
+        "removed_mm2": 0.0
+       },
+       {
+        "area": "phercparis4-w02",
+        "target": "phercparis4-w01",
+        "near_px": 121580,
+        "removed_px": 121475,
+        "removed_mm2": 11.195,
+        "phercparis4-w01-dls791": 187982
+       },
+       {
+        "area": "phercparis4-w02",
+        "target": "phercparis4-w03",
+        "near_px": 0,
+        "removed_px": 0,
+        "removed_mm2": 0.0
+       },
+       {
+        "area": "phercparis4-w02",
+        "target": "phercparis4-w05",
+        "near_px": 0,
+        "removed_px": 0,
+        "removed_mm2": 0.0
+       },
+       {
+        "area": "phercparis4-w02",
+        "target": "phercparis4-w06",
+        "near_px": 0,
+        "removed_px": 0,
+        "removed_mm2": 0.0
+       },
+       {
+        "area": "phercparis4-w02",
+        "target": "phercparis4-w07",
+        "near_px": 0,
+        "removed_px": 0,
+        "removed_mm2": 0.0
+       },
+       {
+        "area": "phercparis4-w02",
+        "target": "phercparis4-w09",
+        "near_px": 0,
+        "removed_px": 0,
+        "removed_mm2": 0.0
+       }
+      ],
+      "unchecked_other_volume": []
+     }
+    },
+    "recheck_dls": {
+     "written": "2026-10-01T23:10:00Z",
+     "info": {
+      "phercparis4-w07-dls791": {
+       "checkpoint": "/workspace/ink9um_prod/runs/prod1-w256/selection/chosen.pth",
+       "auc_stored": 0.8147,
+       "best_shift": [
+        -1,
+        0
+       ],
+       "auc_best": 0.8148,
+       "auc_reversed_at_best": 0.5177,
+       "trains": true
+      }
+     }
+    }
+   }
+  },
+  "same_papyrus_guard_prod1": {
+   "same_papyrus_um": 15.0,
+   "min_dup_mm2": 0.05,
+   "pairs": [
+    {
+     "area": "pherc0841-w00",
+     "owner": "pherc0841-w00",
+     "target": "pherc0841-ag0144552896",
+     "frame": "PHerc0841:20260319124803",
+     "supervised_px": 481359,
+     "near_px": 0,
+     "removed_px": 0,
+     "removed_mm2": 0.0
+    },
+    {
+     "area": "pherc0841-w00",
+     "owner": "pherc0841-w00",
+     "target": "pherc0841-ag0174252405",
+     "frame": "PHerc0841:20260319124803",
+     "supervised_px": 568696,
+     "near_px": 0,
+     "removed_px": 0,
+     "removed_mm2": 0.0
+    },
+    {
+     "area": "pherc0841-ag0144552896",
+     "owner": "pherc0841-ag0144552896",
+     "target": "pherc0841-w00",
+     "frame": "PHerc0841:20260319124803",
+     "supervised_px": 898820,
+     "near_px": 9791,
+     "removed_px": 9795,
+     "removed_mm2": 0.905
+    },
+    {
+     "area": "pherc0841-ag0144552896",
+     "owner": "pherc0841-ag0144552896",
+     "target": "pherc0841-ag0174252405",
+     "frame": "PHerc0841:20260319124803",
+     "supervised_px": 568696,
+     "near_px": 0,
+     "removed_px": 0,
+     "removed_mm2": 0.0
+    },
+    {
+     "area": "pherc0841-ag0174252405",
+     "owner": "pherc0841-ag0174252405",
+     "target": "pherc0841-w00",
+     "frame": "PHerc0841:20260319124803",
+     "supervised_px": 889025,
+     "near_px": 20183,
+     "removed_px": 20200,
+     "removed_mm2": 1.866
+    },
+    {
+     "area": "pherc0841-ag0174252405",
+     "owner": "pherc0841-ag0174252405",
+     "target": "pherc0841-ag0144552896",
+     "frame": "PHerc0841:20260319124803",
+     "supervised_px": 481359,
+     "near_px": 0,
+     "removed_px": 0,
+     "removed_mm2": 0.0
+    },
+    {
+     "area": "pherc0139-w016",
+     "owner": "pherc0139-w016",
+     "target": "pherc0139-w017",
+     "frame": "PHerc0139:20260102150214",
+     "supervised_px": 760923,
+     "near_px": 0,
+     "removed_px": 0,
+     "removed_mm2": 0.0
+    },
+    {
+     "area": "pherc0139-w016",
+     "owner": "pherc0139-w016",
+     "target": "pherc0139-w028",
+     "frame": "PHerc0139:20260102150214",
+     "supervised_px": 1756635,
+     "near_px": 0,
+     "removed_px": 0,
+     "removed_mm2": 0.0
+    },
+    {
+     "area": "pherc0139-w016",
+     "owner": "pherc0139-w016",
+     "target": "pherc0139-w029",
+     "frame": "PHerc0139:20260102150214",
+     "supervised_px": 478776,
+     "near_px": 0,
+     "removed_px": 0,
+     "removed_mm2": 0.0
+    },
+    {
+     "area": "pherc0139-w016",
+     "owner": "pherc0139-w016",
+     "target": "pherc0139-w035",
+     "frame": "PHerc0139:20260102150214",
+     "supervised_px": 1018807,
+     "near_px": 0,
+     "removed_px": 0,
+     "removed_mm2": 0.0
+    },
+    {
+     "area": "pherc0139-w016",
+     "owner": "pherc0139-w016",
+     "target": "pherc0139-w039",
+     "frame": "PHerc0139:20260102150214",
+     "supervised_px": 546650,
+     "near_px": 0,
+     "removed_px": 0,
+     "removed_mm2": 0.0
+    },
+    {
+     "area": "pherc0139-w016",
+     "owner": "pherc0139-w016",
+     "target": "pherc0139-w040",
+     "frame": "PHerc0139:20260102150214",
+     "supervised_px": 1548394,
+     "near_px": 0,
+     "removed_px": 0,
+     "removed_mm2": 0.0
+    },
+    {
+     "area": "pherc0139-w016",
+     "owner": "pherc0139-w016",
+     "target": "pherc0139-w041",
+     "frame": "PHerc0139:20260102150214",
+     "supervised_px": 526815,
+     "near_px": 0,
+     "removed_px": 0,
+     "removed_mm2": 0.0
+    },
+    {
+     "area": "pherc0139-w016",
+     "owner": "pherc0139-w016",
+     "target": "pherc0139-w043",
+     "frame": "PHerc0139:20260102150214",
+     "supervised_px": 433168,
+     "near_px": 0,
+     "removed_px": 0,
+     "removed_mm2": 0.0
+    },
+    {
+     "area": "pherc1667-w029",
+     "owner": "pherc1667-w029",
+     "target": "pherc1667-w013",
+     "frame": "PHerc1667:20251217075048",
+     "supervised_px": 3358655,
+     "near_px": 0,
+     "removed_px": 0,
+     "removed_mm2": 0.0
+    },
+    {
+     "area": "pherc1667-w029",
+     "owner": "pherc1667-w029",
+     "target": "pherc1667-w018",
+     "frame": "PHerc1667:20251217075048",
+     "supervised_px": 13899340,
+     "near_px": 0,
+     "removed_px": 0,
+     "removed_mm2": 0.0
+    },
+    {
+     "area": "pherc1667-w029",
+     "owner": "pherc1667-w029",
+     "target": "pherc1667-w023",
+     "frame": "PHerc1667:20251217075048",
+     "supervised_px": 5404437,
+     "near_px": 0,
+     "removed_px": 0,
+     "removed_mm2": 0.0
+    },
+    {
+     "area": "pherc1667-w029",
+     "owner": "pherc1667-w029",
+     "target": "pherc1667-w028",
+     "frame": "PHerc1667:20251217075048",
+     "supervised_px": 844786,
+     "near_px": 110192,
+     "removed_px": 110433,
+     "removed_mm2": 10.169
+    },
+    {
+     "area": "pherc1667-w029",
+     "owner": "pherc1667-w029",
+     "target": "pherc1667-w031",
+     "frame": "PHerc1667:20251217075048",
+     "supervised_px": 2621780,
+     "near_px": 0,
+     "removed_px": 0,
+     "removed_mm2": 0.0
+    },
+    {
+     "area": "pherc0139-w016-c936",
+     "owner": "pherc0139-w016",
+     "target": "w035",
+     "frame": "PHerc0139:20250728140407",
+     "supervised_px": 1071121,
+     "near_px": 0,
+     "removed_px": 0,
+     "removed_mm2": 0.0
+    },
+    {
+     "area": "pherc0139-w016-c936",
+     "owner": "pherc0139-w016",
+     "target": "w039",
+     "frame": "PHerc0139:20250728140407",
+     "supervised_px": 576220,
+     "near_px": 0,
+     "removed_px": 0,
+     "removed_mm2": 0.0
+    },
+    {
+     "area": "pherc0139-w016-c936",
+     "owner": "pherc0139-w016",
+     "target": "w040",
+     "frame": "PHerc0139:20250728140407",
+     "supervised_px": 1629734,
+     "near_px": 0,
+     "removed_px": 0,
+     "removed_mm2": 0.0
+    },
+    {
+     "area": "pherc0139-w016-c936",
+     "owner": "pherc0139-w016",
+     "target": "w041",
+     "frame": "PHerc0139:20250728140407",
+     "supervised_px": 555629,
+     "near_px": 0,
+     "removed_px": 0,
+     "removed_mm2": 0.0
+    },
+    {
+     "area": "pherc0139-w016-c936",
+     "owner": "pherc0139-w016",
+     "target": "w044",
+     "frame": "PHerc0139:20250728140407",
+     "supervised_px": 1190307,
+     "near_px": 0,
+     "removed_px": 0,
+     "removed_mm2": 0.0
+    }
+   ],
+   "unchecked_other_volume": {
+    "pherc0139-w016": [
+     "w035",
+     "w039",
+     "w040",
+     "w041",
+     "w044"
+    ]
+   }
+  },
+  "same_papyrus_guard_sentinel": {
+   "pairs": [
+    {
+     "area": "phercparis4-w02",
+     "target": "phercparis4-w00",
+     "near_px": 0,
+     "removed_px": 0,
+     "removed_mm2": 0.0
+    },
+    {
+     "area": "phercparis4-w02",
+     "target": "phercparis4-w01",
+     "near_px": 121580,
+     "removed_px": 121475,
+     "removed_mm2": 11.195,
+     "phercparis4-w01-dls791": 187982
+    },
+    {
+     "area": "phercparis4-w02",
+     "target": "phercparis4-w03",
+     "near_px": 0,
+     "removed_px": 0,
+     "removed_mm2": 0.0
+    },
+    {
+     "area": "phercparis4-w02",
+     "target": "phercparis4-w05",
+     "near_px": 0,
+     "removed_px": 0,
+     "removed_mm2": 0.0
+    },
+    {
+     "area": "phercparis4-w02",
+     "target": "phercparis4-w06",
+     "near_px": 0,
+     "removed_px": 0,
+     "removed_mm2": 0.0
+    },
+    {
+     "area": "phercparis4-w02",
+     "target": "phercparis4-w07",
+     "near_px": 0,
+     "removed_px": 0,
+     "removed_mm2": 0.0
+    },
+    {
+     "area": "phercparis4-w02",
+     "target": "phercparis4-w09",
+     "near_px": 0,
+     "removed_px": 0,
+     "removed_mm2": 0.0
+    }
+   ],
+   "unchecked_other_volume": []
+  },
+  "notes": [
+   "all1: the refit's data (NEXT_9UM_TRAINING.md \u00a78 step 3). Sentinel never trained: the official regions, Fragment 6, Paris 4 w02 in every representation. Everything else trains.",
+   "Not built: the Diamond renders of 1667 w028 / w029 (never rendered; they hold the held-out 1667 w029 region)."
+  ]
+ }
+}

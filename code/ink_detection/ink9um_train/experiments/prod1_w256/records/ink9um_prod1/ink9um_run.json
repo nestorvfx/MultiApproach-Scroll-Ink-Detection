@@ -1,0 +1,3145 @@
+{
+ "written": "2026-10-01T12:25:05Z",
+ "run": "prod1",
+ "layout": "prod1",
+ "official_recipe": "/workspace/vesuvius/ink_detection/ink9um_train/third_party/villa/vesuvius/src/vesuvius/ink_detection/configs/aligned21_hybrid_3d2d.json",
+ "villa_commit": "542c6deac11a14986c471fdea97525aa030ef075",
+ "augmentation": "curated_v2",
+ "quotas": {
+  "0139": 20,
+  "1667": 14,
+  "Paris4": 7,
+  "0814": 2,
+  "fragments": 6,
+  "0841": 7,
+  "0009B": 8
+ },
+ "num_iterations": 104167,
+ "stop_at": 40000,
+ "save_every": 5000,
+ "overrides": {},
+ "expected_patches_per_batch": {
+  "coarse_8p64_level0": 4.0,
+  "coarse_9p362_level0": 5.44,
+  "coarse_9p366_level0": 3.5,
+  "dls_7p91_level0": 5.54,
+  "fragment_3p24_resampled_9p6": 6.0,
+  "native_9p362_level0": 5.56,
+  "public_2p401_level2_zmean4": 4.0,
+  "public_2p403_level2_zmean4": 3.5,
+  "public_2p4_level2_zmean4": 26.46
+ },
+ "splits": {
+  "layout": "prod1",
+  "written": "2026-10-01T10:43:30Z",
+  "gap_mm": 2.0,
+  "items": [
+   {
+    "name": "pherc0139-w016",
+    "role": "train",
+    "kind": "official_aligned",
+    "physical": null,
+    "dir": "/workspace/ink9um_prod/data/labels/aligned-scrollprizeorg-21slices/pherc0139-w016"
+   },
+   {
+    "name": "pherc0139-w017",
+    "role": "train",
+    "kind": "official_aligned",
+    "physical": null,
+    "dir": "/workspace/ink9um_prod/data/labels/aligned-scrollprizeorg-21slices/pherc0139-w017"
+   },
+   {
+    "name": "pherc0139-w028",
+    "role": "train",
+    "kind": "official_aligned",
+    "physical": "0139:w044",
+    "dir": "/workspace/ink9um_prod/data/labels/aligned-scrollprizeorg-21slices/pherc0139-w028"
+   },
+   {
+    "name": "pherc0139-w029",
+    "role": "train",
+    "kind": "official_aligned",
+    "physical": null,
+    "dir": "/workspace/ink9um_prod/data/labels/aligned-scrollprizeorg-21slices/pherc0139-w029"
+   },
+   {
+    "name": "pherc0139-w035",
+    "role": "train",
+    "kind": "official_aligned",
+    "physical": null,
+    "dir": "/workspace/ink9um_prod/data/labels/aligned-scrollprizeorg-21slices/pherc0139-w035"
+   },
+   {
+    "name": "pherc0139-w039",
+    "role": "train",
+    "kind": "official_aligned",
+    "physical": null,
+    "dir": "/workspace/ink9um_prod/data/labels/aligned-scrollprizeorg-21slices/pherc0139-w039"
+   },
+   {
+    "name": "pherc0139-w040",
+    "role": "train",
+    "kind": "official_aligned",
+    "physical": null,
+    "dir": "/workspace/ink9um_prod/data/labels/aligned-scrollprizeorg-21slices/pherc0139-w040"
+   },
+   {
+    "name": "pherc0139-w041",
+    "role": "train",
+    "kind": "official_aligned",
+    "physical": null,
+    "dir": "/workspace/ink9um_prod/data/labels/aligned-scrollprizeorg-21slices/pherc0139-w041"
+   },
+   {
+    "name": "pherc0139-w043",
+    "role": "train",
+    "kind": "official_aligned",
+    "physical": null,
+    "dir": "/workspace/ink9um_prod/data/labels/aligned-scrollprizeorg-21slices/pherc0139-w043"
+   },
+   {
+    "name": "pherc0814-46527",
+    "role": "train",
+    "kind": "official_aligned",
+    "physical": null,
+    "dir": "/workspace/ink9um_prod/data/labels/aligned-scrollprizeorg-21slices/pherc0814-46527"
+   },
+   {
+    "name": "pherc1667-w013",
+    "role": "train",
+    "kind": "official_aligned",
+    "physical": null,
+    "dir": "/workspace/ink9um_prod/data/labels/aligned-scrollprizeorg-21slices/pherc1667-w013"
+   },
+   {
+    "name": "pherc1667-w018",
+    "role": "train",
+    "kind": "official_aligned",
+    "physical": null,
+    "dir": "/workspace/ink9um_prod/data/labels/aligned-scrollprizeorg-21slices/pherc1667-w018"
+   },
+   {
+    "name": "pherc1667-w023",
+    "role": "train",
+    "kind": "official_aligned",
+    "physical": null,
+    "dir": "/workspace/ink9um_prod/data/labels/aligned-scrollprizeorg-21slices/pherc1667-w023"
+   },
+   {
+    "name": "pherc1667-w028",
+    "role": "train",
+    "kind": "official_aligned",
+    "physical": null,
+    "dir": "/workspace/ink9um_prod/data/labels/aligned-scrollprizeorg-21slices/pherc1667-w028"
+   },
+   {
+    "name": "pherc1667-w029",
+    "role": "train",
+    "kind": "official_aligned",
+    "physical": null,
+    "dir": "/workspace/ink9um_prod/data/labels/aligned-scrollprizeorg-21slices/pherc1667-w029"
+   },
+   {
+    "name": "pherc1667-w031",
+    "role": "train",
+    "kind": "official_aligned",
+    "physical": null,
+    "dir": "/workspace/ink9um_prod/data/labels/aligned-scrollprizeorg-21slices/pherc1667-w031"
+   },
+   {
+    "name": "phercparis4-w00",
+    "role": "train",
+    "kind": "official_aligned",
+    "physical": null,
+    "dir": "/workspace/ink9um_prod/data/labels/aligned-scrollprizeorg-21slices/phercparis4-w00"
+   },
+   {
+    "name": "phercparis4-w01",
+    "role": "train",
+    "kind": "official_aligned",
+    "physical": null,
+    "dir": "/workspace/ink9um_prod/data/labels/aligned-scrollprizeorg-21slices/phercparis4-w01"
+   },
+   {
+    "name": "phercparis4-w02",
+    "role": "train",
+    "kind": "official_aligned",
+    "physical": null,
+    "dir": "/workspace/ink9um_prod/data/labels/aligned-scrollprizeorg-21slices/phercparis4-w02"
+   },
+   {
+    "name": "phercparis4-w03",
+    "role": "train",
+    "kind": "official_aligned",
+    "physical": null,
+    "dir": "/workspace/ink9um_prod/data/labels/aligned-scrollprizeorg-21slices/phercparis4-w03"
+   },
+   {
+    "name": "phercparis4-w05",
+    "role": "train",
+    "kind": "official_aligned",
+    "physical": null,
+    "dir": "/workspace/ink9um_prod/data/labels/aligned-scrollprizeorg-21slices/phercparis4-w05"
+   },
+   {
+    "name": "phercparis4-w06",
+    "role": "train",
+    "kind": "official_aligned",
+    "physical": null,
+    "dir": "/workspace/ink9um_prod/data/labels/aligned-scrollprizeorg-21slices/phercparis4-w06"
+   },
+   {
+    "name": "phercparis4-w07",
+    "role": "train",
+    "kind": "official_aligned",
+    "physical": null,
+    "dir": "/workspace/ink9um_prod/data/labels/aligned-scrollprizeorg-21slices/phercparis4-w07"
+   },
+   {
+    "name": "phercparis4-w09",
+    "role": "train",
+    "kind": "official_aligned",
+    "physical": null,
+    "dir": "/workspace/ink9um_prod/data/labels/aligned-scrollprizeorg-21slices/phercparis4-w09"
+   },
+   {
+    "name": "w035",
+    "role": "train",
+    "kind": "official_native",
+    "physical": null,
+    "dir": "/workspace/ink9um_prod/data/labels/native9-scrollprizeorg-21slices/w035"
+   },
+   {
+    "name": "w039",
+    "role": "train",
+    "kind": "official_native",
+    "physical": null,
+    "dir": "/workspace/ink9um_prod/data/labels/native9-scrollprizeorg-21slices/w039"
+   },
+   {
+    "name": "w040",
+    "role": "train",
+    "kind": "official_native",
+    "physical": null,
+    "dir": "/workspace/ink9um_prod/data/labels/native9-scrollprizeorg-21slices/w040"
+   },
+   {
+    "name": "w041",
+    "role": "train",
+    "kind": "official_native",
+    "physical": null,
+    "dir": "/workspace/ink9um_prod/data/labels/native9-scrollprizeorg-21slices/w041"
+   },
+   {
+    "name": "w044",
+    "role": "train",
+    "kind": "official_native",
+    "physical": null,
+    "dir": "/workspace/ink9um_prod/data/labels/native9-scrollprizeorg-21slices/w044"
+   },
+   {
+    "name": "pherc0841-w00",
+    "role": "train",
+    "kind": "fine_s3",
+    "representation": "public_2p403_level2_zmean4:pherc0841-w00",
+    "dir": "/workspace/ink9um_prod/data/extra/PHerc0841/pherc0841-w00"
+   },
+   {
+    "name": "pherc0841-ag0144552896",
+    "role": "train",
+    "kind": "fine_s3",
+    "representation": "public_2p403_level2_zmean4:pherc0841-ag0144552896",
+    "dir": "/workspace/ink9um_prod/data/extra/PHerc0841/pherc0841-ag0144552896"
+   },
+   {
+    "name": "pherc0841-ag0174252405",
+    "role": "train",
+    "kind": "fine_s3",
+    "representation": "public_2p403_level2_zmean4:pherc0841-ag0174252405",
+    "dir": "/workspace/ink9um_prod/data/extra/PHerc0841/pherc0841-ag0174252405"
+   },
+   {
+    "name": "pherc0009b-ag0055754487",
+    "role": "train",
+    "kind": "fine_s3",
+    "representation": "public_2p401_level2_zmean4:pherc0009b-ag0055754487",
+    "dir": "/workspace/ink9um_prod/data/extra/PHerc0009B/pherc0009b-ag0055754487"
+   },
+   {
+    "name": "pherc0500p2-1",
+    "role": "validation",
+    "kind": "fine_s3",
+    "representation": "public_2p215_level2_zmean4:pherc0500p2-1",
+    "dir": "/workspace/ink9um_prod/data/validation/pherc0500p2-1"
+   },
+   {
+    "name": "pherc0009b-ag0055754487-c864",
+    "role": "train",
+    "kind": "coarse",
+    "representation": "coarse_8p64_level0:pherc0009b-ag0055754487-c864",
+    "physical": "0009B:pherc0009b-ag0055754487",
+    "dir": "/workspace/ink9um_prod/data/coarse/PHerc0009B/pherc0009b-ag0055754487-c864"
+   },
+   {
+    "name": "pherc0841-w00-c936",
+    "role": "train",
+    "kind": "coarse",
+    "representation": "coarse_9p366_level0:pherc0841-w00-c936",
+    "physical": "0841:pherc0841-w00",
+    "dir": "/workspace/ink9um_prod/data/coarse/PHerc0841/pherc0841-w00-c936"
+   },
+   {
+    "name": "pherc0841-ag0144552896-c936",
+    "role": "train",
+    "kind": "coarse",
+    "representation": "coarse_9p366_level0:pherc0841-ag0144552896-c936",
+    "physical": "0841:pherc0841-ag0144552896",
+    "dir": "/workspace/ink9um_prod/data/coarse/PHerc0841/pherc0841-ag0144552896-c936"
+   },
+   {
+    "name": "pherc0841-ag0174252405-c936",
+    "role": "train",
+    "kind": "coarse",
+    "representation": "coarse_9p366_level0:pherc0841-ag0174252405-c936",
+    "physical": "0841:pherc0841-ag0174252405",
+    "dir": "/workspace/ink9um_prod/data/coarse/PHerc0841/pherc0841-ag0174252405-c936"
+   },
+   {
+    "name": "pherc0814-46527-c936",
+    "role": "train",
+    "kind": "coarse",
+    "representation": "coarse_9p362_level0:pherc0814-46527-c936",
+    "physical": "0814:46527",
+    "dir": "/workspace/ink9um_prod/data/coarse/PHerc0814/pherc0814-46527-c936"
+   },
+   {
+    "name": "pherc0139-w016-c936",
+    "role": "train",
+    "kind": "coarse",
+    "representation": "coarse_9p362_level0:pherc0139-w016-c936",
+    "physical": "0139:w016",
+    "dir": "/workspace/ink9um_prod/data/coarse/PHerc0139/pherc0139-w016-c936"
+   },
+   {
+    "name": "pherc0139-w017-c936",
+    "role": "train",
+    "kind": "coarse",
+    "representation": "coarse_9p362_level0:pherc0139-w017-c936",
+    "physical": "0139:w017",
+    "dir": "/workspace/ink9um_prod/data/coarse/PHerc0139/pherc0139-w017-c936"
+   },
+   {
+    "name": "pherc0139-w043-c936",
+    "role": "train",
+    "kind": "coarse",
+    "representation": "coarse_9p362_level0:pherc0139-w043-c936",
+    "physical": "0139:w043",
+    "dir": "/workspace/ink9um_prod/data/coarse/PHerc0139/pherc0139-w043-c936"
+   },
+   {
+    "name": "pherc0139-w029-c936",
+    "role": "train",
+    "kind": "coarse",
+    "representation": "coarse_9p362_level0:pherc0139-w029-c936",
+    "physical": "0139:w029",
+    "dir": "/workspace/ink9um_prod/data/coarse/PHerc0139/pherc0139-w029-c936"
+   },
+   {
+    "name": "pherc0500p2-1-c936",
+    "role": "validation",
+    "kind": "coarse",
+    "representation": "coarse_9p362_level0:pherc0500p2-1-c936",
+    "physical": "0500P2:pherc0500p2-1",
+    "dir": "/workspace/ink9um_prod/data/validation/pherc0500p2-1-c936"
+   },
+   {
+    "name": "frag1",
+    "role": "train",
+    "kind": "fragment",
+    "dir": "/workspace/ink9um_prod/data/fragments/frag1"
+   },
+   {
+    "name": "frag2",
+    "role": "train",
+    "kind": "fragment",
+    "dir": "/workspace/ink9um_prod/data/fragments/frag2"
+   },
+   {
+    "name": "frag3",
+    "role": "train",
+    "kind": "fragment",
+    "dir": "/workspace/ink9um_prod/data/fragments/frag3"
+   },
+   {
+    "name": "frag4",
+    "role": "train",
+    "kind": "fragment",
+    "dir": "/workspace/ink9um_prod/data/fragments/frag4"
+   },
+   {
+    "name": "frag5",
+    "role": "train",
+    "kind": "fragment",
+    "dir": "/workspace/ink9um_prod/data/fragments/frag5"
+   },
+   {
+    "name": "frag6",
+    "role": "test",
+    "kind": "fragment",
+    "dir": "/workspace/ink9um_prod/data/test/frag6"
+   },
+   {
+    "name": "pherc1667-w013-dls791",
+    "role": "train",
+    "kind": "dls_7p91",
+    "representation": "dls_7p91_level0:pherc1667-w013-dls791",
+    "dir": "/workspace/ink9um_prod/data/gated/dls/pherc1667-w013-dls791"
+   },
+   {
+    "name": "pherc1667-w018-dls791",
+    "role": "train",
+    "kind": "dls_7p91",
+    "representation": "dls_7p91_level0:pherc1667-w018-dls791",
+    "dir": "/workspace/ink9um_prod/data/gated/dls/pherc1667-w018-dls791"
+   },
+   {
+    "name": "pherc1667-w023-dls791",
+    "role": "train",
+    "kind": "dls_7p91",
+    "representation": "dls_7p91_level0:pherc1667-w023-dls791",
+    "dir": "/workspace/ink9um_prod/data/gated/dls/pherc1667-w023-dls791"
+   },
+   {
+    "name": "pherc1667-w028-dls791",
+    "role": "excluded",
+    "kind": "dls_7p91",
+    "representation": "dls_7p91_level0:pherc1667-w028-dls791",
+    "dir": "/workspace/ink9um_prod/data/gated/dls/pherc1667-w028-dls791"
+   },
+   {
+    "name": "pherc1667-w029-dls791",
+    "role": "excluded",
+    "kind": "dls_7p91",
+    "representation": "dls_7p91_level0:pherc1667-w029-dls791",
+    "dir": "/workspace/ink9um_prod/data/gated/dls/pherc1667-w029-dls791"
+   },
+   {
+    "name": "pherc1667-w031-dls791",
+    "role": "train",
+    "kind": "dls_7p91",
+    "representation": "dls_7p91_level0:pherc1667-w031-dls791",
+    "dir": "/workspace/ink9um_prod/data/gated/dls/pherc1667-w031-dls791"
+   },
+   {
+    "name": "phercparis4-w00-dls791",
+    "role": "train",
+    "kind": "dls_7p91",
+    "representation": "dls_7p91_level0:phercparis4-w00-dls791",
+    "dir": "/workspace/ink9um_prod/data/gated/dls/phercparis4-w00-dls791"
+   },
+   {
+    "name": "phercparis4-w01-dls791",
+    "role": "excluded (ink visibility: model-check AUC 0.7431 < 0.75)",
+    "kind": "dls_7p91",
+    "representation": "dls_7p91_level0:phercparis4-w01-dls791",
+    "dir": "/workspace/ink9um_prod/data/gated/dls/phercparis4-w01-dls791"
+   },
+   {
+    "name": "phercparis4-w02-dls791",
+    "role": "excluded (ink visibility: model-check AUC 0.6881 < 0.75)",
+    "kind": "dls_7p91",
+    "representation": "dls_7p91_level0:phercparis4-w02-dls791",
+    "dir": "/workspace/ink9um_prod/data/gated/dls/phercparis4-w02-dls791"
+   },
+   {
+    "name": "phercparis4-w03-dls791",
+    "role": "excluded (ink visibility: model-check AUC 0.6724 < 0.75)",
+    "kind": "dls_7p91",
+    "representation": "dls_7p91_level0:phercparis4-w03-dls791",
+    "dir": "/workspace/ink9um_prod/data/gated/dls/phercparis4-w03-dls791"
+   },
+   {
+    "name": "phercparis4-w05-dls791",
+    "role": "excluded (ink visibility: model-check AUC 0.6928 < 0.75)",
+    "kind": "dls_7p91",
+    "representation": "dls_7p91_level0:phercparis4-w05-dls791",
+    "dir": "/workspace/ink9um_prod/data/gated/dls/phercparis4-w05-dls791"
+   },
+   {
+    "name": "phercparis4-w06-dls791",
+    "role": "excluded (ink visibility: model-check AUC 0.6963 < 0.75)",
+    "kind": "dls_7p91",
+    "representation": "dls_7p91_level0:phercparis4-w06-dls791",
+    "dir": "/workspace/ink9um_prod/data/gated/dls/phercparis4-w06-dls791"
+   },
+   {
+    "name": "phercparis4-w07-dls791",
+    "role": "excluded",
+    "kind": "dls_7p91",
+    "representation": "dls_7p91_level0:phercparis4-w07-dls791",
+    "dir": "/workspace/ink9um_prod/data/gated/dls/phercparis4-w07-dls791"
+   },
+   {
+    "name": "phercparis4-w09-dls791",
+    "role": "train",
+    "kind": "dls_7p91",
+    "representation": "dls_7p91_level0:phercparis4-w09-dls791",
+    "dir": "/workspace/ink9um_prod/data/gated/dls/phercparis4-w09-dls791"
+   }
+  ],
+  "test": {
+   "fragment": "/workspace/ink9um_prod/data/test/frag6",
+   "official_regions": {
+    "pherc0139-w016": "/workspace/ink9um_prod/data/official_validation/pherc0139-w016",
+    "pherc0814-46527": "/workspace/ink9um_prod/data/official_validation/pherc0814-46527",
+    "pherc1667-w029": "/workspace/ink9um_prod/data/official_validation/pherc1667-w029"
+   },
+   "blocks": {
+    "pherc0009b-ag0055754487": {
+     "item": "pherc0009b-ag0055754487",
+     "representation": "fine",
+     "volume": "/workspace/ink9um_prod/data/extra/PHerc0009B/pherc0009b-ag0055754487/surface-volume.zarr",
+     "block_fine_level0": {
+      "axis": 1,
+      "block": [
+       12460,
+       20520
+      ],
+      "gap": [
+       11628,
+       12460
+      ]
+     },
+     "test_scored_mm2": 76.64,
+     "test_ink_mm2": 19.93,
+     "train_scored_mm2": 153.43
+    },
+    "pherc0009b-ag0055754487-c864": {
+     "item": "pherc0009b-ag0055754487-c864",
+     "representation": "coarse",
+     "volume": "/workspace/ink9um_prod/data/coarse/PHerc0009B/pherc0009b-ag0055754487-c864/surface-volume.zarr",
+     "kind": "block"
+    },
+    "pherc0139-w016-c936": {
+     "item": "pherc0139-w016-c936",
+     "representation": "coarse",
+     "volume": "/workspace/ink9um_prod/data/coarse/PHerc0139/pherc0139-w016-c936/surface-volume.zarr",
+     "kind": "official region"
+    },
+    "pherc0814-46527-c936": {
+     "item": "pherc0814-46527-c936",
+     "representation": "coarse",
+     "volume": "/workspace/ink9um_prod/data/coarse/PHerc0814/pherc0814-46527-c936/surface-volume.zarr",
+     "kind": "official region"
+    },
+    "pherc0841-ag0144552896": {
+     "item": "pherc0841-ag0144552896",
+     "representation": "fine",
+     "volume": "/workspace/ink9um_prod/data/extra/PHerc0841/pherc0841-ag0144552896/surface-volume.zarr",
+     "block_fine_level0": {
+      "axis": 0,
+      "block": [
+       10898,
+       18080
+      ],
+      "gap": [
+       10066,
+       10898
+      ]
+     },
+     "test_scored_mm2": 25.95,
+     "test_ink_mm2": 7.93,
+     "train_scored_mm2": 44.47
+    },
+    "pherc0841-ag0144552896-c936": {
+     "item": "pherc0841-ag0144552896-c936",
+     "representation": "coarse",
+     "volume": "/workspace/ink9um_prod/data/coarse/PHerc0841/pherc0841-ag0144552896-c936/surface-volume.zarr",
+     "kind": "block"
+    },
+    "pherc0841-ag0174252405": {
+     "item": "pherc0841-ag0174252405",
+     "representation": "fine",
+     "volume": "/workspace/ink9um_prod/data/extra/PHerc0841/pherc0841-ag0174252405/surface-volume.zarr",
+     "block_fine_level0": {
+      "axis": 1,
+      "block": [
+       10540,
+       19100
+      ],
+      "gap": [
+       9708,
+       10540
+      ]
+     },
+     "test_scored_mm2": 33.71,
+     "test_ink_mm2": 6.62,
+     "train_scored_mm2": 52.54
+    },
+    "pherc0841-ag0174252405-c936": {
+     "item": "pherc0841-ag0174252405-c936",
+     "representation": "coarse",
+     "volume": "/workspace/ink9um_prod/data/coarse/PHerc0841/pherc0841-ag0174252405-c936/surface-volume.zarr",
+     "kind": "block"
+    },
+    "pherc0841-w00": {
+     "item": "pherc0841-w00",
+     "representation": "fine",
+     "volume": "/workspace/ink9um_prod/data/extra/PHerc0841/pherc0841-w00/surface-volume.zarr",
+     "block_fine_level0": {
+      "axis": 0,
+      "block": [
+       10454,
+       16460
+      ],
+      "gap": [
+       9622,
+       10454
+      ]
+     },
+     "test_scored_mm2": 42.2,
+     "test_ink_mm2": 8.78,
+     "train_scored_mm2": 83.04
+    },
+    "pherc0841-w00-c936": {
+     "item": "pherc0841-w00-c936",
+     "representation": "coarse",
+     "volume": "/workspace/ink9um_prod/data/coarse/PHerc0841/pherc0841-w00-c936/surface-volume.zarr",
+     "kind": "block"
+    }
+   }
+  },
+  "coarse": {
+   "pherc0009b-ag0055754487-c864": {
+    "item": "pherc0009b-ag0055754487-c864",
+    "role": "train",
+    "representation": "coarse_8p64_level0:pherc0009b-ag0055754487-c864",
+    "physical": "0009B:pherc0009b-ag0055754487",
+    "volume": "/workspace/ink9um_prod/data/coarse/PHerc0009B/pherc0009b-ag0055754487-c864/surface-volume.zarr",
+    "layers": 31,
+    "pitch_um": 8.64,
+    "crop_yx": [
+     4579,
+     6922,
+     1446,
+     4936
+    ],
+    "registration": {
+     "global_shift_px": [
+      -5,
+      -7
+     ],
+     "phase_corr_peak": 0.073,
+     "tiles": 163,
+     "affine": true,
+     "tiles_kept": 163,
+     "field_D": [
+      [
+       -4.2e-05,
+       -0.000269
+      ],
+      [
+       -4e-05,
+       0.000229
+      ]
+     ],
+     "residual_px_median": 1.0,
+     "residual_px_p90": 2.24,
+     "tiles_after": 163
+    },
+    "affine_A": [
+     [
+      0.9006057666609759,
+      0.00024188419315685655
+     ],
+     [
+      3.6349927607928444e-05,
+      0.8997942356352686
+     ]
+    ],
+    "affine_b": [
+     3.666937482802794,
+     7.192235896692972
+    ],
+    "k2_yx": [
+     0.90057,
+     0.9
+    ],
+    "supervised_mm2": 255.11,
+    "ink_mm2": 56.99,
+    "train_supervised_mm2": 153.21,
+    "test_scored_mm2": 76.63,
+    "accepted": true,
+    "seconds": 45,
+    "model_check": {
+     "checkpoint": "/workspace/ink9um/models/ink9um_r1/ckpt_095000.pth",
+     "auc_stored": 0.9238,
+     "best_shift": [
+      1,
+      2
+     ],
+     "auc_best": 0.9247,
+     "auc_reversed_at_best": 0.5389,
+     "applied": false,
+     "auc_final": 0.9238,
+     "passed": true
+    }
+   },
+   "pherc0841-w00-c936": {
+    "item": "pherc0841-w00-c936",
+    "role": "train",
+    "representation": "coarse_9p366_level0:pherc0841-w00-c936",
+    "physical": "0841:pherc0841-w00",
+    "volume": "/workspace/ink9um_prod/data/coarse/PHerc0841/pherc0841-w00-c936/surface-volume.zarr",
+    "layers": 28,
+    "pitch_um": 9.366,
+    "crop_yx": [
+     90,
+     3771,
+     2321,
+     4260
+    ],
+    "registration": {
+     "global_shift_px": [
+      -6,
+      -8
+     ],
+     "phase_corr_peak": 0.144,
+     "tiles": 145,
+     "affine": true,
+     "tiles_kept": 145,
+     "field_D": [
+      [
+       0.000131,
+       -0.000487
+      ],
+      [
+       0.000218,
+       -0.000134
+      ]
+     ],
+     "residual_px_median": 0.0,
+     "residual_px_p90": 1.0,
+     "tiles_after": 145
+    },
+    "affine_A": [
+     [
+      0.9749909233720211,
+      0.00047457230331094785
+     ],
+     [
+      -0.000212947130265257,
+      0.9749202894336066
+     ]
+    ],
+    "affine_b": [
+     4.91720482713518,
+     7.507627488615652
+    ],
+    "k2_yx": [
+     0.97512,
+     0.97479
+    ],
+    "supervised_mm2": 140.36,
+    "ink_mm2": 31.15,
+    "train_supervised_mm2": 82.93,
+    "test_scored_mm2": 42.19,
+    "accepted": true,
+    "seconds": 27,
+    "same_papyrus_removed": [
+     "pherc0841-ag0144552896",
+     "pherc0841-ag0174252405"
+    ],
+    "model_check": {
+     "checkpoint": "/workspace/ink9um/models/ink9um_r1/ckpt_095000.pth",
+     "auc_stored": 0.934,
+     "best_shift": [
+      0,
+      -1
+     ],
+     "auc_best": 0.9341,
+     "auc_reversed_at_best": 0.5677,
+     "applied": false,
+     "auc_final": 0.934,
+     "passed": true
+    }
+   },
+   "pherc0841-ag0144552896-c936": {
+    "item": "pherc0841-ag0144552896-c936",
+    "role": "train",
+    "representation": "coarse_9p366_level0:pherc0841-ag0144552896-c936",
+    "physical": "0841:pherc0841-ag0144552896",
+    "volume": "/workspace/ink9um_prod/data/coarse/PHerc0841/pherc0841-ag0144552896-c936/surface-volume.zarr",
+    "layers": 28,
+    "pitch_um": 9.366,
+    "crop_yx": [
+     423,
+     3520,
+     1232,
+     3682
+    ],
+    "registration": {
+     "global_shift_px": [
+      -7,
+      -7
+     ],
+     "phase_corr_peak": 0.1,
+     "tiles": 157,
+     "affine": true,
+     "tiles_kept": 157,
+     "field_D": [
+      [
+       0.000164,
+       0.001137
+      ],
+      [
+       0.00016,
+       -0.000635
+      ]
+     ],
+     "residual_px_median": 0.0,
+     "residual_px_p90": 1.0,
+     "tiles_after": 157
+    },
+    "affine_A": [
+     [
+      0.9739785324533199,
+      -0.0011079338037140686
+     ],
+     [
+      -0.0001559173623275179,
+      0.975195204990481
+     ]
+    ],
+    "affine_b": [
+     9.549457394694606,
+     6.113156504121712
+    ],
+    "k2_yx": [
+     0.97414,
+     0.97458
+    ],
+    "supervised_mm2": 86.24,
+    "ink_mm2": 27.9,
+    "train_supervised_mm2": 44.46,
+    "test_scored_mm2": 25.99,
+    "accepted": true,
+    "seconds": 33,
+    "model_check": {
+     "checkpoint": "/workspace/ink9um/models/ink9um_r1/ckpt_095000.pth",
+     "auc_stored": 0.9328,
+     "best_shift": [
+      3,
+      1
+     ],
+     "auc_best": 0.9348,
+     "auc_reversed_at_best": 0.6702,
+     "applied": false,
+     "auc_final": 0.9328,
+     "passed": true
+    }
+   },
+   "pherc0841-ag0174252405-c936": {
+    "item": "pherc0841-ag0174252405-c936",
+    "role": "train",
+    "representation": "coarse_9p366_level0:pherc0841-ag0174252405-c936",
+    "physical": "0841:pherc0841-ag0174252405",
+    "volume": "/workspace/ink9um_prod/data/coarse/PHerc0841/pherc0841-ag0174252405-c936/surface-volume.zarr",
+    "layers": 28,
+    "pitch_um": 9.366,
+    "crop_yx": [
+     33,
+     2583,
+     893,
+     3590
+    ],
+    "registration": {
+     "global_shift_px": [
+      -7,
+      -7
+     ],
+     "phase_corr_peak": 0.096,
+     "tiles": 147,
+     "affine": true,
+     "tiles_kept": 147,
+     "field_D": [
+      [
+       0.000121,
+       0.001441
+      ],
+      [
+       0.000166,
+       -0.000485
+      ]
+     ],
+     "residual_px_median": 0.0,
+     "residual_px_p90": 1.0,
+     "tiles_after": 147
+    },
+    "affine_A": [
+     [
+      0.9746157922959133,
+      -0.0014042681834009754
+     ],
+     [
+      -0.0001619700731644992,
+      0.9749627484466615
+     ]
+    ],
+    "affine_b": [
+     10.207054507825081,
+     6.28790451511662
+    ],
+    "k2_yx": [
+     0.97473,
+     0.97449
+    ],
+    "supervised_mm2": 112.16,
+    "ink_mm2": 25.43,
+    "train_supervised_mm2": 52.47,
+    "test_scored_mm2": 33.73,
+    "accepted": true,
+    "seconds": 28,
+    "model_check": {
+     "checkpoint": "/workspace/ink9um/models/ink9um_r1/ckpt_095000.pth",
+     "auc_stored": 0.9503,
+     "best_shift": [
+      -3,
+      0
+     ],
+     "auc_best": 0.9508,
+     "auc_reversed_at_best": 0.6049,
+     "applied": false,
+     "auc_final": 0.9503,
+     "passed": true
+    }
+   },
+   "pherc0814-46527-c936": {
+    "item": "pherc0814-46527-c936",
+    "role": "train",
+    "representation": "coarse_9p362_level0:pherc0814-46527-c936",
+    "physical": "0814:46527",
+    "volume": "/workspace/ink9um_prod/data/coarse/PHerc0814/pherc0814-46527-c936/surface-volume.zarr",
+    "layers": 28,
+    "pitch_um": 9.362,
+    "crop_yx": [
+     831,
+     2180,
+     0,
+     1814
+    ],
+    "registration": {
+     "global_shift_px": [
+      -8,
+      -8
+     ],
+     "phase_corr_peak": 0.097,
+     "tiles": 31,
+     "affine": true,
+     "tiles_kept": 31,
+     "field_D": [
+      [
+       -0.000467,
+       0.000937
+      ],
+      [
+       -0.000566,
+       -0.000857
+      ]
+     ],
+     "residual_px_median": 0.0,
+     "residual_px_p90": 1.0,
+     "tiles_after": 31
+    },
+    "affine_A": [
+     [
+      0.9775207338040277,
+      -0.0009156329124330018
+     ],
+     [
+      0.0005497295647146139,
+      0.9713372004122872
+     ]
+    ],
+    "affine_b": [
+     8.408550624304176,
+     5.922583679063324
+    ],
+    "k2_yx": [
+     0.97706,
+     0.97051
+    ],
+    "supervised_mm2": 54.32,
+    "ink_mm2": 17.03,
+    "train_supervised_mm2": 26.68,
+    "test_scored_mm2": 14.87,
+    "accepted": true,
+    "seconds": 12,
+    "model_check": {
+     "checkpoint": "/workspace/ink9um/models/ink9um_r1/ckpt_095000.pth",
+     "auc_stored": 0.9857,
+     "best_shift": [
+      -1,
+      0
+     ],
+     "auc_best": 0.9859,
+     "auc_reversed_at_best": 0.5106,
+     "applied": false,
+     "auc_final": 0.9857,
+     "passed": true
+    }
+   },
+   "pherc0139-w016-c936": {
+    "item": "pherc0139-w016-c936",
+    "role": "train",
+    "representation": "coarse_9p362_level0:pherc0139-w016-c936",
+    "physical": "0139:w016",
+    "volume": "/workspace/ink9um_prod/data/coarse/PHerc0139/pherc0139-w016-c936/surface-volume.zarr",
+    "layers": 28,
+    "pitch_um": 9.362,
+    "crop_yx": [
+     4739,
+     5912,
+     1741,
+     4201
+    ],
+    "registration": {
+     "global_shift_px": [
+      -8,
+      -7
+     ],
+     "phase_corr_peak": 0.175,
+     "tiles": 55,
+     "affine": true,
+     "tiles_kept": 55,
+     "field_D": [
+      [
+       -4.7e-05,
+       0.0
+      ],
+      [
+       -0.0,
+       0.000663
+      ]
+     ],
+     "residual_px_median": 0.0,
+     "residual_px_p90": 0.0,
+     "tiles_after": 55
+    },
+    "affine_A": [
+     [
+      0.9723452058675397,
+      0.0
+     ],
+     [
+      1.1077273139639634e-18,
+      0.9724008106673201
+     ]
+    ],
+    "affine_b": [
+     7.50217868609922,
+     8.451560840888664
+    ],
+    "k2_yx": [
+     0.9723,
+     0.97305
+    ],
+    "supervised_mm2": 46.38,
+    "ink_mm2": 10.81,
+    "train_supervised_mm2": 30.12,
+    "test_scored_mm2": 16.51,
+    "accepted": true,
+    "seconds": 21,
+    "model_check": {
+     "checkpoint": "/workspace/ink9um/models/ink9um_r1/ckpt_095000.pth",
+     "auc_stored": 0.9885,
+     "best_shift": [
+      -1,
+      0
+     ],
+     "auc_best": 0.989,
+     "auc_reversed_at_best": 0.4084,
+     "applied": false,
+     "auc_final": 0.9885,
+     "passed": true
+    }
+   },
+   "pherc0139-w017-c936": {
+    "item": "pherc0139-w017-c936",
+    "role": "train",
+    "representation": "coarse_9p362_level0:pherc0139-w017-c936",
+    "physical": "0139:w017",
+    "volume": "/workspace/ink9um_prod/data/coarse/PHerc0139/pherc0139-w017-c936/surface-volume.zarr",
+    "layers": 28,
+    "pitch_um": 9.362,
+    "crop_yx": [
+     2011,
+     4410,
+     2743,
+     5328
+    ],
+    "registration": {
+     "global_shift_px": [
+      -7,
+      -7
+     ],
+     "phase_corr_peak": 0.123,
+     "tiles": 131,
+     "affine": true,
+     "tiles_kept": 131,
+     "field_D": [
+      [
+       -0.000119,
+       -0.000542
+      ],
+      [
+       0.000298,
+       -0.000315
+      ]
+     ],
+     "residual_px_median": 0.0,
+     "residual_px_p90": 1.0,
+     "tiles_after": 132
+    },
+    "affine_A": [
+     [
+      0.9721043060374861,
+      0.0005269342469920767
+     ],
+     [
+      -0.0002904069630426231,
+      0.9734967107565277
+     ]
+    ],
+    "affine_b": [
+     4.636571853128663,
+     7.088976920101278
+    ],
+    "k2_yx": [
+     0.97199,
+     0.97319
+    ],
+    "supervised_mm2": 70.47,
+    "ink_mm2": 21.94,
+    "train_supervised_mm2": 70.47,
+    "test_scored_mm2": 0.0,
+    "accepted": true,
+    "seconds": 23,
+    "model_check": {
+     "checkpoint": "/workspace/ink9um/models/ink9um_r1/ckpt_095000.pth",
+     "auc_stored": 0.9876,
+     "best_shift": [
+      0,
+      0
+     ],
+     "auc_best": 0.9876,
+     "auc_reversed_at_best": 0.526,
+     "applied": false,
+     "auc_final": 0.9876,
+     "passed": true
+    }
+   },
+   "pherc0139-w043-c936": {
+    "item": "pherc0139-w043-c936",
+    "role": "train",
+    "representation": "coarse_9p362_level0:pherc0139-w043-c936",
+    "physical": "0139:w043",
+    "volume": "/workspace/ink9um_prod/data/coarse/PHerc0139/pherc0139-w043-c936/surface-volume.zarr",
+    "layers": 28,
+    "pitch_um": 9.362,
+    "crop_yx": [
+     3348,
+     5537,
+     1726,
+     6863
+    ],
+    "registration": {
+     "global_shift_px": [
+      -9,
+      -9
+     ],
+     "phase_corr_peak": 0.076,
+     "tiles": 222,
+     "affine": true,
+     "tiles_kept": 222,
+     "field_D": [
+      [
+       -0.000256,
+       -0.000327
+      ],
+      [
+       0.000302,
+       -0.000708
+      ]
+     ],
+     "residual_px_median": 1.0,
+     "residual_px_p90": 1.41,
+     "tiles_after": 222
+    },
+    "affine_A": [
+     [
+      0.9708363829525469,
+      0.00031737304974770755
+     ],
+     [
+      -0.00029393790486124927,
+      0.9735952475424889
+     ]
+    ],
+    "affine_b": [
+     5.889864521238774,
+     6.101545293841739
+    ],
+    "k2_yx": [
+     0.97059,
+     0.97291
+    ],
+    "supervised_mm2": 40.14,
+    "ink_mm2": 17.97,
+    "train_supervised_mm2": 40.14,
+    "test_scored_mm2": 0.0,
+    "accepted": true,
+    "seconds": 35,
+    "model_check": {
+     "checkpoint": "/workspace/ink9um/models/ink9um_r1/ckpt_095000.pth",
+     "auc_stored": 0.9558,
+     "best_shift": [
+      -1,
+      0
+     ],
+     "auc_best": 0.9559,
+     "auc_reversed_at_best": 0.5171,
+     "applied": false,
+     "auc_final": 0.9558,
+     "passed": true
+    }
+   },
+   "pherc0139-w029-c936": {
+    "item": "pherc0139-w029-c936",
+    "role": "train",
+    "representation": "coarse_9p362_level0:pherc0139-w029-c936",
+    "physical": "0139:w029",
+    "volume": "/workspace/ink9um_prod/data/coarse/PHerc0139/pherc0139-w029-c936/surface-volume.zarr",
+    "layers": 28,
+    "pitch_um": 9.362,
+    "crop_yx": [
+     181,
+     5031,
+     2208,
+     4609
+    ],
+    "registration": {
+     "global_shift_px": [
+      -8,
+      -8
+     ],
+     "phase_corr_peak": 0.069,
+     "tiles": 212,
+     "affine": true,
+     "tiles_kept": 212,
+     "field_D": [
+      [
+       -0.000326,
+       -0.000709
+      ],
+      [
+       0.000117,
+       -0.000711
+      ]
+     ],
+     "residual_px_median": 1.0,
+     "residual_px_p90": 1.0,
+     "tiles_after": 221
+    },
+    "affine_A": [
+     [
+      0.9735612205885222,
+      0.0006900724867302089
+     ],
+     [
+      -0.00011387451470387936,
+      0.9739925519974562
+     ]
+    ],
+    "affine_b": [
+     4.472483387707994,
+     5.327620851124182
+    ],
+    "k2_yx": [
+     0.97324,
+     0.9733
+    ],
+    "supervised_mm2": 44.24,
+    "ink_mm2": 11.33,
+    "train_supervised_mm2": 44.24,
+    "test_scored_mm2": 0.0,
+    "accepted": true,
+    "seconds": 29,
+    "model_check": {
+     "checkpoint": "/workspace/ink9um/models/ink9um_r1/ckpt_095000.pth",
+     "auc_stored": 0.9776,
+     "best_shift": [
+      -1,
+      1
+     ],
+     "auc_best": 0.9777,
+     "auc_reversed_at_best": 0.4569,
+     "applied": false,
+     "auc_final": 0.9776,
+     "passed": true
+    }
+   },
+   "pherc0500p2-1-c936": {
+    "item": "pherc0500p2-1-c936",
+    "role": "validation",
+    "representation": "coarse_9p362_level0:pherc0500p2-1-c936",
+    "physical": "0500P2:pherc0500p2-1",
+    "volume": "/workspace/ink9um_prod/data/validation/pherc0500p2-1-c936/surface-volume.zarr",
+    "layers": 28,
+    "pitch_um": 9.362,
+    "crop_yx": [
+     1549,
+     5583,
+     0,
+     2905
+    ],
+    "registration": {
+     "global_shift_px": [
+      -8,
+      -8
+     ],
+     "phase_corr_peak": 0.194,
+     "tiles": 218,
+     "affine": true,
+     "tiles_kept": 218,
+     "field_D": [
+      [
+       0.000215,
+       0.000446
+      ],
+      [
+       -7.9e-05,
+       -2.1e-05
+      ]
+     ],
+     "residual_px_median": 0.0,
+     "residual_px_p90": 0.0,
+     "tiles_after": 218
+    },
+    "affine_A": [
+     [
+      1.0524949743502612,
+      -0.0004693430972346542
+     ],
+     [
+      8.326395647321197e-05,
+      1.051537525756356
+     ]
+    ],
+    "affine_b": [
+     9.838913200078464,
+     8.079695389363687
+    ],
+    "k2_yx": [
+     1.05272,
+     1.05152
+    ],
+    "supervised_mm2": 224.17,
+    "ink_mm2": 47.73,
+    "train_supervised_mm2": 0.0,
+    "test_scored_mm2": 0.0,
+    "accepted": true,
+    "seconds": 38,
+    "model_check": {
+     "checkpoint": "/workspace/ink9um/models/ink9um_r1/ckpt_095000.pth",
+     "auc_stored": 0.9471,
+     "best_shift": [
+      -1,
+      0
+     ],
+     "auc_best": 0.9471,
+     "auc_reversed_at_best": 0.5668,
+     "applied": false,
+     "auc_final": 0.9471,
+     "passed": true
+    }
+   }
+  },
+  "dls": {
+   "pherc1667-w013-dls791": {
+    "item": "pherc1667-w013-dls791",
+    "case": "pherc1667-w013",
+    "representation": "dls_7p91_level0:pherc1667-w013-dls791",
+    "accepted": true,
+    "gate": {
+     "peak": true,
+     "shift": true,
+     "profile": true,
+     "residual": true
+    },
+    "gate_ok": true,
+    "phase_corr_peak": 0.064,
+    "shift_px": [
+     4,
+     4
+    ],
+    "registration": {
+     "global_shift_px": [
+      4,
+      4
+     ],
+     "phase_corr_peak": 0.064,
+     "tiles": 1269,
+     "affine": true,
+     "tiles_kept": 1269,
+     "field_D": [
+      [
+       6e-05,
+       -5.9e-05
+      ],
+      [
+       4.8e-05,
+       2.5e-05
+      ]
+     ],
+     "residual_px_median": 1.0,
+     "residual_px_p90": 2.24,
+     "tiles_after": 1263
+    },
+    "affine_A": [
+     [
+      0.8201399034228566,
+      4.80294710105741e-05
+     ],
+     [
+      -3.903874264516801e-05,
+      0.8175636724942738
+     ]
+    ],
+    "affine_b": [
+     -3.013205780090484,
+     -3.114844856567019
+    ],
+    "normal_sign": -1.0,
+    "profile_corr": {
+     "1.0": -0.08375111153518618,
+     "-1.0": 0.945909960451617
+    },
+    "sign_margin": 1.03,
+    "node_step_voxels": [
+     0.989,
+     0.999
+    ],
+    "k2_yx": [
+     0.82019,
+     0.81758
+    ],
+    "crop_yx": [
+     412,
+     9377,
+     225,
+     6343
+    ],
+    "shape": [
+     31,
+     8965,
+     6118
+    ],
+    "uint8_window": [
+     9026.9,
+     53076.0
+    ],
+    "supervised_mm2": 313.41,
+    "ink_mm2": 94.43,
+    "chunks": {
+     "chunks": 4638,
+     "fetched": 4638,
+     "absent": 0,
+     "bytes": 19453181952,
+     "seconds": 196
+    },
+    "seconds": 672,
+    "model_check": {
+     "checkpoint": "/workspace/ink9um/models/ink9um_r1/ckpt_095000.pth",
+     "auc_stored": 0.8647,
+     "best_shift": [
+      -5,
+      -6
+     ],
+     "auc_best": 0.8702,
+     "auc_reversed_at_best": 0.5169,
+     "applied": false,
+     "auc_final": 0.8647,
+     "passed": true
+    },
+    "model_check_wide": {
+     "checkpoint": "/workspace/ink9um/models/ink9um_r1/ckpt_095000.pth",
+     "method": "check tiles",
+     "tiles": 1,
+     "area_share": 1.0,
+     "scored_px": 3000000,
+     "auc_stored": 0.8647,
+     "best_shift": [
+      -5,
+      -6
+     ],
+     "auc_best": 0.8701,
+     "auc_reversed_at_best": 0.5172,
+     "applied": false,
+     "auc_final": 0.8647
+    }
+   },
+   "pherc1667-w018-dls791": {
+    "item": "pherc1667-w018-dls791",
+    "case": "pherc1667-w018",
+    "representation": "dls_7p91_level0:pherc1667-w018-dls791",
+    "accepted": true,
+    "gate": {
+     "peak": true,
+     "shift": true,
+     "profile": true,
+     "residual": true
+    },
+    "gate_ok": true,
+    "phase_corr_peak": 0.065,
+    "shift_px": [
+     4,
+     4
+    ],
+    "registration": {
+     "global_shift_px": [
+      4,
+      4
+     ],
+     "phase_corr_peak": 0.065,
+     "tiles": 7110,
+     "affine": true,
+     "tiles_kept": 7107,
+     "field_D": [
+      [
+       7.4e-05,
+       -5e-06
+      ],
+      [
+       3.4e-05,
+       -7e-06
+      ]
+     ],
+     "residual_px_median": 1.0,
+     "residual_px_p90": 2.24,
+     "tiles_after": 7105
+    },
+    "affine_A": [
+     [
+      0.8199859768531772,
+      4.085406351918858e-06
+     ],
+     [
+      -2.7428019325590958e-05,
+      0.8175059613600125
+     ]
+    ],
+    "affine_b": [
+     -2.9053832197219,
+     -3.3336901844810938
+    ],
+    "normal_sign": -1.0,
+    "profile_corr": {
+     "1.0": -0.36130517249813754,
+     "-1.0": 0.9646329024721991
+    },
+    "sign_margin": 1.326,
+    "node_step_voxels": [
+     0.991,
+     1.0
+    ],
+    "k2_yx": [
+     0.82005,
+     0.8175
+    ],
+    "crop_yx": [
+     770,
+     10393,
+     0,
+     29830
+    ],
+    "shape": [
+     31,
+     9623,
+     29830
+    ],
+    "uint8_window": [
+     9108.6,
+     52881.8
+    ],
+    "supervised_mm2": 1296.66,
+    "ink_mm2": 295.29,
+    "chunks": {
+     "chunks": 9066,
+     "fetched": 152,
+     "absent": 0,
+     "bytes": 637534208,
+     "seconds": 6
+    },
+    "times": {
+     "mesh_keys_s": 100,
+     "fetch_s": 6,
+     "decode_s": 5,
+     "probe_s": 206,
+     "render_s": 163,
+     "window_s": 140,
+     "register_s": 147,
+     "policy_s": 53,
+     "write_s": 105
+    },
+    "seconds": 925,
+    "model_check": {
+     "checkpoint": "/workspace/ink9um/models/ink9um_r1/ckpt_095000.pth",
+     "auc_stored": 0.7749,
+     "best_shift": [
+      -4,
+      -4
+     ],
+     "auc_best": 0.777,
+     "auc_reversed_at_best": 0.5116,
+     "applied": false,
+     "auc_final": 0.7749,
+     "passed": true
+    }
+   },
+   "pherc1667-w023-dls791": {
+    "item": "pherc1667-w023-dls791",
+    "case": "pherc1667-w023",
+    "representation": "dls_7p91_level0:pherc1667-w023-dls791",
+    "accepted": true,
+    "gate": {
+     "peak": true,
+     "shift": true,
+     "profile": true,
+     "residual": true
+    },
+    "gate_ok": true,
+    "phase_corr_peak": 0.06,
+    "shift_px": [
+     4,
+     4
+    ],
+    "registration": {
+     "global_shift_px": [
+      4,
+      4
+     ],
+     "phase_corr_peak": 0.06,
+     "tiles": 6350,
+     "affine": true,
+     "tiles_kept": 6350,
+     "field_D": [
+      [
+       9.1e-05,
+       -1e-06
+      ],
+      [
+       1.9e-05,
+       -1e-05
+      ]
+     ],
+     "residual_px_median": 1.41,
+     "residual_px_p90": 2.24,
+     "tiles_after": 6342
+    },
+    "affine_A": [
+     [
+      0.8200662881233075,
+      4.811672814631087e-07
+     ],
+     [
+      -1.5750893840580446e-05,
+      0.8175800653800406
+     ]
+    ],
+    "affine_b": [
+     -2.794903208371067,
+     -3.6792426267772984
+    ],
+    "normal_sign": -1.0,
+    "profile_corr": {
+     "1.0": -0.06335019043376114,
+     "-1.0": 0.9656125778619967
+    },
+    "sign_margin": 1.029,
+    "node_step_voxels": [
+     0.991,
+     1.001
+    ],
+    "k2_yx": [
+     0.82014,
+     0.81757
+    ],
+    "crop_yx": [
+     1551,
+     10095,
+     1223,
+     31300
+    ],
+    "shape": [
+     31,
+     8544,
+     30077
+    ],
+    "uint8_window": [
+     8496.9,
+     55481.0
+    ],
+    "supervised_mm2": 504.32,
+    "ink_mm2": 120.93,
+    "chunks": {
+     "chunks": 9214,
+     "fetched": 9214,
+     "absent": 0,
+     "bytes": 38646317056,
+     "seconds": 321
+    },
+    "times": {
+     "mesh_keys_s": 38,
+     "fetch_s": 321,
+     "decode_s": 5,
+     "probe_s": 10,
+     "render_s": 132,
+     "register_s": 134,
+     "policy_s": 44,
+     "write_s": 72
+    },
+    "seconds": 756,
+    "model_check": {
+     "checkpoint": "/workspace/ink9um/models/ink9um_r1/ckpt_095000.pth",
+     "auc_stored": 0.811,
+     "best_shift": [
+      -1,
+      -4
+     ],
+     "auc_best": 0.8119,
+     "auc_reversed_at_best": 0.5405,
+     "applied": false,
+     "auc_final": 0.811,
+     "passed": true
+    }
+   },
+   "pherc1667-w028-dls791": {
+    "item": "pherc1667-w028-dls791",
+    "case": "pherc1667-w028",
+    "representation": "dls_7p91_level0:pherc1667-w028-dls791",
+    "accepted": false,
+    "build_refused": "holds or touches a held-out area (same-papyrus guard)"
+   },
+   "pherc1667-w029-dls791": {
+    "item": "pherc1667-w029-dls791",
+    "case": "pherc1667-w029",
+    "representation": "dls_7p91_level0:pherc1667-w029-dls791",
+    "accepted": false,
+    "build_refused": "holds or touches a held-out area (same-papyrus guard)"
+   },
+   "pherc1667-w031-dls791": {
+    "item": "pherc1667-w031-dls791",
+    "case": "pherc1667-w031",
+    "representation": "dls_7p91_level0:pherc1667-w031-dls791",
+    "accepted": true,
+    "gate": {
+     "peak": true,
+     "shift": true,
+     "profile": true,
+     "residual": true
+    },
+    "gate_ok": true,
+    "phase_corr_peak": 0.061,
+    "shift_px": [
+     5,
+     4
+    ],
+    "registration": {
+     "global_shift_px": [
+      5,
+      4
+     ],
+     "phase_corr_peak": 0.061,
+     "tiles": 741,
+     "affine": true,
+     "tiles_kept": 740,
+     "field_D": [
+      [
+       0.000119,
+       0.000479
+      ],
+      [
+       -1.1e-05,
+       -0.000335
+      ]
+     ],
+     "residual_px_median": 1.0,
+     "residual_px_p90": 1.41,
+     "tiles_after": 740
+    },
+    "affine_A": [
+     [
+      0.8203927772671569,
+      -0.00039341427343874834
+     ],
+     [
+      8.755779726254681e-06,
+      0.8178553924930202
+     ]
+    ],
+    "affine_b": [
+     -1.1973976894276168,
+     -5.202217502465137
+    ],
+    "normal_sign": -1.0,
+    "profile_corr": {
+     "1.0": 0.4699885503587303,
+     "-1.0": 0.9785137011192777
+    },
+    "sign_margin": 0.509,
+    "node_step_voxels": [
+     0.985,
+     0.993
+    ],
+    "k2_yx": [
+     0.82049,
+     0.81758
+    ],
+    "crop_yx": [
+     3005,
+     9019,
+     1366,
+     7679
+    ],
+    "shape": [
+     31,
+     6014,
+     6313
+    ],
+    "uint8_window": [
+     8720.0,
+     58144.3
+    ],
+    "supervised_mm2": 244.48,
+    "ink_mm2": 58.19,
+    "chunks": {
+     "chunks": 3805,
+     "fetched": 3805,
+     "absent": 0,
+     "bytes": 15959326720,
+     "seconds": 129
+    },
+    "times": {
+     "mesh_keys_s": 8,
+     "fetch_s": 129,
+     "decode_s": 2,
+     "probe_s": 4,
+     "render_s": 17,
+     "register_s": 18,
+     "policy_s": 6,
+     "write_s": 11
+    },
+    "seconds": 195,
+    "model_check": {
+     "checkpoint": "/workspace/ink9um/models/ink9um_r1/ckpt_095000.pth",
+     "auc_stored": 0.8702,
+     "best_shift": [
+      0,
+      -3
+     ],
+     "auc_best": 0.8709,
+     "auc_reversed_at_best": 0.488,
+     "applied": false,
+     "auc_final": 0.8702,
+     "passed": true
+    }
+   },
+   "phercparis4-w00-dls791": {
+    "item": "phercparis4-w00-dls791",
+    "case": "phercparis4-w00",
+    "representation": "dls_7p91_level0:phercparis4-w00-dls791",
+    "accepted": true,
+    "gate": {
+     "peak": true,
+     "shift": true,
+     "profile": true,
+     "residual": true
+    },
+    "gate_ok": true,
+    "phase_corr_peak": 0.0430000014603138,
+    "shift_px": [
+     3,
+     3
+    ],
+    "registration": {
+     "global_shift_px": [
+      3,
+      3
+     ],
+     "phase_corr_peak": 0.0430000014603138,
+     "tiles": 1588,
+     "affine": true,
+     "tiles_kept": 1550,
+     "field_D": [
+      [
+       0.000225,
+       5e-06
+      ],
+      [
+       -6.4e-05,
+       -3.6e-05
+      ]
+     ],
+     "residual_px_median": 1.0,
+     "residual_px_p90": 2.0,
+     "tiles_after": 1583
+    },
+    "affine_A": [
+     [
+      0.8151229488812013,
+      -3.830123122119958e-06
+     ],
+     [
+      5.173101459479775e-05,
+      0.8139394097883889
+     ]
+    ],
+    "affine_b": [
+     -1.7429414689398048,
+     -3.2364089832374705
+    ],
+    "normal_sign": 1.0,
+    "profile_corr": {
+     "1.0": 0.9975116796197261,
+     "-1.0": -0.9835923471115661
+    },
+    "sign_margin": 1.981,
+    "node_step_voxels": [
+     0.995,
+     0.999
+    ],
+    "k2_yx": [
+     0.81531,
+     0.81391
+    ],
+    "crop_yx": [
+     644,
+     7040,
+     464,
+     12577
+    ],
+    "shape": [
+     31,
+     6396,
+     12113
+    ],
+    "uint8_window": [
+     0.0,
+     255.0
+    ],
+    "supervised_mm2": 546.85,
+    "ink_mm2": 125.94,
+    "chunks": {
+     "chunks": 2665,
+     "fetched": 2665,
+     "absent": 0,
+     "bytes": 2056163209,
+     "seconds": 68
+    },
+    "times": {
+     "mesh_keys_s": 15,
+     "fetch_s": 68,
+     "decode_s": 1,
+     "probe_s": 4,
+     "render_s": 16,
+     "register_s": 15,
+     "policy_s": 14,
+     "write_s": 18
+    },
+    "seconds": 150,
+    "model_check": {
+     "checkpoint": "/workspace/ink9um/models/ink9um_r1/ckpt_095000.pth",
+     "auc_stored": 0.7631,
+     "best_shift": [
+      -2,
+      1
+     ],
+     "auc_best": 0.7633,
+     "auc_reversed_at_best": 0.4864,
+     "applied": false,
+     "auc_final": 0.7631,
+     "passed": true
+    }
+   },
+   "phercparis4-w01-dls791": {
+    "item": "phercparis4-w01-dls791",
+    "case": "phercparis4-w01",
+    "representation": "dls_7p91_level0:phercparis4-w01-dls791",
+    "accepted": true,
+    "gate": {
+     "peak": true,
+     "shift": true,
+     "profile": true,
+     "residual": true
+    },
+    "gate_ok": true,
+    "phase_corr_peak": 0.04800000041723251,
+    "shift_px": [
+     3,
+     3
+    ],
+    "registration": {
+     "global_shift_px": [
+      3,
+      3
+     ],
+     "phase_corr_peak": 0.04800000041723251,
+     "tiles": 3319,
+     "affine": true,
+     "tiles_kept": 3277,
+     "field_D": [
+      [
+       5.7e-05,
+       -1e-06
+      ],
+      [
+       -4.3e-05,
+       -4.1e-05
+      ]
+     ],
+     "residual_px_median": 1.0,
+     "residual_px_p90": 2.0,
+     "tiles_after": 3286
+    },
+    "affine_A": [
+     [
+      0.8150306139644894,
+      5.999003522398693e-07
+     ],
+     [
+      3.480911281163469e-05,
+      0.8139871676807152
+     ]
+    ],
+    "affine_b": [
+     -2.3388688967930253,
+     -3.1673655206578655
+    ],
+    "normal_sign": 1.0,
+    "profile_corr": {
+     "1.0": 0.9657366610958238,
+     "-1.0": -0.7416607044330429
+    },
+    "sign_margin": 1.707,
+    "node_step_voxels": [
+     0.996,
+     1.0
+    ],
+    "k2_yx": [
+     0.81508,
+     0.81395
+    ],
+    "crop_yx": [
+     74,
+     15520,
+     97,
+     10270
+    ],
+    "shape": [
+     31,
+     15446,
+     10173
+    ],
+    "uint8_window": [
+     0.0,
+     255.0
+    ],
+    "supervised_mm2": 779.16,
+    "ink_mm2": 203.88,
+    "chunks": {
+     "chunks": 6395,
+     "fetched": 6395,
+     "absent": 0,
+     "bytes": 4943113070,
+     "seconds": 200
+    },
+    "times": {
+     "mesh_keys_s": 19,
+     "fetch_s": 200,
+     "decode_s": 3,
+     "probe_s": 6,
+     "render_s": 33,
+     "register_s": 22,
+     "policy_s": 26,
+     "write_s": 38
+    },
+    "seconds": 347,
+    "model_check": {
+     "checkpoint": "/workspace/ink9um/models/ink9um_r1/ckpt_095000.pth",
+     "auc_stored": 0.7431,
+     "best_shift": [
+      -1,
+      0
+     ],
+     "auc_best": 0.7432,
+     "auc_reversed_at_best": 0.5132,
+     "applied": false,
+     "auc_final": 0.7431,
+     "passed": true
+    }
+   },
+   "phercparis4-w02-dls791": {
+    "item": "phercparis4-w02-dls791",
+    "case": "phercparis4-w02",
+    "representation": "dls_7p91_level0:phercparis4-w02-dls791",
+    "accepted": true,
+    "gate": {
+     "peak": true,
+     "shift": true,
+     "profile": true,
+     "residual": true
+    },
+    "gate_ok": true,
+    "phase_corr_peak": 0.054999999701976776,
+    "shift_px": [
+     3,
+     3
+    ],
+    "registration": {
+     "global_shift_px": [
+      3,
+      3
+     ],
+     "phase_corr_peak": 0.054999999701976776,
+     "tiles": 2493,
+     "affine": true,
+     "tiles_kept": 2493,
+     "field_D": [
+      [
+       3.4e-05,
+       3e-06
+      ],
+      [
+       -4.9e-05,
+       -7e-06
+      ]
+     ],
+     "residual_px_median": 1.0,
+     "residual_px_p90": 1.41,
+     "tiles_after": 2491
+    },
+    "affine_A": [
+     [
+      0.8153350902424733,
+      -2.216403530042825e-06
+     ],
+     [
+      3.9564682628406e-05,
+      0.8139848439342133
+     ]
+    ],
+    "affine_b": [
+     -2.6383601166815667,
+     -2.9331257269200623
+    ],
+    "normal_sign": 1.0,
+    "profile_corr": {
+     "1.0": 0.9194340418847771,
+     "-1.0": -0.929630675819968
+    },
+    "sign_margin": 1.849,
+    "node_step_voxels": [
+     0.995,
+     0.999
+    ],
+    "k2_yx": [
+     0.81536,
+     0.81398
+    ],
+    "crop_yx": [
+     416,
+     10480,
+     2310,
+     13520
+    ],
+    "shape": [
+     31,
+     10064,
+     11210
+    ],
+    "uint8_window": [
+     0.0,
+     255.0
+    ],
+    "supervised_mm2": 437.37,
+    "ink_mm2": 102.4,
+    "chunks": {
+     "chunks": 4530,
+     "fetched": 4530,
+     "absent": 0,
+     "bytes": 3519645196,
+     "seconds": 113
+    },
+    "times": {
+     "mesh_keys_s": 15,
+     "fetch_s": 113,
+     "decode_s": 2,
+     "probe_s": 4,
+     "render_s": 20,
+     "register_s": 15,
+     "policy_s": 18,
+     "write_s": 25
+    },
+    "seconds": 213,
+    "model_check": {
+     "checkpoint": "/workspace/ink9um/models/ink9um_r1/ckpt_095000.pth",
+     "auc_stored": 0.6881,
+     "best_shift": [
+      6,
+      -1
+     ],
+     "auc_best": 0.6902,
+     "auc_reversed_at_best": 0.5339,
+     "applied": false,
+     "auc_final": 0.6881,
+     "passed": true
+    },
+    "model_check_wide": {
+     "checkpoint": "/workspace/ink9um/models/ink9um_r1/ckpt_095000.pth",
+     "method": "check tiles",
+     "tiles": 4,
+     "area_share": 0.084,
+     "scored_px": 2852401,
+     "auc_stored": 0.7437,
+     "best_shift": [
+      6,
+      -2
+     ],
+     "auc_best": 0.7461,
+     "auc_reversed_at_best": 0.4925,
+     "applied": false,
+     "auc_final": 0.7437
+    }
+   },
+   "phercparis4-w03-dls791": {
+    "item": "phercparis4-w03-dls791",
+    "case": "phercparis4-w03",
+    "representation": "dls_7p91_level0:phercparis4-w03-dls791",
+    "accepted": true,
+    "gate": {
+     "peak": true,
+     "shift": true,
+     "profile": true,
+     "residual": true
+    },
+    "gate_ok": true,
+    "phase_corr_peak": 0.05999999865889549,
+    "shift_px": [
+     3,
+     3
+    ],
+    "registration": {
+     "global_shift_px": [
+      3,
+      3
+     ],
+     "phase_corr_peak": 0.05999999865889549,
+     "tiles": 2606,
+     "affine": true,
+     "tiles_kept": 2606,
+     "field_D": [
+      [
+       1.2e-05,
+       2e-06
+      ],
+      [
+       -4e-05,
+       -8e-06
+      ]
+     ],
+     "residual_px_median": 1.0,
+     "residual_px_p90": 1.41,
+     "tiles_after": 2593
+    },
+    "affine_A": [
+     [
+      0.8151045308635211,
+      -1.896369018845063e-06
+     ],
+     [
+      3.233420756873542e-05,
+      0.8138567652925235
+     ]
+    ],
+    "affine_b": [
+     -2.721081838319164,
+     -2.847797482604716
+    ],
+    "normal_sign": 1.0,
+    "profile_corr": {
+     "1.0": 0.963954288052094,
+     "-1.0": -0.9266155195158281
+    },
+    "sign_margin": 1.891,
+    "node_step_voxels": [
+     0.995,
+     1.001
+    ],
+    "k2_yx": [
+     0.81511,
+     0.81385
+    ],
+    "crop_yx": [
+     509,
+     10170,
+     1377,
+     12374
+    ],
+    "shape": [
+     31,
+     9661,
+     10997
+    ],
+    "uint8_window": [
+     0.0,
+     255.0
+    ],
+    "supervised_mm2": 581.87,
+    "ink_mm2": 200.43,
+    "chunks": {
+     "chunks": 4951,
+     "fetched": 4951,
+     "absent": 0,
+     "bytes": 3836491316,
+     "seconds": 125
+    },
+    "times": {
+     "mesh_keys_s": 14,
+     "fetch_s": 125,
+     "decode_s": 2,
+     "probe_s": 5,
+     "render_s": 21,
+     "register_s": 16,
+     "policy_s": 18,
+     "write_s": 26
+    },
+    "seconds": 227,
+    "model_check": {
+     "checkpoint": "/workspace/ink9um/models/ink9um_r1/ckpt_095000.pth",
+     "auc_stored": 0.6724,
+     "best_shift": [
+      6,
+      0
+     ],
+     "auc_best": 0.6739,
+     "auc_reversed_at_best": 0.5094,
+     "applied": false,
+     "auc_final": 0.6724,
+     "passed": true
+    },
+    "model_check_wide": {
+     "checkpoint": "/workspace/ink9um/models/ink9um_r1/ckpt_095000.pth",
+     "method": "check tiles",
+     "tiles": 4,
+     "area_share": 0.089,
+     "scored_px": 3000000,
+     "auc_stored": 0.6677,
+     "best_shift": [
+      12,
+      0
+     ],
+     "auc_best": 0.675,
+     "auc_reversed_at_best": 0.5176,
+     "applied": false,
+     "auc_final": 0.6677
+    }
+   },
+   "phercparis4-w05-dls791": {
+    "item": "phercparis4-w05-dls791",
+    "case": "phercparis4-w05",
+    "representation": "dls_7p91_level0:phercparis4-w05-dls791",
+    "accepted": true,
+    "gate": {
+     "peak": true,
+     "shift": true,
+     "profile": true,
+     "residual": true
+    },
+    "gate_ok": true,
+    "phase_corr_peak": 0.052000001072883606,
+    "shift_px": [
+     3,
+     3
+    ],
+    "registration": {
+     "global_shift_px": [
+      3,
+      3
+     ],
+     "phase_corr_peak": 0.052000001072883606,
+     "tiles": 6362,
+     "affine": true,
+     "tiles_kept": 6362,
+     "field_D": [
+      [
+       4.4e-05,
+       -2e-06
+      ],
+      [
+       -3.6e-05,
+       1e-06
+      ]
+     ],
+     "residual_px_median": 1.0,
+     "residual_px_p90": 1.41,
+     "tiles_after": 6377
+    },
+    "affine_A": [
+     [
+      0.8151119836154481,
+      1.2990919577357836e-06
+     ],
+     [
+      2.9650851770420647e-05,
+      0.8138430167406225
+     ]
+    ],
+    "affine_b": [
+     -2.438144681576294,
+     -2.907813620431943
+    ],
+    "normal_sign": 1.0,
+    "profile_corr": {
+     "1.0": 0.8038768493609957,
+     "-1.0": 0.15373309595767398
+    },
+    "sign_margin": 0.65,
+    "node_step_voxels": [
+     0.995,
+     0.999
+    ],
+    "k2_yx": [
+     0.81515,
+     0.81384
+    ],
+    "crop_yx": [
+     1795,
+     15261,
+     3345,
+     22636
+    ],
+    "shape": [
+     31,
+     13466,
+     19291
+    ],
+    "uint8_window": [
+     0.0,
+     255.0
+    ],
+    "supervised_mm2": 3011.63,
+    "ink_mm2": 635.43,
+    "chunks": {
+     "chunks": 9283,
+     "fetched": 9283,
+     "absent": 0,
+     "bytes": 7128516175,
+     "seconds": 262
+    },
+    "times": {
+     "mesh_keys_s": 37,
+     "fetch_s": 262,
+     "decode_s": 4,
+     "probe_s": 11,
+     "render_s": 68,
+     "register_s": 43,
+     "policy_s": 52,
+     "write_s": 43
+    },
+    "seconds": 520,
+    "model_check": {
+     "checkpoint": "/workspace/ink9um/models/ink9um_r1/ckpt_095000.pth",
+     "auc_stored": 0.6928,
+     "best_shift": [
+      -4,
+      -1
+     ],
+     "auc_best": 0.6932,
+     "auc_reversed_at_best": 0.502,
+     "applied": false,
+     "auc_final": 0.6928,
+     "passed": true
+    }
+   },
+   "phercparis4-w06-dls791": {
+    "item": "phercparis4-w06-dls791",
+    "case": "phercparis4-w06",
+    "representation": "dls_7p91_level0:phercparis4-w06-dls791",
+    "accepted": true,
+    "gate": {
+     "peak": true,
+     "shift": true,
+     "profile": true,
+     "residual": true
+    },
+    "gate_ok": true,
+    "phase_corr_peak": 0.04399999976158142,
+    "shift_px": [
+     3,
+     3
+    ],
+    "registration": {
+     "global_shift_px": [
+      3,
+      3
+     ],
+     "phase_corr_peak": 0.04399999976158142,
+     "tiles": 3258,
+     "affine": true,
+     "tiles_kept": 3247,
+     "field_D": [
+      [
+       7.1e-05,
+       9e-06
+      ],
+      [
+       -3.7e-05,
+       4.2e-05
+      ]
+     ],
+     "residual_px_median": 1.0,
+     "residual_px_p90": 2.0,
+     "tiles_after": 3261
+    },
+    "affine_A": [
+     [
+      0.8151597128620769,
+      -7.463615357372923e-06
+     ],
+     [
+      3.030142556914591e-05,
+      0.8138906881012791
+     ]
+    ],
+    "affine_b": [
+     -2.101798475492734,
+     -2.8136429096213265
+    ],
+    "normal_sign": 1.0,
+    "profile_corr": {
+     "1.0": 0.9917709476044104,
+     "-1.0": -0.11098528188248738
+    },
+    "sign_margin": 1.103,
+    "node_step_voxels": [
+     0.995,
+     0.999
+    ],
+    "k2_yx": [
+     0.81522,
+     0.81393
+    ],
+    "crop_yx": [
+     232,
+     15640,
+     1863,
+     11294
+    ],
+    "shape": [
+     31,
+     15408,
+     9431
+    ],
+    "uint8_window": [
+     0.0,
+     255.0
+    ],
+    "supervised_mm2": 1043.61,
+    "ink_mm2": 324.43,
+    "chunks": {
+     "chunks": 9340,
+     "fetched": 9340,
+     "absent": 0,
+     "bytes": 7203364724,
+     "seconds": 254
+    },
+    "times": {
+     "mesh_keys_s": 19,
+     "fetch_s": 254,
+     "decode_s": 4,
+     "probe_s": 7,
+     "render_s": 33,
+     "register_s": 22,
+     "policy_s": 26,
+     "write_s": 30
+    },
+    "seconds": 394,
+    "model_check": {
+     "checkpoint": "/workspace/ink9um/models/ink9um_r1/ckpt_095000.pth",
+     "auc_stored": 0.6963,
+     "best_shift": [
+      2,
+      -2
+     ],
+     "auc_best": 0.6967,
+     "auc_reversed_at_best": 0.5089,
+     "applied": false,
+     "auc_final": 0.6963,
+     "passed": true
+    }
+   },
+   "phercparis4-w07-dls791": {
+    "item": "phercparis4-w07-dls791",
+    "case": "phercparis4-w07",
+    "representation": "dls_7p91_level0:phercparis4-w07-dls791",
+    "accepted": false,
+    "gate": {
+     "peak": true,
+     "shift": true,
+     "profile": true,
+     "residual": true
+    },
+    "gate_ok": true,
+    "phase_corr_peak": 0.04899999871850014,
+    "shift_px": [
+     3,
+     3
+    ],
+    "registration": {
+     "global_shift_px": [
+      3,
+      3
+     ],
+     "phase_corr_peak": 0.04899999871850014,
+     "tiles": 9959,
+     "affine": true,
+     "tiles_kept": 9959,
+     "field_D": [
+      [
+       5.7e-05,
+       0.0
+      ],
+      [
+       -5.8e-05,
+       -1e-06
+      ]
+     ],
+     "residual_px_median": 1.0,
+     "residual_px_p90": 2.0,
+     "tiles_after": 9986
+    },
+    "affine_A": [
+     [
+      0.8151167559742446,
+      -2.287430349336961e-07
+     ],
+     [
+      4.727520820065351e-05,
+      0.8138181500570693
+     ]
+    ],
+    "affine_b": [
+     -2.2817582520282675,
+     -3.1975095951943917
+    ],
+    "normal_sign": 1.0,
+    "profile_corr": {
+     "1.0": 0.964899725323792,
+     "-1.0": -0.9265002216147392
+    },
+    "sign_margin": 1.891,
+    "node_step_voxels": [
+     0.993,
+     0.999
+    ],
+    "k2_yx": [
+     0.81516,
+     0.81382
+    ],
+    "crop_yx": [
+     1741,
+     15811,
+     2523,
+     31229
+    ],
+    "shape": [
+     31,
+     14070,
+     28706
+    ],
+    "uint8_window": [
+     0.0,
+     255.0
+    ],
+    "supervised_mm2": 1509.46,
+    "ink_mm2": 473.72,
+    "chunks": {
+     "chunks": 12219,
+     "fetched": 12219,
+     "absent": 0,
+     "bytes": 9438376540,
+     "seconds": 347
+    },
+    "times": {
+     "mesh_keys_s": 63,
+     "fetch_s": 347,
+     "decode_s": 5,
+     "probe_s": 14,
+     "render_s": 114,
+     "register_s": 57,
+     "policy_s": 70,
+     "write_s": 46
+    },
+    "seconds": 716,
+    "model_check": {
+     "checkpoint": "/workspace/ink9um/models/ink9um_r1/ckpt_095000.pth",
+     "method": "check tiles",
+     "tiles": 4,
+     "area_share": 0.023,
+     "scored_px": 3000000,
+     "auc_stored": 0.6339,
+     "best_shift": [
+      10,
+      -2
+     ],
+     "auc_best": 0.6357,
+     "auc_reversed_at_best": 0.5218,
+     "applied": false,
+     "auc_final": 0.6339,
+     "passed": false
+    }
+   },
+   "phercparis4-w09-dls791": {
+    "item": "phercparis4-w09-dls791",
+    "case": "phercparis4-w09",
+    "representation": "dls_7p91_level0:phercparis4-w09-dls791",
+    "accepted": true,
+    "gate": {
+     "peak": true,
+     "shift": true,
+     "profile": true,
+     "residual": true
+    },
+    "gate_ok": true,
+    "phase_corr_peak": 0.054999999701976776,
+    "shift_px": [
+     3,
+     4
+    ],
+    "registration": {
+     "global_shift_px": [
+      3,
+      4
+     ],
+     "phase_corr_peak": 0.054999999701976776,
+     "tiles": 2805,
+     "affine": true,
+     "tiles_kept": 2805,
+     "field_D": [
+      [
+       0.000111,
+       2e-06
+      ],
+      [
+       -3.6e-05,
+       -8e-05
+      ]
+     ],
+     "residual_px_median": 1.0,
+     "residual_px_p90": 2.0,
+     "tiles_after": 2808
+    },
+    "affine_A": [
+     [
+      0.8149503612009731,
+      -1.3684510373473848e-06
+     ],
+     [
+      2.926767214282036e-05,
+      0.8140686497145875
+     ]
+    ],
+    "affine_b": [
+     -2.1671727286870155,
+     -4.061426607959837
+    ],
+    "normal_sign": 1.0,
+    "profile_corr": {
+     "1.0": 0.9647256816990525,
+     "-1.0": -0.5839107561302332
+    },
+    "sign_margin": 1.549,
+    "node_step_voxels": [
+     0.992,
+     0.999
+    ],
+    "k2_yx": [
+     0.81504,
+     0.814
+    ],
+    "crop_yx": [
+     1157,
+     8674,
+     8062,
+     22676
+    ],
+    "shape": [
+     31,
+     7517,
+     14614
+    ],
+    "uint8_window": [
+     0.0,
+     255.0
+    ],
+    "supervised_mm2": 494.0,
+    "ink_mm2": 140.3,
+    "chunks": {
+     "chunks": 6567,
+     "fetched": 6567,
+     "absent": 0,
+     "bytes": 5015339306,
+     "seconds": 165
+    },
+    "times": {
+     "mesh_keys_s": 18,
+     "fetch_s": 165,
+     "decode_s": 2,
+     "probe_s": 4,
+     "render_s": 26,
+     "register_s": 20,
+     "policy_s": 16,
+     "write_s": 21
+    },
+    "seconds": 272,
+    "model_check": {
+     "checkpoint": "/workspace/ink9um/models/ink9um_r1/ckpt_095000.pth",
+     "method": "check tiles",
+     "tiles": 4,
+     "area_share": 0.086,
+     "scored_px": 2860651,
+     "auc_stored": 0.7885,
+     "best_shift": [
+      -5,
+      -4
+     ],
+     "auc_best": 0.7911,
+     "auc_reversed_at_best": 0.4677,
+     "applied": false,
+     "auc_final": 0.7885,
+     "passed": true
+    }
+   }
+  },
+  "same_papyrus_guard": {
+   "same_papyrus_um": 15.0,
+   "min_dup_mm2": 0.05,
+   "pairs": [
+    {
+     "area": "pherc0841-w00",
+     "owner": "pherc0841-w00",
+     "target": "pherc0841-ag0144552896",
+     "frame": "PHerc0841:20260319124803",
+     "supervised_px": 481359,
+     "near_px": 0,
+     "removed_px": 0,
+     "removed_mm2": 0.0
+    },
+    {
+     "area": "pherc0841-w00",
+     "owner": "pherc0841-w00",
+     "target": "pherc0841-ag0174252405",
+     "frame": "PHerc0841:20260319124803",
+     "supervised_px": 568696,
+     "near_px": 0,
+     "removed_px": 0,
+     "removed_mm2": 0.0
+    },
+    {
+     "area": "pherc0841-ag0144552896",
+     "owner": "pherc0841-ag0144552896",
+     "target": "pherc0841-w00",
+     "frame": "PHerc0841:20260319124803",
+     "supervised_px": 898820,
+     "near_px": 9791,
+     "removed_px": 9795,
+     "removed_mm2": 0.905
+    },
+    {
+     "area": "pherc0841-ag0144552896",
+     "owner": "pherc0841-ag0144552896",
+     "target": "pherc0841-ag0174252405",
+     "frame": "PHerc0841:20260319124803",
+     "supervised_px": 568696,
+     "near_px": 0,
+     "removed_px": 0,
+     "removed_mm2": 0.0
+    },
+    {
+     "area": "pherc0841-ag0174252405",
+     "owner": "pherc0841-ag0174252405",
+     "target": "pherc0841-w00",
+     "frame": "PHerc0841:20260319124803",
+     "supervised_px": 889025,
+     "near_px": 20183,
+     "removed_px": 20200,
+     "removed_mm2": 1.866
+    },
+    {
+     "area": "pherc0841-ag0174252405",
+     "owner": "pherc0841-ag0174252405",
+     "target": "pherc0841-ag0144552896",
+     "frame": "PHerc0841:20260319124803",
+     "supervised_px": 481359,
+     "near_px": 0,
+     "removed_px": 0,
+     "removed_mm2": 0.0
+    },
+    {
+     "area": "pherc0139-w016",
+     "owner": "pherc0139-w016",
+     "target": "pherc0139-w017",
+     "frame": "PHerc0139:20260102150214",
+     "supervised_px": 760923,
+     "near_px": 0,
+     "removed_px": 0,
+     "removed_mm2": 0.0
+    },
+    {
+     "area": "pherc0139-w016",
+     "owner": "pherc0139-w016",
+     "target": "pherc0139-w028",
+     "frame": "PHerc0139:20260102150214",
+     "supervised_px": 1756635,
+     "near_px": 0,
+     "removed_px": 0,
+     "removed_mm2": 0.0
+    },
+    {
+     "area": "pherc0139-w016",
+     "owner": "pherc0139-w016",
+     "target": "pherc0139-w029",
+     "frame": "PHerc0139:20260102150214",
+     "supervised_px": 478776,
+     "near_px": 0,
+     "removed_px": 0,
+     "removed_mm2": 0.0
+    },
+    {
+     "area": "pherc0139-w016",
+     "owner": "pherc0139-w016",
+     "target": "pherc0139-w035",
+     "frame": "PHerc0139:20260102150214",
+     "supervised_px": 1018807,
+     "near_px": 0,
+     "removed_px": 0,
+     "removed_mm2": 0.0
+    },
+    {
+     "area": "pherc0139-w016",
+     "owner": "pherc0139-w016",
+     "target": "pherc0139-w039",
+     "frame": "PHerc0139:20260102150214",
+     "supervised_px": 546650,
+     "near_px": 0,
+     "removed_px": 0,
+     "removed_mm2": 0.0
+    },
+    {
+     "area": "pherc0139-w016",
+     "owner": "pherc0139-w016",
+     "target": "pherc0139-w040",
+     "frame": "PHerc0139:20260102150214",
+     "supervised_px": 1548394,
+     "near_px": 0,
+     "removed_px": 0,
+     "removed_mm2": 0.0
+    },
+    {
+     "area": "pherc0139-w016",
+     "owner": "pherc0139-w016",
+     "target": "pherc0139-w041",
+     "frame": "PHerc0139:20260102150214",
+     "supervised_px": 526815,
+     "near_px": 0,
+     "removed_px": 0,
+     "removed_mm2": 0.0
+    },
+    {
+     "area": "pherc0139-w016",
+     "owner": "pherc0139-w016",
+     "target": "pherc0139-w043",
+     "frame": "PHerc0139:20260102150214",
+     "supervised_px": 433168,
+     "near_px": 0,
+     "removed_px": 0,
+     "removed_mm2": 0.0
+    },
+    {
+     "area": "pherc1667-w029",
+     "owner": "pherc1667-w029",
+     "target": "pherc1667-w013",
+     "frame": "PHerc1667:20251217075048",
+     "supervised_px": 3358655,
+     "near_px": 0,
+     "removed_px": 0,
+     "removed_mm2": 0.0
+    },
+    {
+     "area": "pherc1667-w029",
+     "owner": "pherc1667-w029",
+     "target": "pherc1667-w018",
+     "frame": "PHerc1667:20251217075048",
+     "supervised_px": 13899340,
+     "near_px": 0,
+     "removed_px": 0,
+     "removed_mm2": 0.0
+    },
+    {
+     "area": "pherc1667-w029",
+     "owner": "pherc1667-w029",
+     "target": "pherc1667-w023",
+     "frame": "PHerc1667:20251217075048",
+     "supervised_px": 5404437,
+     "near_px": 0,
+     "removed_px": 0,
+     "removed_mm2": 0.0
+    },
+    {
+     "area": "pherc1667-w029",
+     "owner": "pherc1667-w029",
+     "target": "pherc1667-w028",
+     "frame": "PHerc1667:20251217075048",
+     "supervised_px": 844786,
+     "near_px": 110192,
+     "removed_px": 110433,
+     "removed_mm2": 10.169
+    },
+    {
+     "area": "pherc1667-w029",
+     "owner": "pherc1667-w029",
+     "target": "pherc1667-w031",
+     "frame": "PHerc1667:20251217075048",
+     "supervised_px": 2621780,
+     "near_px": 0,
+     "removed_px": 0,
+     "removed_mm2": 0.0
+    },
+    {
+     "area": "pherc0139-w016-c936",
+     "owner": "pherc0139-w016",
+     "target": "w035",
+     "frame": "PHerc0139:20250728140407",
+     "supervised_px": 1071121,
+     "near_px": 0,
+     "removed_px": 0,
+     "removed_mm2": 0.0
+    },
+    {
+     "area": "pherc0139-w016-c936",
+     "owner": "pherc0139-w016",
+     "target": "w039",
+     "frame": "PHerc0139:20250728140407",
+     "supervised_px": 576220,
+     "near_px": 0,
+     "removed_px": 0,
+     "removed_mm2": 0.0
+    },
+    {
+     "area": "pherc0139-w016-c936",
+     "owner": "pherc0139-w016",
+     "target": "w040",
+     "frame": "PHerc0139:20250728140407",
+     "supervised_px": 1629734,
+     "near_px": 0,
+     "removed_px": 0,
+     "removed_mm2": 0.0
+    },
+    {
+     "area": "pherc0139-w016-c936",
+     "owner": "pherc0139-w016",
+     "target": "w041",
+     "frame": "PHerc0139:20250728140407",
+     "supervised_px": 555629,
+     "near_px": 0,
+     "removed_px": 0,
+     "removed_mm2": 0.0
+    },
+    {
+     "area": "pherc0139-w016-c936",
+     "owner": "pherc0139-w016",
+     "target": "w044",
+     "frame": "PHerc0139:20250728140407",
+     "supervised_px": 1190307,
+     "near_px": 0,
+     "removed_px": 0,
+     "removed_mm2": 0.0
+    }
+   ],
+   "unchecked_other_volume": {
+    "pherc0139-w016": [
+     "w035",
+     "w039",
+     "w040",
+     "w041",
+     "w044"
+    ]
+   }
+  },
+  "test_blocks_fine_level0": {
+   "pherc0841-w00": {
+    "axis": 0,
+    "block": [
+     10454,
+     16460
+    ],
+    "gap": [
+     9622,
+     10454
+    ]
+   },
+   "pherc0841-ag0144552896": {
+    "axis": 0,
+    "block": [
+     10898,
+     18080
+    ],
+    "gap": [
+     10066,
+     10898
+    ]
+   },
+   "pherc0841-ag0174252405": {
+    "axis": 1,
+    "block": [
+     10540,
+     19100
+    ],
+    "gap": [
+     9708,
+     10540
+    ]
+   },
+   "pherc0009b-ag0055754487": {
+    "axis": 1,
+    "block": [
+     12460,
+     20520
+    ],
+    "gap": [
+     11628,
+     12460
+    ]
+   }
+  },
+  "physical_aliases": {
+   "pherc0139-w028": "0139:w044"
+  },
+  "notes": [
+   "The official regions keep the official handling on their own fine items (outside supervision, no gap); on every other segment of the same papyrus (same-papyrus guard) and on the coarse versions they are removed with a 2 mm gap.",
+   "A coarse or Diamond item trains only if it passed the model check (accepted).",
+   "A Diamond item trains only at model-check AUC >= 0.75 (decided before training): it takes half of its fine surface's batch share, and where the referee barely finds the labelled ink the 53 keV scan hardly shows it (PRODUCTION_DATA_PLAN.md \u00a73.6)."
+  ]
+ }
+}

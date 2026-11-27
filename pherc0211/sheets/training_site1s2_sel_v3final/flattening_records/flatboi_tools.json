@@ -1,0 +1,13 @@
+{
+ "release": "VC3D-8aa507c-2026-10-18-linux-x86_64.AppImage",
+ "release_page": "https://github.com/ScrollPrize/villa/releases/tag/latest (published 2026-10-18 18:54 UTC, villa commit 8aa507c)",
+ "appimage_sha256": "863a76fca6bb55a11fc2abf11819123f9118175ca8b9ab63431f88bf8f4ee796",
+ "commands": [
+  "vc_tifxyz2obj <input tifxyz> <obj>",
+  "flatboi <obj> 50 symmetric_dirichlet",
+  "vc_obj2tifxyz <obj>_flatboi.obj <out> --tifxyz-source=<input tifxyz>"
+ ],
+ "as_in": "villa main volume-cartographer/apps/VC3D/SegmentationCommandHandler.cpp SlimJob (SlimFlattenParams defaults: 50 iterations, tolerance 0, symmetric_dirichlet, keep 100 %, no inpaint)",
+ "check": "vc_tifxyz_selfcross --surface <tifxyz> -o <report.json> (same release) on the input and the output",
+ "run": "run 2026-10-18 on an RTX PRO 4000 machine, OMP_NUM_THREADS 26"
+}

@@ -1,0 +1,14 @@
+**
+!ink_detection/ink_train
+!ink_detection_iteration
+ink_detection/ink_train/.venv
+ink_detection_iteration/.venv
+ink_detection_iteration/.venv-official
+ink_detection_iteration/.setup
+ink_detection_iteration/data
+ink_detection_iteration/iterations
+ink_detection_iteration/runs
+ink_detection_iteration/third_party
+ink_detection_iteration/docs/official_sources/*.pdf
+**/__pycache__
+**/.pytest_cache

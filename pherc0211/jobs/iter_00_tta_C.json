@@ -1,0 +1,50 @@
+{
+ "models": [
+  {
+   "id": "C_tta",
+   "path": "$INK_MODELS/ink9um_all1-w256-pt1/C_pt1_avg_20k-30k.pth",
+   "views": [
+    "base",
+    "rot90",
+    "rot180",
+    "rot270",
+    "flipx",
+    "flipy",
+    "transpose",
+    "transverse",
+    "xy0.8",
+    "xy0.9",
+    "xy1.15",
+    "xy1.3",
+    "rs1.25_0.8",
+    "rs0.85_1",
+    "rs1.15_1",
+    "dz-2",
+    "dz-1",
+    "dz1",
+    "dz2",
+    "blur0.8"
+   ],
+   "directions": [
+    "f"
+   ],
+   "stored": true
+  }
+ ],
+ "renders": [
+  {
+   "id": "site3s1_QX58",
+   "dir": "ink_detection_iteration/data/renders/PHerc0211/PHerc0211_20250821151803_site3_sheet1_QX58",
+   "surface_layer": 16,
+   "out": "ink_detection_iteration/runs/PHerc0211/tta_raw/iter_00/site3s1_QX58"
+  },
+  {
+   "id": "site1s2_sel_v3final",
+   "dir": "ink_detection_iteration/data/renders/PHerc0211/PHerc0211_20250821151803_site1_sheet2_sel_v3final",
+   "surface_layer": 16,
+   "out": "ink_detection_iteration/runs/PHerc0211/tta_raw/iter_00/site1s2_sel_v3final"
+  }
+ ],
+ "batch_size": 64,
+ "compress": 1
+}

@@ -1,0 +1,7 @@
+{
+ "model": {"id": "d1_avg_20k-25k", "paths": ["/workspace/d1/ckpt_020000.pth", "/workspace/d1/ckpt_025000.pth"]},
+ "views": ["base", "rot90", "rot180", "rot270", "flipx", "flipy", "transpose", "transverse", "xy0.8", "xy0.9",
+           "xy1.15", "xy1.3", "rs1.25_0.8", "rs0.85_1", "rs1.15_1", "dz-2", "dz-1", "dz1", "dz2", "blur0.8"],
+ "thresholds": "0.785,0.625,0.245",
+ "why": "README 'Result' (2026-11-12): the uniform weight average of D1's 20k and 25k checkpoints, read as the mean of tta20's 20 views (forward): 0.361 +- 0.030 ink found at FPR 0.5 % on the 8 held-out items, the best fixed reading on every held-out scroll; D1's own label thresholds (green, orange, red) by C's rule against A's recorded purity"
+}

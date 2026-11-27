@@ -1,0 +1,53 @@
+ink9um_all1-r3d50 (approach D): model weights and training records
+Copyright (c) 2026 Mihajlo Nestorović
+
+The weights and the training records (records/) are licensed under the Creative
+Commons Attribution-NonCommercial 4.0 International licence (CC BY-NC 4.0):
+https://creativecommons.org/licenses/by-nc/4.0/legalcode
+(full text: LICENSES/CC-BY-NC-4.0.txt at the repository's root).
+
+Training data (not included here):
+- the official ink labels (ink_9um, Hugging Face bucket scrollprize/datasets),
+  and Fragments 1-5 and the Diamond 7.91 um renders of the EduceLab-Scrolls
+  Dataset: Vesuvius Challenge data agreement, https://dl.ash2txt.org/LICENSE.txt;
+- official surface volumes, renders and ink labels from
+  s3://vesuvius-challenge-open-data/: CC BY-NC 4.0, "Vesuvius Challenge - CT
+  Scans of Herculaneum Papyri".
+
+If you publish work that uses these weights, cite "EduceLab-Scrolls" as a data
+source in the abstract, and reference Parsons, S., Parker, C. S., Chapman, C.,
+Hayashida, M., & Seales, W. B. (2023). EduceLab-Scrolls: Verifiable Recovery of
+Text from Herculaneum Papyri using X-ray CT. https://doi.org/10.48550/arXiv.2304.02084
+Vesuvius Challenge keeps the rights that its data agreement reserves over results
+produced from its data.
+
+Network: the ResNet3D-50 + 2-D U-Net of the official PHerc. 1667 ink models
+(https://huggingface.co/scrollprize/PHerc.1667-iteration-5, MIT). The encoder was
+initialised from r3d50_KM_200ep.pth by Hara, Kataoka & Satoh
+(https://github.com/kenshohara/3D-ResNets-PyTorch), released under this licence:
+
+  MIT License
+
+  Copyright (c) 2017 Kensho Hara
+
+  Permission is hereby granted, free of charge, to any person obtaining a copy
+  of this software and associated documentation files (the "Software"), to deal
+  in the Software without restriction, including without limitation the rights
+  to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+  copies of the Software, and to permit persons to whom the Software is
+  furnished to do so, subject to the following conditions:
+
+  The above copyright notice and this permission notice shall be included in all
+  copies or substantial portions of the Software.
+
+  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+  IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+  FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+  AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+  LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+  OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+  SOFTWARE.
+
+Code: the trainer is ScrollPrize/villa (MIT, Copyright (c) 2024 Vesuvius
+Challenge). This project's code is MIT, Copyright (c) 2026 Mihajlo Nestorović
+(code/LICENSE and code/THIRD_PARTY_NOTICES.md).

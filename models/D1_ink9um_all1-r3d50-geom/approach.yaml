@@ -1,0 +1,15 @@
+# Approach D1 as delivered: the model, reading and rules chosen by d1_eval (records/selection/top.json). The same entry
+# is in code/ink_detection_iteration/config/iteration.yaml (references), optional: a sample's pipeline.yaml that names
+# D1 (approaches: [A, B, C, D, E, D1]) reads it at iteration 0 beside A-E (RUNBOOK.md step 4).
+optional: true
+id: D1
+label: "D1"
+title: "D1: 1667 network, 9 µm all1-r3d50-geom, avg 20k-25k, mean of 20 views"
+model: ink9um_all1-r3d50-geom
+checkpoint: d1_avg_20k-25k.pth
+arch: r3d50
+views: [base, rot90, rot180, rot270, flipx, flipy, transpose, transverse, xy0.8, xy0.9, xy1.15, xy1.3,
+        rs1.25_0.8, rs0.85_1, rs1.15_1, dz-2, dz-1, dz1, dz2, blur0.8]     # the mean of these (forward), d1_eval
+directions: [f, r]                 # forward = its probability (as measured); depth-reversed = the decoy and the map's rank
+certain: {smooth_mm: 0.05, almost_certain: 0.785, likely: 0.625, no_ink: 0.245, no_ink_radius_mm: 0.27}
+finetune: {optimizer: adamw, learning_rate: 6.0e-5, weight_decay: 0.01, augmentation: curated, geom_aug: default}

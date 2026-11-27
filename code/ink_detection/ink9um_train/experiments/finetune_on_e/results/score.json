@@ -1,0 +1,113 @@
+{
+ "item": "test_frag6",
+ "held_out_ink_mm2": 15.99,
+ "held_out_mm2": 140.0,
+ "readings": {
+  "A (iteration 0)": {
+   "ink_found_fpr0.5": 0.3422,
+   "se": 0.0494,
+   "auc": 0.9184,
+   "ap": 0.7224,
+   "decoy_cut_1pct": {
+    "tpr": 0.0182,
+    "true_fdr": 0.082
+   },
+   "rules": {
+    "green": {
+     "marked_mm2": 1.879,
+     "correct_pct": 97.5,
+     "covers_pct": 11.5,
+     "wrong_beyond_fringe_mm2": 0.003
+    },
+    "orange_band": {
+     "marked_mm2": 6.967,
+     "correct_pct": 82.6,
+     "covers_pct": 36.0,
+     "wrong_beyond_fringe_mm2": 0.476
+    },
+    "red": {
+     "marked_mm2": 26.248,
+     "correct_pct": 99.5,
+     "covers_pct": 21.1
+    }
+   },
+   "rules_at": {
+    "green": 0.75,
+    "orange": 0.6,
+    "red": 0.28
+   }
+  },
+  "E (iteration 0)": {
+   "ink_found_fpr0.5": 0.314,
+   "se": 0.0506,
+   "auc": 0.9431,
+   "ap": 0.7486,
+   "decoy_cut_1pct": {
+    "tpr": 0.4984,
+    "true_fdr": 0.1713
+   },
+   "rules": {
+    "green": {
+     "marked_mm2": 3.094,
+     "correct_pct": 94.5,
+     "covers_pct": 18.3,
+     "wrong_beyond_fringe_mm2": 0.002
+    },
+    "orange_band": {
+     "marked_mm2": 5.102,
+     "correct_pct": 80.9,
+     "covers_pct": 25.8,
+     "wrong_beyond_fringe_mm2": 0.458
+    },
+    "red": {
+     "marked_mm2": 40.762,
+     "correct_pct": 100.0,
+     "covers_pct": 32.9
+    }
+   },
+   "rules_at": {
+    "green": 0.7,
+    "orange": 0.6,
+    "red": 0.3
+   }
+  },
+  "A fine-tuned on E's labels": {
+   "ink_found_fpr0.5": 0.2544,
+   "se": 0.0789,
+   "auc": 0.9223,
+   "ap": 0.6845,
+   "decoy_cut_1pct": {
+    "tpr": 0.0001,
+    "true_fdr": 0.9807
+   },
+   "rules": {
+    "green": {
+     "marked_mm2": 8.787,
+     "correct_pct": 84.6,
+     "covers_pct": 46.5,
+     "wrong_beyond_fringe_mm2": 0.616
+    },
+    "orange_band": {
+     "marked_mm2": 8.88,
+     "correct_pct": 42.0,
+     "covers_pct": 23.4,
+     "wrong_beyond_fringe_mm2": 3.514
+    },
+    "red": {
+     "marked_mm2": 36.052,
+     "correct_pct": 99.3,
+     "covers_pct": 28.9
+    }
+   },
+   "rules_at": {
+    "green": 0.75,
+    "orange": 0.6,
+    "red": 0.28
+   }
+  }
+ },
+ "fine_tuned_minus_iteration0": {
+  "ink_found": -0.0878,
+  "paired_se": 0.0568
+ }
+}

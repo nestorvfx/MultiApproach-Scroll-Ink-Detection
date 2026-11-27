@@ -1,0 +1,42 @@
+{
+ "sample": "PHerc0211",
+ "scan": {
+  "scroll": "PHerc0211",
+  "volume_id": "20250821151803",
+  "level0_um": 9.362,
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0211/volumes/20250821151803-9.362um-1.2m-113keV-masked.zarr",
+  "vol_shape_zyx": [
+   19416,
+   7948,
+   7948
+  ]
+ },
+ "scroll_axis": "iterations/Custom/PHerc0211/scroll_axis.json",
+ "sheets": [
+  {
+   "name": "PHerc0211_20250821151803_site3_sheet1_QX58",
+   "short": "site3s1_QX58",
+   "role": "held out",
+   "flat": "iterations/Custom/PHerc0211/PHerc0211_20250821151803_site3_sheet1_QX58.tifxyz",
+   "mesh": "iterations/Custom/PHerc0211/PHerc0211_20250821151803_site3_sheet1_QX58.tifxyz",
+   "provenance": {
+    "summary": "site 3 sheet 1, version QX58: an earlier, officially flattened version of this sheet (475.75 mm2) kept fixed as its core and expanded on its fronts by a model-free surface solver, every 40 x 40-cell block approved, re-solved or removed by a person on flattened renders; the whole sheet then flattened with the core fixed (mesh fix + the official VC3D SLIM flatten, flatboi 50 symmetric_dirichlet); 47.46 um cells",
+    "area": "602.51 mm2 true, 270,467 cells (178,846 of the core, 91,621 added)",
+    "no_ink": "no ink model, prediction or label was used to make it",
+    "version": "QX58"
+   }
+  },
+  {
+   "name": "PHerc0211_20250821151803_site1_sheet2_sel_v3final",
+   "short": "site1s2_sel_v3final",
+   "role": "training",
+   "flat": "iterations/Custom/PHerc0211/PHerc0211_20250821151803_site1_sheet2_sel_v3final_flatboi.tifxyz",
+   "mesh": "iterations/Custom/PHerc0211/PHerc0211_20250821151803_site1_sheet2_sel_v3final_flatboi.tifxyz",
+   "provenance": {
+    "summary": "site 1 sheet 2 selection: the author's VC3D edit of site1s2_wip5sel2, extended and corrected with official VC3D tools, flattened (grid W0), then made correct area by area with the surfnet v3 model fine-tuned on this sheet, every tile / quarter approved by the author (2026-10-15 .. 18); 9_5 (rejected edge piece) left out; officially flattened; 47.46 um cells",
+    "area": "415.56 mm2 true, 185,904 cells",
+    "no_ink": "no ink model, prediction or label was used to make it"
+   }
+  }
+ ]
+}

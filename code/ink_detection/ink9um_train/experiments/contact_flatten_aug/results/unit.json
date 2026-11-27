@@ -1,0 +1,141 @@
+{
+ "windows": 64,
+ "parts": [
+  "sent_w02_fine_00",
+  "sent_w02_fine_01",
+  "test_region_pherc0139-w016",
+  "test_region_pherc0814-46527"
+ ],
+ "device": "cuda",
+ "T1_constants_equal_original": "64/64",
+ "T2_written_sheet_exact_up_to_face_max_abs": 0.0,
+ "T2_never_darker_anywhere_before_donor_min_diff": -25.90081787109375,
+ "T2_columns_composited_share": 0.9117593765258789,
+ "T2_face_band_mean_change": 0.0,
+ "T2_mean_rise_1_to_4_layers_beyond_face": 40.02021789550781,
+ "T3_far_donor_change_before_own_neighbour_band": 0.0,
+ "T3_far_donor_change_where_no_neighbour_in_window": 0.0,
+ "T3_columns_without_neighbour_in_window": 0.16397500038146973,
+ "T4_labels_unchanged": true,
+ "T4_image_changed_share": 0.3680374324321747,
+ "T1_constants_equal_augmented": "64/64",
+ "T5_identity_image_equal": true,
+ "T5_identity_labels_equal": true,
+ "T6_registration_agreement_on_supervised": 0.9994939565658569,
+ "T6_warped_ink_share_vs_original": [
+  0.23935604095458984,
+  0.2416543960571289
+ ],
+ "T6_supervision_kept_share": 1.0014076232910156,
+ "T7_labels_unchanged": true,
+ "T7_within_range": true,
+ "T7_mean_abs_change": 6.806698322296143,
+ "T9_face_layer_of_the_windows_median": 8.903026580810547,
+ "T9_registration_at_the_face_layer": 1.0,
+ "T9_agreement_6_layers_out_(lower = slanted)": 0.9877393245697021,
+ "T10_labels_unchanged": true,
+ "T10_stroke_to_fine_texture_ratio_after_over_before_p5_p50_p95": [
+  0.993,
+  1.0,
+  1.01
+ ],
+ "T11_voxel0.65_registration": 0.9992694854736328,
+ "T11_voxel0.65_supervision_kept": 0.42073166370391846,
+ "T11_voxel1.55_registration": 0.9993677139282227,
+ "T11_voxel1.55_supervision_kept": 1.0809365510940552,
+ "T11_inplane0.7_registration": 0.9991352558135986,
+ "T11_inplane0.7_supervision_kept": 0.4938577115535736,
+ "T11_inplane1.42_registration": 0.9993954300880432,
+ "T11_inplane1.42_supervision_kept": 1.0662957429885864,
+ "T11_thickness0.62_registration": 1.0,
+ "T11_thickness0.62_supervision_kept": 1.0,
+ "T11_thickness0.62_labels_unchanged": true,
+ "T11_thickness1.6_registration": 1.0,
+ "T11_thickness1.6_supervision_kept": 1.0,
+ "T11_thickness1.6_labels_unchanged": true,
+ "T11_thickness0.62_depth_gradient_after_over_before_(expect ~1.61)": 1.298,
+ "T11_thickness1.6_depth_gradient_after_over_before_(expect ~0.62)": 0.597,
+ "T15_noise_sd_before_blurred_restored_median": [
+  3.15,
+  2.1,
+  3.15
+ ],
+ "T15_depth_step_after_over_before": 0.377,
+ "T15_inplane_mean_change": 0.864,
+ "T12_ink_identity_at_g1_max_abs": 0.0,
+ "T12_in_sheet_and_face_ink_excess_noise_units_before_after_median_n": [
+  1.19,
+  -0.81,
+  64
+ ],
+ "T12_in_sheet_and_face_after_over_before_median": -0.614,
+ "T12_in_sheet_and_face_sign_reversed_share": 0.984375,
+ "T12_in_front_ink_excess_noise_units_before_after_median_n": [
+  1.54,
+  -0.72,
+  64
+ ],
+ "T12_in_front_after_over_before_median": -0.47,
+ "T12_in_front_sign_reversed_share": 0.9375,
+ "T12_texture_in_strokes_kept_after_over_before_p5_p50_p95": [
+  0.965,
+  0.996,
+  1.001
+ ],
+ "T12_mean_abs_change_in_noise_units_p50_p95": [
+  1.37,
+  4.96
+ ],
+ "T12_share_of_the_change_withheld_by_the_air_floor": 0.078,
+ "T12_changes_outside_the_ink_reach": 0,
+ "T12_changes_outside_the_band": 0.0,
+ "T12_labels_unchanged": true,
+ "T12_stats": {
+  "ink": 64,
+  "ink_reversed": 26
+ },
+ "T12_constants_equal": "64/64",
+ "T13_lowpass_identity_max_abs": 0.0009002685546875,
+ "T13_lowpass_b2.0_fine_detail_kept": 0.299,
+ "T13_lowpass_b8.0_fine_detail_kept": 0.156,
+ "T8_finite": true,
+ "T8_label_values": [
+  0.0,
+  1.0
+ ],
+ "T8_seconds_per_batch_graph_only": 0.0622,
+ "T8_seconds_per_batch_with_geom": 0.2664,
+ "T8_geom_stats": {
+  "windows": 640,
+  "clean": 147,
+  "ink": 150,
+  "ink_reversed": 46,
+  "front": 253,
+  "back": 99,
+  "quality": 0,
+  "lowpass": 153,
+  "psf": 101,
+  "oblique": 155,
+  "voxel": 196,
+  "inplane_scale": 117,
+  "thickness": 146,
+  "inplane": 155,
+  "depth": 170,
+  "strong": 516,
+  "capped": 35
+ },
+ "T14_windows_by_strong_draws_0_1_2_3plus": [
+  269,
+  226,
+  145,
+  0
+ ],
+ "T14_capped_windows_share": 0.0547,
+ "T8_peak_gpu_gb": 11.35,
+ "T8_seconds_per_batch_ink_only": 0.0702,
+ "T8_seconds_per_batch_contact_only": 0.1622,
+ "T8_seconds_per_batch_lowpass_only": 0.0605,
+ "T8_seconds_per_batch_oblique_only": 0.0465,
+ "T8_seconds_per_batch_flatten_only": 0.0872,
+ "T8_seconds_per_batch_making_the_test_batch": 0.0259
+}

@@ -1,0 +1,4 @@
+L2_rms  : [8.023920e-01, 1.300704e+00] (rainbow, full range)
+Linf    : [8.124333e-01, 1.533188e+00] (rainbow, full range)
+kappa   : [1.000016e+00, 2.033018e+00] (rainbow, full range)
+logArea : [-5.008274e-01, 5.008274e-01] (diverging, symmetric)

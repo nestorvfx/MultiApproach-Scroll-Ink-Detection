@@ -1,0 +1,8 @@
+# Approach B as the pipeline reads it (config/iteration.yaml, references). Values as delivered.
+id: B
+model: ink9um_all1-p128
+checkpoint: ckpt_035000.pth
+views: [base, rot180]
+directions: [f, r]
+certain: {smooth_mm: 0.05, almost_certain: 0.743, likely: 0.6, no_ink: 0.307, no_ink_radius_mm: 0.27}
+# fine-tune: the defaults of config ink9um (the recipe's SGD at 2e-3 for batch 16, spatial_only)

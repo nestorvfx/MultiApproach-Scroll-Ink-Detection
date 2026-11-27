@@ -1,0 +1,56 @@
+[
+ {
+  "part": "test_frag6",
+  "kind": "frag",
+  "source": "frag6",
+  "box_yx": [
+   0,
+   2989,
+   0,
+   2095
+  ],
+  "render_box_on_part": [
+   0,
+   2989,
+   0,
+   2095
+  ],
+  "planes": 141,
+  "plane_um": 3.24,
+  "official_planes": 65,
+  "pad": 38,
+  "scan_level": 1,
+  "normal_sign": 1.0,
+  "seconds": 1490,
+  "check": {
+   "exact_share": 0.1685,
+   "within_2": 0.6045,
+   "mean_abs_diff": 3.162,
+   "signed_mean": 0.031,
+   "per_plane_exact": [
+    0.08,
+    0.09,
+    0.089,
+    0.087,
+    0.085,
+    0.083,
+    0.082,
+    0.082,
+    0.083,
+    0.087,
+    0.105,
+    0.15,
+    0.206,
+    0.247,
+    0.271,
+    0.283,
+    0.289,
+    0.294,
+    0.297,
+    0.299,
+    0.251
+   ],
+   "corr_centre": 0.9939
+  }
+ }
+]

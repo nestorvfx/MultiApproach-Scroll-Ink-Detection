@@ -1,0 +1,76 @@
+{
+ "iteration": 0,
+ "panels": {
+  "AM": {
+   "of": "A",
+   "kind": "mean",
+   "green_mm2": 10.455,
+   "red_mm2": 15.299,
+   "red_share": 0.0368,
+   "magenta_mm2": 0.0
+  },
+  "AU": {
+   "of": "A",
+   "kind": "union",
+   "green_mm2": 34.53,
+   "red_mm2": 118.591,
+   "red_share": 0.2849,
+   "magenta_mm2": 0.908
+  },
+  "BU": {
+   "of": "B",
+   "kind": "union",
+   "green_mm2": 12.529,
+   "red_mm2": 62.189,
+   "red_share": 0.1494,
+   "magenta_mm2": 0.0
+  },
+  "CU": {
+   "of": "C",
+   "kind": "union",
+   "green_mm2": 23.047,
+   "red_mm2": 67.456,
+   "red_share": 0.1621,
+   "magenta_mm2": 0.0
+  },
+  "DU": {
+   "of": "D",
+   "kind": "union",
+   "green_mm2": 28.865,
+   "red_mm2": 8.65,
+   "red_share": 0.0208,
+   "magenta_mm2": 0.0
+  },
+  "All": {
+   "green_mm2": 47.725,
+   "red_mm2": 163.882,
+   "magenta_mm2": 3.41,
+   "magenta_by_shade_mm2": {
+    "1": 3.41,
+    "2": 0.0,
+    "3": 0.0,
+    "4": 0.0,
+    "5": 0.0
+   },
+   "green_by_shade_mm2": {
+    "1": 29.409,
+    "2": 3.556,
+    "3": 2.206,
+    "4": 1.948,
+    "5": 10.607
+   }
+  }
+ },
+ "image": {
+  "scale": 0.25,
+  "size": [
+   2192,
+   1986
+  ],
+  "grid": [
+   3,
+   4
+  ],
+  "band": 28
+ }
+}

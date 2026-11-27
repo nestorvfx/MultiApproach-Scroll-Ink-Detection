@@ -1,0 +1,65 @@
+mean over the parts: AUC (worst part) | ink found at FPR 0.5 % | share of the AUC above chance lost, mean of the models
+  base           A 0.906 (0.82) 0.34 | C 0.908 (0.80) 0.38 | D 0.904 (0.81) 0.36 | lost   0.0 %  
+  vox060         A 0.767 (0.67) 0.14 | C 0.790 (0.64) 0.14 | D 0.736 (0.62) 0.18 | lost  34.9 %  voxel size, content 0.6x in 3-D (training 0.75-1.33x)
+  vox070         A 0.841 (0.76) 0.20 | C 0.822 (0.69) 0.23 | D 0.820 (0.75) 0.24 | lost  19.4 %  voxel size, content 0.7x in 3-D
+  vox150         A 0.816 (0.68) 0.28 | C 0.823 (0.68) 0.30 | D 0.824 (0.47) 0.31 | lost  20.9 %  voxel size, content 1.5x in 3-D  [only 6 parts: incomplete]
+  depth060       A 0.860 (0.76) 0.26 | C 0.875 (0.75) 0.31 | D 0.806 (0.64) 0.29 | lost  14.6 %  sheet thickness: depth-only content 0.6x about the mesh layer (training 0.8-1.25x)
+  depth160       A 0.878 (0.79) 0.32 | C 0.875 (0.75) 0.34 | D 0.861 (0.71) 0.33 | lost   8.6 %  sheet thickness: depth-only content 1.6x
+  plane070       A 0.851 (0.69) 0.25 | C 0.852 (0.73) 0.25 | D 0.840 (0.77) 0.28 | lost  14.4 %  in-plane only, content 0.7x (thicker sheet relative to the strokes)
+  plane140       A 0.888 (0.80) 0.26 | C 0.891 (0.77) 0.35 | D 0.893 (0.69) 0.47 | lost   3.9 %  in-plane only, content 1.4x
+  aniso060       A 0.840 (0.72) 0.28 | C 0.849 (0.72) 0.27 | D 0.837 (0.71) 0.30 | lost  15.9 %  content 0.6x along x only (training 0.8-1.25x per axis)
+  shear040       A 0.891 (0.80) 0.34 | C 0.899 (0.80) 0.34 | D 0.884 (0.73) 0.36 | lost   3.7 %  shear 0.4 (training 0.15)
+  elastic3x      A 0.901 (0.83) 0.31 | C 0.897 (0.82) 0.34 | D 0.892 (0.77) 0.37 | lost   2.5 %  elastic displacement 3x the training maximum (std 0.3 of a 40-px correlation length; Jacobian > 0.2)
+  oblique40      A 0.866 (0.72) 0.29 | C 0.872 (0.72) 0.33 | D 0.880 (0.77) 0.37 | lost   8.2 %  sampling tilted 40 degrees about the written face (training up to 25 + wander)
+  zoff_m3        A 0.884 (0.83) 0.25 | C 0.863 (0.68) 0.27 | D 0.897 (0.79) 0.39 | lost   6.2 %  content moved 3 layers toward the body side (the mesh 3 layers in front of where it was)
+  zoff_p3        A 0.886 (0.77) 0.32 | C 0.883 (0.76) 0.37 | D 0.907 (0.75) 0.39 | lost   3.5 %  content moved 3 layers toward the front
+  gamma040       A 0.904 (0.82) 0.30 | C 0.912 (0.84) 0.36 | D 0.903 (0.80) 0.39 | lost   0.0 %  gamma 0.4 on the raw values (curated graph 0.7-1.5)
+  gamma250       A 0.888 (0.80) 0.31 | C 0.894 (0.80) 0.38 | D 0.865 (0.75) 0.33 | lost   5.9 %  gamma 2.5
+  equalize       A 0.869 (0.80) 0.31 | C 0.886 (0.80) 0.32 | D 0.890 (0.76) 0.36 | lost   6.1 %  global histogram equalisation
+  randcurve      A 0.878 (0.73) 0.32 | C 0.907 (0.82) 0.33 | D 0.879 (0.70) 0.35 | lost   4.5 %  a random monotone transfer curve, 8 segments, slopes 0.15-6x
+  lcn2d          A 0.851 (0.73) 0.29 | C 0.857 (0.70) 0.32 | D 0.906 (0.78) 0.37 | lost   8.6 %  structure only: local contrast normalisation per layer (mean and std over 16 px)
+  lcn3d          A 0.879 (0.77) 0.32 | C 0.889 (0.74) 0.35 | D 0.912 (0.83) 0.37 | lost   3.1 %  structure only, 3-D: the same over 16 px and 3 layers
+  psfxy15        A 0.851 (0.72) 0.31 | C 0.863 (0.76) 0.33 | D 0.879 (0.76) 0.33 | lost  10.2 %  in-plane blur only, sigma 1.5 px
+  psfz2          A 0.828 (0.70) 0.26 | C 0.822 (0.65) 0.24 | D 0.828 (0.62) 0.30 | lost  19.7 %  depth blur only, sigma 2 layers
+  noise5         A 0.873 (0.67) 0.31 | C 0.866 (0.61) 0.27 | D 0.887 (0.77) 0.34 | lost   7.6 %  white noise, 5x the item's noise sd added
+  cnoise3        A 0.909 (0.84) 0.35 | C 0.897 (0.76) 0.37 | D 0.891 (0.79) 0.35 | lost   1.8 %  correlated noise (sigma 1.5 px), sd 3x the item's noise
+  boost16        A 0.891 (0.80) 0.32 | C 0.879 (0.77) 0.33 | D 0.881 (0.80) 0.37 | lost   5.5 %  edge enhancement H = 1 + 16 k^2 (capped 4x): an under-retrieved phase reconstruction
+  mild           A 0.751 (0.53) 0.18 | C 0.769 (0.49) 0.18 | D 0.778 (0.67) 0.26 | lost  34.6 %  voxel 0.87x, depth 0.9x, oblique 12 deg, low-pass b 1.5, blur 0.7 px, gamma 1.25, noise 1.5x
+  mild_contact   A 0.619 (0.50) 0.06 | C 0.594 (0.44) 0.06 | D 0.606 (0.44) 0.05 | lost  73.8 %  contact (the training draw) then mild
+  edge           A 0.604 (0.48) 0.03 | C 0.550 (0.30) 0.04 | D 0.666 (0.48) 0.06 | lost  73.7 %  voxel 0.75x, depth 0.8x, oblique 25 deg, low-pass b 8, blur 1.0 px, gamma 1.5 (the training ranges' edges)
+  edge_contact   A 0.494 (0.34) 0.00 | C 0.489 (0.33) 0.00 | D 0.578 (0.39) 0.02 | lost  95.0 %  contact (the training draw) then edge
+  zjit15_8       A 0.893 (0.80) 0.34 | C 0.889 (0.77) 0.37 | D 0.873 (0.76) 0.30 | lost   5.2 %  a noisy mesh: smooth depth offset field, correlation 8 px, sd 1.5 layers (training ripple <= 0.75)
+  zjit3_32       A 0.881 (0.74) 0.24 | C 0.868 (0.73) 0.31 | D 0.897 (0.81) 0.36 | lost   5.9 %  a wandering mesh: correlation 32 px, sd 3 layers
+  vox080_contact A 0.707 (0.54) 0.09 | C 0.713 (0.55) 0.09 | D 0.643 (0.41) 0.09 | lost  53.9 %  contact (the training draw) then voxel size 0.8x
+
+== elastic3x as built (the Jacobian floor limits the amplitude)
+{
+ "sent_w02_fine_00/elastic3x": {
+  "elastic_std_px": 3.85,
+  "jacobian_min": 0.204
+ },
+ "sent_w02_fine_01/elastic3x": {
+  "elastic_std_px": 3.27,
+  "jacobian_min": 0.308
+ },
+ "test_block_pherc0139-w016-c936/elastic3x": {
+  "elastic_std_px": 3.27,
+  "jacobian_min": 0.213
+ },
+ "test_block_pherc0814-46527-c936/elastic3x": {
+  "elastic_std_px": 3.85,
+  "jacobian_min": 0.281
+ },
+ "test_region_pherc0139-w016/elastic3x": {
+  "elastic_std_px": 3.85,
+  "jacobian_min": 0.263
+ },
+ "test_region_pherc0814-46527/elastic3x": {
+  "elastic_std_px": 3.85,
+  "jacobian_min": 0.264
+ },
+ "test_region_pherc1667-w029/elastic3x": {
+  "elastic_std_px": 3.27,
+  "jacobian_min": 0.276
+ }
+}

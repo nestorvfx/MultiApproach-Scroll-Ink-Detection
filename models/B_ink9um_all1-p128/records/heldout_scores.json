@@ -1,0 +1,263 @@
+{
+ "what": "The held-out validation of this model on the 8 public sentinel items (METRICS.md section 1): its delivered reading's entries, copied unchanged from the evaluation reports named in `source`. ink found = the share of labelled ink above the threshold that marks 0.5 % of the labelled no ink.",
+ "reading": "ckpt_035000, views plain + 180 (the per-item record: 4 views)",
+ "entries": [
+  {
+   "source": "all1 pipelines report (pipelines.json, screen means)",
+   "entry": {
+    "all1-p128.ckpt_035000 | plain + 180": 0.2818,
+    "all1-p128.ckpt_035000 | 4-pass": 0.2792
+   }
+  },
+  {
+   "source": "all1 sentinel report (sentinel.json, results 'all1-p128.ckpt_035000', 4 views)",
+   "entry": {
+    "test_region_pherc0814-46527": {
+     "tpr@fpr0.5%": 0.3198,
+     "se": 0.1431,
+     "q0.01": {
+      "tpr": 0.3302,
+      "true_fdr": 0.0282
+     },
+     "q0.02": {
+      "tpr": 0.3586,
+      "true_fdr": 0.0379
+     },
+     "q0.05": {
+      "tpr": 0.419,
+      "true_fdr": 0.0566
+     },
+     "q0.1": {
+      "tpr": 0.4769,
+      "true_fdr": 0.0823
+     },
+     "auc": 0.9005,
+     "ap": 0.8602,
+     "halo": {
+      "fpr_near": 0.0017,
+      "fpr_far": 0.0,
+      "halo": 2.11,
+      "near_px": 53948,
+      "far_px": 1224
+     }
+    },
+    "test_region_pherc0139-w016": {
+     "tpr@fpr0.5%": 0.1838,
+     "se": 0.0686,
+     "q0.01": {
+      "tpr": 0.381,
+      "true_fdr": 0.209
+     },
+     "q0.02": {
+      "tpr": 0.4216,
+      "true_fdr": 0.2451
+     },
+     "q0.05": {
+      "tpr": 0.4481,
+      "true_fdr": 0.2706
+     },
+     "q0.1": {
+      "tpr": 0.4753,
+      "true_fdr": 0.301
+     },
+     "auc": 0.8936,
+     "ap": 0.7143,
+     "halo": {
+      "fpr_near": 0.0016,
+      "fpr_far": 0.0,
+      "halo": 19.64,
+      "near_px": 66780,
+      "far_px": 11924
+     }
+    },
+    "test_region_pherc1667-w029": {
+     "tpr@fpr0.5%": 0.0905,
+     "se": 0.0714,
+     "q0.01": {
+      "tpr": 0.0599,
+      "true_fdr": 0.1171
+     },
+     "q0.02": {
+      "tpr": 0.0815,
+      "true_fdr": 0.1452
+     },
+     "q0.05": {
+      "tpr": 0.2036,
+      "true_fdr": 0.1762
+     },
+     "q0.1": {
+      "tpr": 0.4434,
+      "true_fdr": 0.1872
+     },
+     "auc": 0.8863,
+     "ap": 0.716,
+     "halo": {
+      "fpr_near": 0.0028,
+      "fpr_far": 0.0,
+      "halo": 206.59,
+      "near_px": 110297,
+      "far_px": 74222
+     }
+    },
+    "test_block_pherc0814-46527-c936": {
+     "tpr@fpr0.5%": 0.3187,
+     "se": 0.1301,
+     "q0.01": {
+      "tpr": 0.2406,
+      "true_fdr": 0.0029
+     },
+     "q0.02": {
+      "tpr": 0.2579,
+      "true_fdr": 0.0044
+     },
+     "q0.05": {
+      "tpr": 0.3133,
+      "true_fdr": 0.0215
+     },
+     "q0.1": {
+      "tpr": 0.3856,
+      "true_fdr": 0.0682
+     },
+     "auc": 0.8134,
+     "ap": 0.7791,
+     "halo": {
+      "fpr_near": 0.0013,
+      "fpr_far": 0.0,
+      "halo": 1.71,
+      "near_px": 57302,
+      "far_px": 1363
+     }
+    },
+    "test_block_pherc0139-w016-c936": {
+     "tpr@fpr0.5%": 0.1732,
+     "se": 0.0505,
+     "q0.01": {
+      "tpr": 0.0364,
+      "true_fdr": 0.0143
+     },
+     "q0.02": {
+      "tpr": 0.0453,
+      "true_fdr": 0.0208
+     },
+     "q0.05": {
+      "tpr": 0.2682,
+      "true_fdr": 0.2041
+     },
+     "q0.1": {
+      "tpr": 0.343,
+      "true_fdr": 0.261
+     },
+     "auc": 0.8637,
+     "ap": 0.6658,
+     "halo": {
+      "fpr_near": 0.0003,
+      "fpr_far": 0.0,
+      "halo": 3.98,
+      "near_px": 70546,
+      "far_px": 12763
+     }
+    },
+    "test_frag6": {
+     "tpr@fpr0.5%": 0.2652,
+     "se": 0.0307,
+     "q0.01": {
+      "tpr": 0.1013,
+      "true_fdr": 0.0199
+     },
+     "q0.02": {
+      "tpr": 0.1259,
+      "true_fdr": 0.0293
+     },
+     "q0.05": {
+      "tpr": 0.3586,
+      "true_fdr": 0.1883
+     },
+     "q0.1": {
+      "tpr": 0.4395,
+      "true_fdr": 0.2648
+     },
+     "auc": 0.9021,
+     "ap": 0.6485,
+     "halo": {
+      "fpr_near": 0.0027,
+      "fpr_far": 0.0006,
+      "halo": 4.31,
+      "near_px": 753915,
+      "far_px": 951285
+     }
+    },
+    "sent_w02_fine": {
+     "tpr@fpr0.5%": 0.5284,
+     "se": 0.0241,
+     "q0.01": {
+      "tpr": 0.8259,
+      "true_fdr": 0.2394
+     },
+     "q0.02": {
+      "tpr": 0.8461,
+      "true_fdr": 0.265
+     },
+     "q0.05": {
+      "tpr": 0.8792,
+      "true_fdr": 0.3131
+     },
+     "q0.1": {
+      "tpr": 0.9045,
+      "true_fdr": 0.3548
+     },
+     "auc": 0.9557,
+     "ap": 0.8963,
+     "halo": {
+      "fpr_near": 0.0008,
+      "fpr_far": 0.0,
+      "halo": 171.26,
+      "near_px": 788401,
+      "far_px": 652284
+     }
+    },
+    "sent_w02_dls": {
+     "tpr@fpr0.5%": 0.3539,
+     "se": 0.0243,
+     "q0.01": {
+      "tpr": 0.4688,
+      "true_fdr": 0.0943
+     },
+     "q0.02": {
+      "tpr": 0.5022,
+      "true_fdr": 0.1136
+     },
+     "q0.05": {
+      "tpr": 0.5506,
+      "true_fdr": 0.1432
+     },
+     "q0.1": {
+      "tpr": 0.5956,
+      "true_fdr": 0.1769
+     },
+     "auc": 0.8962,
+     "ap": 0.8018,
+     "halo": {
+      "fpr_near": 0.001,
+      "fpr_far": 0.0023,
+      "halo": 0.44,
+      "near_px": 777733,
+      "far_px": 668560
+     }
+    }
+   }
+  },
+  {
+   "source": "all1 sentinel report (sentinel.json, means 'all1-p128.ckpt_035000', 4 views)",
+   "entry": {
+    "all": {
+     "mean": 0.2792,
+     "se": 0.029
+    },
+    "shared": {
+     "mean": 0.2252,
+     "se": 0.038
+    }
+   }
+  }
+ ]
+}

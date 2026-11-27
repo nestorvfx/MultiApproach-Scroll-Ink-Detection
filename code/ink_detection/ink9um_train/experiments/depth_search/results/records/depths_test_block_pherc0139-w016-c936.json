@@ -1,0 +1,15 @@
+[
+ {
+  "part": "test_block_pherc0139-w016-c936",
+  "shape": [
+   28,
+   1007,
+   2460
+  ],
+  "valid_px": 2461930,
+  "dropped_masked_scan": 15169,
+  "scored_px": 188397,
+  "scored_without_papyrus_here": 1710,
+  "seconds": 13
+ }
+]

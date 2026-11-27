@@ -1,0 +1,250 @@
+# Defaults of every stage. docs/METHOD.md explains each value; change them here, not in the code.
+
+render:
+  half_depth_layers: 16          # layers on each side of the surface: 33 layers, ±138 µm at 8.64 µm
+  band_rows: 256                 # output rows per GPU step (= the zarr chunk height)
+  fetch_threads: 48              # parallel CT chunk downloads
+
+views:
+  surface_halfwidth: 1           # CT surface view: mean of the surface layer ±1
+  max_halfwidth: 3               # CT max view: maximum over the surface layer ±3
+
+guard:
+  radius_mm: 0.0                 # 0 = off: every sheet is an independent surface. A positive value blanks training
+                                 # pixels within that distance of the held-out sheet (docs/METHOD.md §4)
+
+labels:                          # docs/METHOD.md (labels); labels.py
+  ink_hue_deg: [85, 160]         # green = certain ink: a stroke you can see (nothing assumed about its surroundings)
+  likely_hue_deg: [20, 50]       # orange = very likely ink: not trained on, never taught as no ink (protected)
+  no_ink_hue_deg: [345, 15]      # red = papyrus you are certain has no ink (a hue range through 0°)
+  letter_hue_deg: [185, 270]     # blue = a whole letter: ink; the unpainted inside of its bounding box = no ink
+                                 # (from 185: a light-blue brush, hue ~198, 2026-10-13; green ends at 160)
+  min_saturation: 0.35
+  min_value: 0.25
+  min_component_px: 4            # smaller specks are ignored (brush anti-aliasing)
+  edge_ignore_px: 3              # the rim just outside every ink mark carries no label (unless painted red)
+  letter_gap_mm: 0.5             # blue strokes this close belong to one letter (one bounding box)
+  partial_band_mm: 1.0           # around a green stroke: ignored, never taught as automatic no ink (2026-10-18:
+                                 # 1 mm, was 3 mm = about a letter, which kept most automatic no ink out; the
+                                 # edge / hole margin stays; --partial-band-mm for one run)
+  auto: no-ink                   # automatic labels (next / experiment / labels --auto): no-ink | ink | all | none
+  auto_models: [A]               # whose rules give them (--auto-models A,C): ink = any one's green, no ink = any one's
+                                 # red, a pixel green by one and red by another in neither
+  auto_ink_level: null           # automatic ink at or above this for every approach (--ink-level); null = each one's
+                                 # own green threshold (A 0.75, B 0.743, C 0.765)
+  auto_ink_tier: green           # which of each approach's own tiers is automatic ink (--auto-ink-tier): green =
+                                 # almost certain (A 0.75, C 0.765), orange = very likely too (A 0.6, B 0.6, C 0.665)
+  auto_edge_margin_mm: 0.27      # automatic ink and no ink only where the whole ± this square is the sheet's own
+                                 # surface: nothing near a hole, the edge or a cell filled over a hole (the
+                                 # cleanest labels; the no-ink pool is larger than its cap anyway)
+  auto_from: latest              # whose maps give them (--auto-from): latest = the current iteration's
+  no_ink_ratio: 3.0              # automatic no ink: the no-ink rule's pixels (compare.certain) up to this many times the
+                                 # sheet's ink (ink then 25 %, its share in A's training data) ...
+  no_ink_block_mm: 1.0           # ... in discs of this diameter, beyond the partial bands
+  warn_unrecognised_px: 200      # warn when a drawing holds this many coloured pixels of none of the four colours
+
+ink9um:                          # A, the main pipeline's model: the official ink_9um recipe retrained on every usable
+                                 # labelled object (ink_detection/ink9um_train, the 256-px all-data refit all1-w256),
+                                 # read by production pipeline A (ink9um_train/README.md, "Production model")
+  model: ink9um_all1-w256        # its folder in $INK_MODELS
+  checkpoint: A_ckpt_035000.pth  # pipeline A's model: checkpoint 35k
+  label: "A"
+  title: "A: 256 px, 9 µm all1-w256, ckpt 35k, plain + 180°"
+  views: [base, rot180]          # pipeline A's reading: the mean of these passes' ranks (ink9um_infer.py view names),
+                                 # each in both depth directions (the reversed reading is the decoy of the label-free cut)
+  batch_size: 64                 # windows per GPU batch at 128 px (scaled by the window's area: 16 at 256 px)
+  finetune_steps: 300            # `next` and `experiment`: steps of A's fine-tune (--steps)
+  finetune_from: latest          # the weights it starts from (--from): latest = the current iteration's A, 0 = `checkpoint`
+  finetune_learning_rate: 2.0e-3 # the recipe's SGD (momentum 0.99, Nesterov) at 1/5 of its from-scratch peak (1e-2;
+                                 # 2026-10-25: "double the starting learning rate by default"; 4e-3 was tried
+                                 # and reverted: A's loss stalled while the rate stood above ~1.5e-3 at batch 8). 1e-3 (1/10)
+                                 # is the best fine-tuning peak of pretrained nnU-Nets with this optimiser in Wald et
+                                 # al., CVPR 2025 (1e-3 > 1e-2, 1e-4); at 1e-3 C reached in 250 x 16 windows what 1e-4
+                                 # reached in 1500 x 16 (experiments/C_lr5e-4_s500_batch8); 1e-4 until 2026-10-25
+  finetune_warmup_steps: 100     # the warm-up's minimum (momentum 0.99 averages ~100 steps), then cosine to 0; the
+  finetune_warmup_fraction: 0.1  # warm-up = max(minimum, this share of the run); the recipe's loss (BCE, label
+                                 # smoothing 0.5, + Dice), its gradient clip 1.0
+  finetune_batch_size: 16        # windows per step (the recipe: 64): 300 steps = 4,800 windows
+  finetune_ema_decay: 0.99       # the official weight average (EMA); the official inference predicts with it
+  finetune_max_ink_share: 0.25   # the share of ink among the supervised pixels in its training data (38 of 150 cm²):
+                                 # when the labels hold more, automatic ink pixels (the least certain first) leave
+                                 # the loss until it has this share, so the fine-tune does not learn "ink is common
+                                 # here" (0 = off); your drawn ink never leaves, even above this share
+  finetune_drawn_weight: 4.0     # every pixel you drew (green, blue, red, letter boxes) weighs this many automatic labels
+                                 # in the loss (`next --drawn-weight w` for one iteration); 1 = no preference
+  finetune_blend: 0.0            # experiment --blend default: predict with (1 - b) * fine-tuned + b * A (0 = off)
+  finetune_augmentation: spatial_only   # the official preset: in-plane flips and 90° turns, the depth order kept;
+                                 # curated = the GPU graph the stored models were trained with (ink9um_augment.py)
+  finetune_depth_jitter: 2       # the 17-layer window's random depth shift in training, ± layers (the recipe's 2)
+  finetune_depth_warp: 0         # with curated: each window re-sampled along depth by a smooth field of up to ± this
+                                 # many layers (a mesh drifting off the recto face; ink9um_depthwarp.py); 0 = off
+  finetune_geom_aug: off         # with curated: approach D1's geometric, contact and ink augmentations
+                                 # (ink9um_geom_aug.py; `default` = the mix D1 was trained with, a JSON file / string
+                                 # overrides it); D1 (2026-11-12) is fine-tuned with `--augmentation curated
+                                 # --geom-aug default`, A-D as stored with spatial_only (docs/METHOD.md, "Fine-tune
+                                 # augmentation")
+  finetune_anchor: none          # spd = Selective Projection Decay (Tian et al., NeurIPS 2024): a layer whose gradient
+  finetune_anchor_strength: 1.0  # disagrees with its way away from the start is pulled back, λ times (ink9um_job.py)
+  finetune_train_only: null      # only these parameters train: stem (the first 3-D layers) or name prefixes; null = all
+  finetune_workers: 16
+
+references:                      # iteration 0: frozen approaches read beside A on every sheet, never fine-tuned; each
+                                 # with its own rules (`certain`, same keys as compare.certain) in the grid
+  models:
+    - id: B                      # A's sibling: the same recipe, data (all1) and step, with the recipe's own 128-px
+                                 # window (docs/METRICS.md)
+      label: "B"
+      title: "B: 128 px, 9 µm all1-p128, ckpt 35k, plain + 180°"
+      model: ink9um_all1-p128    # its folder in $INK_MODELS, as `ink9um.model`
+      checkpoint: ckpt_035000.pth
+      views: [base, rot180]      # A's reading
+      directions: [f, r]         # forward and depth-reversed (its label-free cut)
+      certain:                   # its own (2026-10-08: the most ink at about A's purity, fringe errors allowed):
+                                 # on the label study's 8 held-out items (docs/METRICS.md §5) the loosest
+                                 # measured thresholds whose pooled wrong share stays at A's production level
+        smooth_mm: 0.05
+        almost_certain: 0.743    # 9.8 % of the ink found, 0.57 % wrong (A at 0.75: 24.0 %, 1.13 %)
+        likely: 0.6              # 42.8 %, 8.7 % wrong (A at 0.6: 51.3 %, 10.0 %)
+        no_ink: 0.307            # 11.9 % of the no ink found, 0.22 % wrong (A at 0.28: 16.0 %, 0.21 %)
+        no_ink_radius_mm: 0.27
+    - id: C                      # the pretrained 256-px model (../ink_detection/ink256_pretraining), production
+                                 # pipeline C (../ink_detection/ink9um_train/README.md)
+      label: "C"
+      title: "C: 256 px pretrained, 9 µm all1-w256-pt1, avg 20k-30k, 180° + vertical flip"
+      model: ink9um_all1-w256-pt1
+      checkpoint: C_pt1_avg_20k-30k.pth
+      views: [rot180, flipy]     # pipeline C's reading
+      directions: [f, r]
+      certain:                   # C's own (ink9um_train/README.md "Automatic labels, per pipeline"; label study, C)
+        smooth_mm: 0.05
+        almost_certain: 0.765
+        likely: 0.665
+        no_ink: 0.27
+        no_ink_radius_mm: 0.27
+    - id: D                      # candidate approach D: the PHerc. 1667 network (ResNet3D-50 + 2-D U-Net) trained
+                                 # like A on all1 (../ink_detection/ink9um_train/experiments/all1_r3d50)
+      label: "D"
+      title: "D: 1667 network, 9 µm all1-r3d50, greedy 5k+20k+25k, plain + depth ×1.25 + 180°"
+      model: ink9um_all1-r3d50
+      checkpoint: D_greedy_5k-20k-25k.pth
+      arch: r3d50                # not the official 9 µm network: ink9um_infer.py builds it (ink9um_r3d.py)
+      views: [base, rs1.25_0.8, rot180]   # pipeline D's reading
+      directions: [f, r]
+      certain:                   # D's own (C's label study rule, 0.1 mm fringe; all1_r3d50/README.md), mean of the
+                                 # 8 sentinel items' shares, on the same pixels as A. Both numbers below are item
+                                 # means: found = the mean over the 8 items of the share of their labelled ink (red:
+                                 # no ink) the tier marks; wrong = the mean over the items of the share of the tier's
+                                 # marks that are the other class. docs/METRICS.md quotes wrong POOLED instead (all
+                                 # items' pixels together): green 1.18 % (A 1.32 %), red 0.00 % (A 0.29 %):
+        smooth_mm: 0.05
+        almost_certain: 0.75     # 20.9 % of the ink found, 2.35 % wrong (A: 26.0 %, 3.95 %); on the 2 survey renders
+                                 # 11.8 %, 0 wrong (A 22.5 %, 1.55 %): purer, sparser on ESRF scans
+        likely: 0.615            # 47.0 %, 13.4 % (A at 0.6: 52.1 %, 15.7 %)
+        no_ink: 0.26             # 6.8 % of the no ink found, 0 wrong (A at 0.28: 16.9 %, 0.18 %): the 1667 region
+                                 # binds (D marks its labelled ink as no ink above 0.26)
+        no_ink_radius_mm: 0.27
+      finetune:                  # its fine-tune (2026-10-13: `next --model A,D`): its own training optimiser at
+        optimizer: adamw         # 1/5 of its peak, as A's is the recipe's SGD at 1/5 (ink9um.finetune_learning_rate);
+        learning_rate: 6.0e-5    # AdamW 3e-4, weight decay 0.01 trained it (experiments/all1_r3d50); the rest of the
+        weight_decay: 0.01       # fine-tune as A's (batch, warm-up, EMA, augmentation, ink share, drawn weight)
+    - id: D1                     # approach D1, as delivered (models/D1_ink9um_all1-r3d50-geom/approach.yaml): D's network
+                                 # and data trained with the geometric / contact / ink augmentation (INK9UM_GEOM_AUG=default;
+                                 # ../ink_detection/ink9um_train, run all1-r3d50-geom, 25k steps); the model, reading and
+                                 # rules chosen on the held-out items (ink9um_train/experiments/d1_eval, top.json): the
+                                 # uniform average of checkpoints 20k + 25k, the mean of the 20 test-time views, its own
+                                 # thresholds. OPTIONAL: not in the default grid (A-E, F); a sample's pipeline.yaml that
+                                 # names it (approaches: [A, B, C, D, E, D1]) reads it at iteration 0 (its own pair of
+                                 # panels; E stays the mean of A-D) and `next --model D1` fine-tunes it as it was trained
+                                 # (curated graph + geom_aug).
+      label: "D1"
+      title: "D1: 1667 network + geometric augmentation, avg 20k-25k, mean of 20 views"
+      optional: true
+      model: ink9um_all1-r3d50-geom
+      checkpoint: d1_avg_20k-25k.pth
+      arch: r3d50
+      views: [base, rot90, rot180, rot270, flipx, flipy, transpose, transverse, xy0.8, xy0.9, xy1.15, xy1.3,
+              rs1.25_0.8, rs0.85_1, rs1.15_1, dz-2, dz-1, dz1, dz2, blur0.8]   # the 20 views of the config's tta
+      directions: [f, r]         # forward = its probability (as measured); depth-reversed = the decoy and the map's rank
+      certain:                   # its own, by C's rule against A's recorded production purity (d1_eval): on the 8
+                                 # held-out items green 17.8 % of the ink found, 0.39 % wrong (0.15 % beyond 0.1 mm);
+                                 # red 12.7 % of the no ink found, 0.07 % wrong
+        smooth_mm: 0.05
+        almost_certain: 0.785
+        likely: 0.625
+        no_ink: 0.245
+        no_ink_radius_mm: 0.27
+      finetune:                  # D's optimiser + D1's training augmentation
+        optimizer: adamw
+        learning_rate: 6.0e-5
+        weight_decay: 0.01
+        augmentation: curated
+        geom_aug: default
+    - id: E                      # approach E (2026-10-12): no model of its own, the mean of A, B, C and D's
+                                 # probabilities (../ink_detection/ink9um_train/experiments/ensemble_labels); its maps
+                                 # (ink9um_views/E.npz: the one view `mean`, its decoy `mean|r`) are made from theirs at
+                                 # iteration 0 (approaches.write_combined); never fine-tuned
+      label: "E"
+      title: "E: mean of A, B, C, D (as stored)"
+      combine: [ink9um, B, C, D] # each one's probability: the mean of its forward views (decoy: of its reversed ones)
+      views: [mean]
+      directions: [f, r]
+      certain:                   # A's rule structure at round thresholds (2026-10-12); on the 8 sentinel items
+                                 # (ensemble_labels/README.md "Approach E"), against A at its own:
+        smooth_mm: 0.05
+        almost_certain: 0.70     # 98.1 % correct, 40.6 % of the ink (A at 0.75: 98.5 %, 30.8 %)
+        likely: 0.60             # the band below green: 81.9 % correct, 19.7 % of the ink (A: 81.8 %, 31.2 %)
+        no_ink: 0.30             # 99.86 % correct, 31.6 % of the no ink (A at 0.28: 99.67 %, 23.6 %)
+        no_ink_radius_mm: 0.27
+
+tta:                             # the optional second grid <short>__tta.jpg (off by default: `ink-iter tta <scroll>`;
+                                 # src/ink_iter/tta.py, docs/METHOD.md §5.1): approaches read through 20 test-time
+                                 # views (forward only) and combined; scored on the 8 sentinel items in
+                                 # ../ink_detection/ink9um_train/experiments/tta20 (green found / wrong beyond the
+                                 # 0.1 mm fringe there, all 8 items, against each approach's production reading)
+  views: [base, rot90, rot180, rot270, flipx, flipy, transpose, transverse, xy0.8, xy0.9, xy1.15, xy1.3,
+          rs1.25_0.8, rs0.85_1, rs1.15_1, dz-2, dz-1, dz1, dz2, blur0.8]   # ink9um_infer.py view names
+  labels: {from: 0, ink_views: 2, red_panels: 4, borrow: true}   # `labels` / `next --tta-labels`
+                                 # (docs/METHOD.md §6.2): ink where >= ink_views of the 80 views agree (1 = any
+                                 # view, the full union); no ink where >= red_panels of the 5 panels are red, away
+                                 # from edges and holes; labels.no_ink_ratio (3) x each sheet's drawn + automatic
+                                 # ink less its drawn no ink, from its own pool, the shortfall from the others
+  union_panel: true              # one more panel, "All": every reading's green and red together on the CT surface,
+                                 # magenta where one marks green and another red
+  panels:                        # each: its map | its green and red (no orange); kind mean = the views' mean probability
+                                 # at `green` / `red`; union = green where any view marks green at the approach's own
+                                 # green, red where any marks red and none green (map: the views' maximum)
+    - {id: AM, of: A, kind: mean, green: 0.715, red: 0.28,       # green 37.2 % of the ink at A's real-error rate (A 29.7 %); red 23.5 %, 0.07 % wrong (A 23.2 %, 0.25 %)
+       title: "AM: A, mean of 20 TTA views; green >= 0.715, red <= 0.28"}
+    - {id: AU, of: A, kind: union,                                # green 48.1 %, 3.1 % real errors (A 30.7 %, 0.5 %); red 49.2 %, 1.52 % wrong
+       title: "AU: A, union of 20 TTA views' green (each >= 0.75) / red (each <= 0.28, none green); map: their maximum"}
+    - {id: BU, of: B, kind: union,                                # green 32.8 %, 1.4 % (B 17.0 %, 0.3 %); red 42.7 %, 1.45 % (B 16.2 %, 0.16 %)
+       title: "BU: B, union of 20 TTA views' green (each >= 0.743) / red (each <= 0.307, none green); map: their maximum"}
+    - {id: CU, of: C, kind: union,                                # green 43.0 %, 2.6 % (C 28.1 %, 0.4 %); red 37.3 %, 0.79 % (C 16.1 %, 0.02 %)
+       title: "CU: C, union of 20 TTA views' green (each >= 0.765) / red (each <= 0.27, none green); map: their maximum"}
+    - {id: DU, of: D, kind: union,                                # green 51.3 %, 2.2 % (D 32.5 %, 0.3 %); red 9.8 %, 0.75 % (D 3.0 %, 0.00 %)
+       title: "DU: D, union of 20 TTA views' green (each >= 0.75) / red (each <= 0.26, none green); map: their maximum"}
+
+compare:                         # <short>__compare.jpg: per approach (A, B, C, D, E) its map | its rules on the CT
+                                 # surface (almost certain ink / very likely / not ink), two approaches per row
+  columns: 4                     # panels per row (2 per approach): A | A's rules | B | B's rules / C | ... | D | ... / E | E's rules | F
+  tier_sum_panel: true           # F (2026-10-13): one more panel, every approach's green and red added up per
+                                 # pixel, light (one approach) to dark (all) green / red, magenta where some mark green
+                                 # and others red; never drawn on
+  draw_image: false              # no __draw.png in latest/: draw on the grid's map panels, `ink-iter grid-marks`
+                                 # writes the drawing
+  display_low_quantile: 0.5      # every panel shows its within-sheet rank: black up to the sheet's median ...
+  display_high_quantile: 0.995   # ... white in its top 0.5 % ...
+  display_gamma: 2.0             # ... a squared ramp between
+  cut_fdr: 0.01                  # A's label-free cut (nominal decoy FDR), reported per sheet
+  rules_min_surface: 0.5         # every approach's rules read the sheet's own surface only (no holes, no cells filled
+                                 # over holes); no ink needs at least this share of its ± window on that surface
+  certain:                       # A's rules panel and the automatic labels: where A is almost certainly right
+                                 # (docs/METRICS.md §5)
+    smooth_mm: 0.05              # A's probability (mean of its forward views) smoothed at stroke scale ...
+    almost_certain: 0.75         # ... at or above this: 97-100 % of the marked labelled pixels were ink on every item
+    likely: 0.6                  # ... at or above this: 77-92 %
+    no_ink: 0.28                 # almost certainly not ink: A's probability at most this everywhere within ...
+    no_ink_radius_mm: 0.27       # ... ± this (a square): 99.65-100 % of the marked labelled pixels were no ink
+  jpeg_quality: 85
+  scale: 0.25                    # image pixels per scan voxel along each side: 1/4 (one pixel per 4 x 4 voxels)
+  max_width_px: 65000            # and never wider (the JPEG limit is 65,535 px)

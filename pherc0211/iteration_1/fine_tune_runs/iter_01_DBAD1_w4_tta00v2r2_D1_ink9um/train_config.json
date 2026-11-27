@@ -1,0 +1,112 @@
+{
+  "description": "ink_detection_iteration: the 9 \u00b5m model fine-tuned on PHerc0211's drawn labels (1 sheets), from $INK_MODELS/ink9um_all1-r3d50-geom/d1_avg_20k-25k.pth",
+  "mode": "flat",
+  "model_type": "vesuvius_unet_3d_stem_2d",
+  "model_config": {
+    "autoconfigure": true,
+    "basic_encoder_block": "BasicBlockD",
+    "basic_decoder_block": "ConvBlock",
+    "stem_channels": 16,
+    "z_projection_mode": "none"
+  },
+  "targets": {
+    "ink": {
+      "activation": "none",
+      "out_channels": 1,
+      "z_projection_mode": "none"
+    }
+  },
+  "in_channels": 1,
+  "patch_size": [
+    17,
+    256,
+    256
+  ],
+  "patch_overlap": 0.25,
+  "patch_min_labeled_coverage": 0.0,
+  "flat_z_window_jitter": {
+    "enabled": true,
+    "window_depth": 17,
+    "max_offset": 2,
+    "probability": 1.0,
+    "padding": "forbidden"
+  },
+  "image_normalization": {
+    "mode": "robust_mad",
+    "percentile_lower": 1.0,
+    "percentile_upper": 99.0
+  },
+  "augmentation_preset": "default",
+  "augmentation_rotation_axes": [
+    0
+  ],
+  "loss": {
+    "bce_label_smoothing": 0.5,
+    "dice_label_smoothing": 0.0
+  },
+  "optimizer": "adamw",
+  "learning_rate": 4.242640687119285e-05,
+  "weight_decay": 0.01,
+  "scheduler": {
+    "name": "diffusers_cosine_warmup"
+  },
+  "warmup_steps": 200,
+  "grad_clip": 1.0,
+  "mixed_precision": "fp16",
+  "batch_size": 8,
+  "num_iterations": 500,
+  "seed": 42,
+  "sampling_strategy": "fixed_scroll_prior_stratified",
+  "fixed_scroll_prior": {
+    "seed": 42,
+    "target_batch_counts": {
+      "PHerc0211": 8
+    }
+  },
+  "sampling_audit_every": 200,
+  "best_checkpoint_metric": "val_balanced_accuracy",
+  "save_every": 500,
+  "val_every": 500,
+  "val_steps": 32,
+  "val_preview_batches": 1,
+  "log_every": 50,
+  "dataloader_workers": 16,
+  "pin_memory": true,
+  "verify_finite_gradients_steps": 0,
+  "max_amp_overflow_events": 0,
+  "out_dir": "ink_detection_iteration/runs/PHerc0211/iter_01_DBAD1_w4_tta00v2r2_D1_ink9um/run",
+  "datasets": [
+    {
+      "segments_path": "ink_detection_iteration/runs/PHerc0211/iter_01_DBAD1_w4_tta00v2r2_D1_ink9um/segments",
+      "volume_scale": 0,
+      "segments": [
+        "PHerc0211_20250821151803_site1_sheet2_sel_v3final"
+      ],
+      "surface_volume_paths": {
+        "PHerc0211_20250821151803_site1_sheet2_sel_v3final": "ink_detection_iteration/runs/PHerc0211/iter_01_DBAD1_w4_tta00v2r2_D1_ink9um/segments/PHerc0211_20250821151803_site1_sheet2_sel_v3final/surface-volume.zarr"
+      },
+      "sampling_scroll": "PHerc0211",
+      "sampling_physical_segment_keys": {
+        "PHerc0211_20250821151803_site1_sheet2_sel_v3final": "PHerc0211:PHerc0211_20250821151803_site1_sheet2_sel_v3final"
+      },
+      "sampling_representation_keys": {
+        "PHerc0211_20250821151803_site1_sheet2_sel_v3final": "ink_iter_render:PHerc0211_20250821151803_site1_sheet2_sel_v3final"
+      }
+    }
+  ],
+  "ema": {
+    "enabled": true,
+    "decay": 0.99498743710662,
+    "start_step": 0,
+    "update_every_steps": 1,
+    "validate": false,
+    "save_in_checkpoint": true
+  },
+  "checkpoint": "$INK_MODELS/ink9um_all1-r3d50-geom/d1_avg_20k-25k.pth",
+  "weights_only": true,
+  "supervision_weight_unit": 25,
+  "save_iterations": [
+    500
+  ],
+  "patch_cache_filename": "ink_detection_iteration/runs/PHerc0211/iter_01_DBAD1_w4_tta00v2r2_D1_ink9um/run/patch_cache.json"
+}

@@ -1,0 +1,9 @@
+# Approach A: a summary of what config/iteration.yaml sets for it (A is the pipeline's main model: config section
+# `ink9um` holds its model, views and fine-tune settings; `compare.certain` its rules). Values as delivered.
+id: A
+model: ink9um_all1-w256            # folder in $INK_MODELS
+checkpoint: A_ckpt_035000.pth
+views: [base, rot180]
+directions: [f, r]                 # forward = the probability; depth-reversed = the decoy of the label-free cut
+certain: {smooth_mm: 0.05, almost_certain: 0.75, likely: 0.6, no_ink: 0.28, no_ink_radius_mm: 0.27}
+finetune: {optimizer: sgd, learning_rate: 2.0e-3, batch_size: 16, augmentation: spatial_only}   # 1/5 of its training peak

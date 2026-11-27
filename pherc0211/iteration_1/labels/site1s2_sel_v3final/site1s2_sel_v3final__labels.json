@@ -1,0 +1,32 @@
+{
+ "ink_partial_mm2": 12.386,
+ "ink_letter_mm2": 16.811,
+ "ink_auto_mm2": 20.466,
+ "no_ink_red_mm2": 11.832,
+ "no_ink_letter_box_mm2": 13.2,
+ "no_ink_auto_mm2": 48.67,
+ "ignored_band_mm2": 39.062,
+ "likely_mm2": 0.025,
+ "ink_mm2": 49.663,
+ "no_ink_mm2": 73.702,
+ "supervised_mm2": 123.365,
+ "strokes": 79,
+ "letters": 4,
+ "marks_in_guard_mm2": 0.0,
+ "marks_outside_surface_mm2": 0.0,
+ "auto": "tta",
+ "drawings": true,
+ "partial_band_mm": 1.0,
+ "tta": {
+  "from": 0,
+  "ink_views": 2,
+  "red_panels": 2,
+  "borrow": true,
+  "ratio": 3.0
+ },
+ "tta_no_ink_pool_mm2": 51.805,
+ "tta_no_ink_needed_mm2": 123.956,
+ "tta_no_ink_own_mm2": 51.805,
+ "tta_no_ink_short_mm2": 72.15,
+ "tta_no_ink_for_others_mm2": 0.0
+}

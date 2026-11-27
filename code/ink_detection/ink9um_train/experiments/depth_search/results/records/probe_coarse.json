@@ -1,0 +1,18 @@
+[
+ {
+  "sign": -1.0,
+  "delta_planes": 0.5,
+  "exact_share": 0.3597,
+  "within_1": 0.7919,
+  "max_diff": 49,
+  "mean_abs_diff": 1.247,
+  "kind": "coarse",
+  "key": "pherc0139-w016-c936",
+  "tile_yx": [
+   3584,
+   3456
+  ],
+  "official_planes": 28,
+  "valid_px": 16384
+ }
+]

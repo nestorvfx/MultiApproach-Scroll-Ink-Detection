@@ -1,0 +1,36 @@
+Licensing of this repository: multi-approach ink detection for 9 um scans of the
+Herculaneum scrolls (approaches A, B, C, D, D1)
+
+Copyright (c) 2026 Mihajlo Nestorović, except the third-party material named in
+NOTICE.md and code/THIRD_PARTY_NOTICES.md, which keeps its own licence.
+
+This repository holds code, data, model weights and results under different
+licences. The licence of each part is given below and in the LICENSE file of
+its folder. The full licence texts are in LICENSES/ and code/.
+
+  Part                                                  Licence (SPDX)   Full text
+  ----------------------------------------------------  ---------------  ------------------------------------------
+  code/: this project's code, configurations, tests      MIT              code/LICENSE
+    and the documents inside code/
+  code/ink_detection_iteration/villa/: ScrollPrize/      MIT              code/ink_detection_iteration/villa/LICENSE
+    villa's vesuvius package, vendored (Copyright (c)
+    2024 Vesuvius Challenge)
+  Third-party files inside code/ with their own terms   as listed        code/THIRD_PARTY_NOTICES.md
+  models/: the weights, checkpoints, training records   CC-BY-NC-4.0     LICENSES/CC-BY-NC-4.0.txt
+    and reports of A, B, C, D, D1 and of C's
+    pretraining
+  supplementary/records/: the official model's          CC-BY-NC-4.0     LICENSES/CC-BY-NC-4.0.txt
+    measurements
+  pherc0211/: the meshes (tifxyz), labels, fine-tune    CC-BY-NC-4.0     LICENSES/CC-BY-NC-4.0.txt
+    runs and their weights, records, renders' images
+    and maps
+  Documentation: the *.md files outside code/            CC-BY-4.0        LICENSES/CC-BY-4.0.txt
+
+The CC-BY-NC-4.0 material is adapted from "Vesuvius Challenge - CT Scans of
+Herculaneum Papyri" (CC BY-NC 4.0). The model weights were also trained on data
+under the Vesuvius Challenge data agreement (https://dl.ash2txt.org/LICENSE.txt)
+and on the EduceLab-Scrolls Dataset. NOTICE.md gives the attributions, the
+citations and the conditions that apply on top of these licences.
+
+Nothing in these licences limits the rights that Vesuvius Challenge reserves in
+its data agreement.

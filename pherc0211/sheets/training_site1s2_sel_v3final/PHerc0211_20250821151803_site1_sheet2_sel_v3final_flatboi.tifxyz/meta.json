@@ -1,0 +1,65 @@
+{
+ "format": "tifxyz",
+ "type": "seg",
+ "uuid": "PHerc0211_20250821151803_site1_sheet2_sel_v3final",
+ "scale": [
+  0.19726085662841797,
+  0.19726085662841797
+ ],
+ "vesuvius": {
+  "coords": "level-0 voxel indices (x, y, z); -1 = no geometry",
+  "processed_level": 0,
+  "cell_um": 47.46,
+  "cells": 185904,
+  "valid_cells": 185904,
+  "area_mm2_true": 415.56,
+  "area_mm2_flat": 418.74,
+  "orientation": "as the input: rows ~ +z (top = low z), recto (axis-facing face) seen from the front",
+  "flattening": "official SLIM flattening exactly as VC3D's 'SLIM flatten' action runs it at full resolution (villa main, SegmentationCommandHandler SlimJob, the production-recommended method): vc_tifxyz2obj <input> <obj>; flatboi <obj> 50 symmetric_dirichlet (SLIM, symmetric Dirichlet, free boundary, the input grid's UVs as the initial condition, all 50 iterations); vc_obj2tifxyz <obj_flatboi> <out> --tifxyz-source=<input> (output grid at the input's scale). No pinning, no fibre warp, no other step; 3-D positions are the input surface resampled on the new grid",
+  "flattening_tools": {
+   "release": "VC3D-8aa507c-2026-10-18-linux-x86_64.AppImage",
+   "release_page": "https://github.com/ScrollPrize/villa/releases/tag/latest (published 2026-10-18 18:54 UTC, villa commit 8aa507c)",
+   "appimage_sha256": "863a76fca6bb55a11fc2abf11819123f9118175ca8b9ab63431f88bf8f4ee796",
+   "commands": [
+    "vc_tifxyz2obj <input tifxyz> <obj>",
+    "flatboi <obj> 50 symmetric_dirichlet",
+    "vc_obj2tifxyz <obj>_flatboi.obj <out> --tifxyz-source=<input tifxyz>"
+   ],
+   "as_in": "villa main volume-cartographer/apps/VC3D/SegmentationCommandHandler.cpp SlimJob (SlimFlattenParams defaults: 50 iterations, tolerance 0, symmetric_dirichlet, keep 100 %, no inpaint)",
+   "check": "vc_tifxyz_selfcross --surface <tifxyz> -o <report.json> (same release) on the input and the output",
+   "run": "run 2026-10-18 on an RTX PRO 4000 machine, OMP_NUM_THREADS 26"
+  },
+  "source": {
+   "name": "src",
+   "md5": {
+    "meta.json": "03388d529ce87bd34bacf2602edbc983",
+    "x.tif": "a2e1895d97185ca0ad5616b26f346cab",
+    "y.tif": "60027597174a6bd583e8eefc90bbf2d0",
+    "z.tif": "4ce67a4cb1720e0a2fa3c5b5cd69f0b2"
+   }
+  },
+  "no_ink": "no ink model, ink prediction or ink label was used in any step",
+  "note": "PHerc0211 site 1 sheet 2: every 50 x 50-cell tile or quarter approved by a person; no ink model, ink prediction or ink label used",
+  "pre_flatboi": {
+   "qc_steps": [
+    "sgm_order.py: 1751 cells re-traced onto the recto layer (fibre order wo 1.0, CT face wf 0.6, brightness wb 1.0, trackers False; SGM t in [-3.0, 3.0] dk 0.5, P1 0.04, smax 1.0, P2 8.0); anchored on every other cell",
+    "expand.py: 72497 cells added from wip5 (grid padded top 72, left 0, right 0, bottom 0); join faded over 20.0 cells",
+    "apply_maj.py: 72497 cells moved onto the core's sheet by the 2-of-3 tracker majority (38677 with a majority, the rest interpolated; sigma 2.0)",
+    "cut_box.py: 12793 added cells cut in rows 402-999 x cols 262-999 (crumpled corner)",
+    "D3: 575 cells cut (mesh in a dark gap of a crumpled bowl; no face to trace)"
+   ]
+  }
+ },
+ "bbox": [
+  [
+   1950.218994140625,
+   4271.96728515625,
+   6837.1552734375
+  ],
+  [
+   3963.149658203125,
+   4816.80029296875,
+   9300.6533203125
+  ]
+ ]
+}

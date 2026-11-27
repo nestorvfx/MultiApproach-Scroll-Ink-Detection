@@ -1,0 +1,28 @@
+[
+ {
+  "part": "sent_w02_fine_00",
+  "shape": [
+   21,
+   8123,
+   6188
+  ],
+  "valid_px": 4269695,
+  "dropped_masked_scan": 22,
+  "scored_px": 4065950,
+  "scored_without_papyrus_here": 21,
+  "seconds": 506
+ },
+ {
+  "part": "sent_w02_fine_01",
+  "shape": [
+   21,
+   2254,
+   1759
+  ],
+  "valid_px": 614876,
+  "dropped_masked_scan": 7,
+  "scored_px": 581016,
+  "scored_without_papyrus_here": 1304,
+  "seconds": 35
+ }
+]

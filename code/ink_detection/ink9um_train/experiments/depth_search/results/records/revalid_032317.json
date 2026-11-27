@@ -1,0 +1,12 @@
+[
+ {
+  "part": "test_block_pherc0139-w016-c936",
+  "valid_px": 2471562,
+  "dropped_masked_scan": 5537
+ },
+ {
+  "part": "test_block_pherc0814-46527-c936",
+  "valid_px": 587471,
+  "dropped_masked_scan": 1914
+ }
+]

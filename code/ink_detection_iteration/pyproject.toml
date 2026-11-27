@@ -1,0 +1,25 @@
+[project]
+name = "ink-iter"
+version = "0.1.0"
+description = "Per-scroll ink-detection iterations on the extracted sheets of a Herculaneum scroll: render, read with the 9 um models A, B and C, turn drawn labels into training data, fine-tune A, read again."
+readme = "README.md"
+requires-python = ">=3.12,<3.14"
+# Runs in the environment scripts/setup.sh builds from ../ink_detection/ink_train's uv.lock (numpy, torch,
+# tensorstore, numcodecs, tifffile, pillow, scipy, pyyaml, huggingface-hub); the 9 um models run in .venv-official.
+dependencies = []
+
+[project.scripts]
+ink-iter = "ink_iter.cli:main"
+
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ink_iter"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120

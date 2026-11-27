@@ -1,0 +1,75 @@
+{
+ "part": "sent_w02_dls_05",
+ "kind": "dls",
+ "source": "phercparis4-w02-dls791",
+ "box_yx": [
+  7105,
+  10064,
+  8854,
+  11210
+ ],
+ "render_box_on_part": [
+  256,
+  2959,
+  256,
+  2356
+ ],
+ "sub": 4,
+ "planes": 249,
+ "plane_um": 1.9775,
+ "official_planes": 31,
+ "pad": 16,
+ "normal_sign": 1.0,
+ "uint8_window": [
+  0.0,
+  255.0
+ ],
+ "chunks": {
+  "chunks": 574,
+  "fetched": 36,
+  "absent": 0,
+  "bytes": 27124958,
+  "seconds": 7
+ },
+ "seconds": 27,
+ "check": {
+  "exact_share": 0.9999,
+  "within_2": 1.0,
+  "mean_abs_diff": 0.0,
+  "signed_mean": 0.0,
+  "per_plane_exact": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "corr_centre": 1.0
+ }
+}

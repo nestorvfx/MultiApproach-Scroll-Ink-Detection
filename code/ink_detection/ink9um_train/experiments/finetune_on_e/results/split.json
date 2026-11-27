@@ -1,0 +1,14 @@
+{
+ "item": "test_frag6",
+ "render": "/workspace/de/runs/select_renders/test_frag6",
+ "pitch_um": 9.596,
+ "gap_px": 300,
+ "held_rows": "0:1500",
+ "surface_mm2": 387.5,
+ "held_out_mm2": 140.0,
+ "held_out_ink_mm2": 15.99,
+ "train_ink_mm2_not_used": 16.56,
+ "gap_mm2": 55.1,
+ "train_mm2": 192.3,
+ "surface_layer": 10
+}

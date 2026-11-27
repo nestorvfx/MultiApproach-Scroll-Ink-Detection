@@ -1,0 +1,30 @@
+{
+ "approach": "C",
+ "iteration_of_weights": 0,
+ "checkpoint": "$INK_MODELS/ink9um_all1-w256-pt1/C_pt1_avg_20k-30k.pth",
+ "views": [
+  "base",
+  "rot90",
+  "rot180",
+  "rot270",
+  "flipx",
+  "flipy",
+  "transpose",
+  "transverse",
+  "xy0.8",
+  "xy0.9",
+  "xy1.15",
+  "xy1.3",
+  "rs1.25_0.8",
+  "rs0.85_1",
+  "rs1.15_1",
+  "dz-2",
+  "dz-1",
+  "dz1",
+  "dz2",
+  "blur0.8"
+ ],
+ "green": 0.765,
+ "red": 0.27,
+ "maps": "mean, max (float16); green_n, red_n: views marking green / red at these thresholds"
+}

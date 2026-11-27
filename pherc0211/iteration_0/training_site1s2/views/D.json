@@ -1,0 +1,27 @@
+{
+ "model": "D",
+ "checkpoint": "$INK_MODELS/ink9um_all1-r3d50/D_greedy_5k-20k-25k.pth",
+ "checkpoint_name": "D_greedy_5k-20k-25k.pth",
+ "checkpoint_bytes": 333626555,
+ "views": [
+  "base",
+  "rs1.25_0.8",
+  "rot180"
+ ],
+ "directions": [
+  "f",
+  "r"
+ ],
+ "soup_of": null,
+ "window_px": 256,
+ "layers": 17,
+ "maps": [
+  "base",
+  "base|r",
+  "rot180",
+  "rot180|r",
+  "rs1.25_0.8",
+  "rs1.25_0.8|r"
+ ],
+ "seconds_render_all_models": 412.6
+}

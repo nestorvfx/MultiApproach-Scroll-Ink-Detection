@@ -1,0 +1,42 @@
+== stored models: Diamond vs fine scan of Paris 4 w02, and the fine scan under each perturbation
+w02dls                 base       | A AUC 0.805 found 0.136 | C AUC 0.776 found 0.063 | D AUC 0.878 found 0.184
+w02fine                base       | A AUC 0.980 found 0.545 | C AUC 0.982 found 0.614 | D AUC 0.986 found 0.678
+w02fine__ink           b8_g0.3    | A AUC 0.937 found 0.281 | C AUC 0.913 found 0.327 | D AUC 0.903 found 0.315
+w02fine__ink           b8_g0.5    | A AUC 0.936 found 0.353 | C AUC 0.921 found 0.367 | D AUC 0.922 found 0.410
+w02fine__ink           plain_g0.3 | A AUC 0.945 found 0.508 | C AUC 0.965 found 0.543 | D AUC 0.976 found 0.606
+w02fine__ink           plain_g0.5 | A AUC 0.975 found 0.524 | C AUC 0.974 found 0.596 | D AUC 0.983 found 0.646
+w02fine__inkneg        b8_g-0.5   | A AUC 0.850 found 0.114 | C AUC 0.798 found 0.098 | D AUC 0.661 found 0.032
+w02fine__inkneg        b8_g-1.0   | A AUC 0.832 found 0.092 | C AUC 0.780 found 0.080 | D AUC 0.621 found 0.008
+w02fine__inkneg        plain_g-0.5 | A AUC 0.863 found 0.192 | C AUC 0.905 found 0.235 | D AUC 0.894 found 0.249
+w02fine__inkneg        plain_g-1.0 | A AUC 0.773 found 0.088 | C AUC 0.855 found 0.122 | D AUC 0.821 found 0.085
+w02fine__pag           a0b16      | A AUC 0.895 found 0.470 | C AUC 0.912 found 0.377 | D AUC 0.960 found 0.553
+w02fine__pag           a0b2       | A AUC 0.965 found 0.562 | C AUC 0.973 found 0.626 | D AUC 0.970 found 0.623
+w02fine__pag           a0b4       | A AUC 0.957 found 0.537 | C AUC 0.958 found 0.596 | D AUC 0.966 found 0.620
+w02fine__pag           a0b8       | A AUC 0.927 found 0.509 | C AUC 0.938 found 0.450 | D AUC 0.963 found 0.604
+w02fine__pag           a2b0       | A AUC 0.970 found 0.547 | C AUC 0.973 found 0.586 | D AUC 0.983 found 0.658
+w02fine__pag           a4b0       | A AUC 0.968 found 0.535 | C AUC 0.973 found 0.591 | D AUC 0.980 found 0.645
+w02fine__pag           a4b2       | A AUC 0.979 found 0.548 | C AUC 0.981 found 0.624 | D AUC 0.986 found 0.686
+
+== label registration
+A fine: label shift cost: 0px 0.980 2px 0.982 3px 0.982 4px 0.982 6px 0.981
+A Diamond: as registered 0.805; best shift within +-8 px: 0.805 at (0, 0)
+D fine: label shift cost: 0px 0.986 2px 0.987 3px 0.987 4px 0.987 6px 0.987
+D Diamond: as registered 0.878; best shift within +-8 px: 0.882 at (0, -8)
+
+== ink contrast sign at the face (noise units), every labelled part
+sent_w02_fine_00                   um/layer 9.60 | face band (K-1..K+4) mean +0.93, min -0.16, max +1.39 | +0.6 +0.7 +0.2 -0.4 -0.5 -0.2 +0.6 +1.3 +1.4 +1.4 +1.2 +0.6 +0.1 -0.2 -0.1
+sent_w02_fine_01                   um/layer 9.60 | face band (K-1..K+4) mean +1.03, min +0.39, max +1.49 | -2.1 -2.0 -1.2 -0.2 +0.8 +1.3 +1.5 +1.4 +1.1 +0.5 +0.4 +0.3 +0.1 -0.2 -0.1
+test_block_pherc0139-w016-c936     um/layer 9.36 | face band (K-1..K+4) mean -1.02, min -1.21, max -0.60 | +1.0 +1.5 +1.6 +1.2 +0.3 -0.6 -1.0 -1.1 -1.1 -1.2 -1.2 -1.3 -1.5 -1.8 -2.1
+test_block_pherc0814-46527-c936    um/layer 9.36 | face band (K-1..K+4) mean +0.16, min -0.18, max +0.54 | -0.1 -0.1 +0.0 +0.2 +0.2 -0.0 -0.2 -0.1 +0.2 +0.5 +0.5 +0.3 -0.1 -0.2 -0.2
+test_region_pherc0139-w016         um/layer 9.60 | face band (K-1..K+4) mean -0.86, min -1.41, max -0.22 | -0.7 -0.1 +0.4 +0.3 +0.2 -0.2 -0.7 -0.7 -0.9 -1.2 -1.4 -1.7 -2.2 -3.0 -3.3
+test_region_pherc0814-46527        um/layer 9.60 | face band (K-1..K+4) mean -0.26, min -0.82, max +0.47 | -0.7 -0.2 +0.1 +0.2 +0.1 -0.2 -0.6 -0.8 -0.5 +0.1 +0.5 +0.4 +0.0 -0.2 -0.3
+test_region_pherc1667-w029         um/layer 9.60 | face band (K-1..K+4) mean +1.93, min +0.73, max +2.63 | -0.1 +0.4 +0.7 +0.5 +0.3 +0.7 +1.5 +1.9 +2.2 +2.6 +2.6 +2.6 +2.4 +1.9 +1.6
+
+== round 4: the ink's contrast with the structure kept (cross_scan/w02_inkprof.py; geom_aug.ink_contrast per 256-px tile)
+w02dls                 base       | A AUC 0.805 found 0.136 | C AUC 0.776 found 0.063 | D AUC 0.878 found 0.184
+w02fine                base       | A AUC 0.980 found 0.545 | C AUC 0.982 found 0.614 | D AUC 0.986 found 0.678
+w02fine__inkprof       b8_g-1.0   | A AUC 0.954 found 0.467 | C AUC 0.953 found 0.446 | D AUC 0.958 found 0.547
+w02fine__inkprof       plain_g-0.5 | A AUC 0.981 found 0.529 | C AUC 0.982 found 0.619 | D AUC 0.987 found 0.687
+w02fine__inkprof       plain_g-1.0 | A AUC 0.980 found 0.515 | C AUC 0.982 found 0.624 | D AUC 0.987 found 0.688
+w02fine__inkprof       plain_g0.0 | A AUC 0.981 found 0.541 | C AUC 0.982 found 0.616 | D AUC 0.987 found 0.683
+w02fine__inkprof       plain_g0.5 | A AUC 0.980 found 0.551 | C AUC 0.982 found 0.616 | D AUC 0.987 found 0.681

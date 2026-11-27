@@ -1,0 +1,4 @@
+mean over items: AUC against the item's own labels / against the donor's (its turned labels)
+  A: base 0.84 / 0.45 | contact 0.63 / 0.59 | near 0.63 / 0.57 | default 0.69 / 0.46 | back 0.85 / 0.42
+  C: base 0.89 / 0.46 | contact 0.60 / 0.63 | near 0.62 / 0.62 | default 0.65 / 0.55 | back 0.89 / 0.47
+  D: base 0.92 / 0.41 | contact 0.65 / 0.57 | near 0.68 / 0.56 | default 0.66 / 0.47 | back 0.87 / 0.36

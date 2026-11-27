@@ -1,0 +1,19 @@
+{
+ "model": "E",
+ "combine": [
+  "A",
+  "B",
+  "C",
+  "D"
+ ],
+ "member_maps": [
+  "ink9um.npz",
+  "B.npz",
+  "C.npz",
+  "D.npz"
+ ],
+ "maps": [
+  "mean",
+  "mean|r"
+ ]
+}

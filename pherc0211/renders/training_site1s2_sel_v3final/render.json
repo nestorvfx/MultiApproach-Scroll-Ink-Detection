@@ -1,0 +1,65 @@
+{
+ "sheet": "PHerc0211_20250821151803_site1_sheet2_sel_v3final",
+ "short": "site1s2_sel_v3final",
+ "surface": "surface.zarr",
+ "shape": [
+  33,
+  2474,
+  2120
+ ],
+ "ct_empty": false,
+ "pitch_um": 9.362,
+ "surface_layer": 16,
+ "layers": 33,
+ "layer_spacing_um": 9.362,
+ "depth_order": "layer index grows toward the scroll axis; the papyrus body lies at low indices",
+ "sampling": "trilinear, one voxel per layer along the smoothed mesh normal",
+ "normals": {
+  "orientation": "one for the whole sheet: the side most of its cells face toward the scroll axis",
+  "cells_facing_the_axis": 0.9963
+ },
+ "mesh": "site1s2_sel_v3final/PHerc0211_20250821151803_site1_sheet2_sel_v3final_flat.tifxyz",
+ "grid": {
+  "pixels_per_mesh_cell": 5.06943
+ },
+ "recto_from_front": 0.993,
+ "surface_mm2": 416.2,
+ "views": {
+  "ct_surface": {
+   "layers": [
+    15,
+    17
+   ],
+   "reduce": "mean",
+   "stretch": [
+    56.0,
+    171.6666717529297
+   ]
+  },
+  "ct_max": {
+   "layers": [
+    13,
+    19
+   ],
+   "reduce": "max",
+   "stretch": [
+    98.0,
+    198.0
+   ]
+  }
+ },
+ "ct": {
+  "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0211/volumes/20250821151803-9.362um-1.2m-113keV-masked.zarr/0",
+  "chunk": 128,
+  "chunks": 503,
+  "fetched": 503,
+  "bytes": 1054867456,
+  "absent": 0,
+  "seconds": 21.6
+ },
+ "seconds": {
+  "fetch": 23.4,
+  "render": 7.2,
+  "total": 31.6
+ }
+}

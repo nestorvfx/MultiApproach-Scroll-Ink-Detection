@@ -1,0 +1,81 @@
+{
+ "run": "all1-p128",
+ "model": "all1-p128.avg_30k-60k",
+ "steps": [
+  30000,
+  35000,
+  40000,
+  45000,
+  50000,
+  55000,
+  60000
+ ],
+ "kind": "average",
+ "reading": "4-pass",
+ "rule": {
+  "complete": true,
+  "stop_at": 60000,
+  "greedy_proxy": [
+   {
+    "members": [
+     "all1-p128.ckpt_035000",
+     "all1-p128.ckpt_055000"
+    ],
+    "proxy_mean": 0.2851,
+    "kept": true
+   },
+   {
+    "members": [
+     "all1-p128.ckpt_035000",
+     "all1-p128.ckpt_055000",
+     "all1-p128.ckpt_030000"
+    ],
+    "proxy_mean": 0.2856,
+    "kept": true
+   },
+   {
+    "members": [
+     "all1-p128.ckpt_035000",
+     "all1-p128.ckpt_055000",
+     "all1-p128.ckpt_030000",
+     "all1-p128.ckpt_060000"
+    ],
+    "proxy_mean": 0.2825,
+    "kept": false
+   },
+   {
+    "members": [
+     "all1-p128.ckpt_035000",
+     "all1-p128.ckpt_055000",
+     "all1-p128.ckpt_030000",
+     "all1-p128.ckpt_040000"
+    ],
+    "proxy_mean": 0.2821,
+    "kept": false
+   }
+  ],
+  "greedy_members": [
+   "all1-p128.ckpt_035000",
+   "all1-p128.ckpt_055000",
+   "all1-p128.ckpt_030000"
+  ],
+  "default": "all1-p128.avg_30k-60k",
+  "best_mean": "all1-p128.greedy_30k-35k",
+  "best_vs_default": {
+   "diff": 0.0279,
+   "se": 0.0159
+  },
+  "chosen": "all1-p128.avg_30k-60k",
+  "chosen_steps": [
+   30000,
+   35000,
+   40000,
+   45000,
+   50000,
+   55000,
+   60000
+  ]
+ },
+ "sentinel": "/workspace/ink9um_all1/runs/sentinel/all1/sentinel.md",
+ "written": "2026-10-02T07:06:31Z"
+}

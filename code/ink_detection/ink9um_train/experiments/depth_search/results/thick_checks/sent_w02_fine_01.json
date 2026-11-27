@@ -1,0 +1,57 @@
+{
+ "part": "sent_w02_fine_01",
+ "kind": "aligned",
+ "source": "phercparis4-w02",
+ "box_yx": [
+  6035,
+  8545,
+  8990,
+  11005
+ ],
+ "render_box_on_part": [
+  256,
+  2510,
+  256,
+  2015
+ ],
+ "scan_level": 1,
+ "planes": 191,
+ "plane_um": 2.399,
+ "official_planes": 109,
+ "pad": 41,
+ "offsets_voxels": [
+  95.0,
+  -95.0
+ ],
+ "seconds": 290,
+ "check": {
+  "exact_share": 0.3247,
+  "within_2": 0.8479,
+  "mean_abs_diff": 1.501,
+  "signed_mean": -0.448,
+  "per_plane_exact": [
+   0.331,
+   0.331,
+   0.329,
+   0.318,
+   0.302,
+   0.284,
+   0.264,
+   0.249,
+   0.248,
+   0.267,
+   0.295,
+   0.328,
+   0.361,
+   0.382,
+   0.395,
+   0.395,
+   0.384,
+   0.366,
+   0.347,
+   0.33,
+   0.314
+  ],
+  "corr_centre": 0.9903
+ }
+}

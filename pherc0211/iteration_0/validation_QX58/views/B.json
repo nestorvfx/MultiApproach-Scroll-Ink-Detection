@@ -1,0 +1,24 @@
+{
+ "model": "B",
+ "checkpoint": "$INK_MODELS/ink9um_all1-p128/ckpt_035000.pth",
+ "checkpoint_name": "ckpt_035000.pth",
+ "checkpoint_bytes": 138371687,
+ "views": [
+  "base",
+  "rot180"
+ ],
+ "directions": [
+  "f",
+  "r"
+ ],
+ "soup_of": null,
+ "window_px": 128,
+ "layers": 17,
+ "maps": [
+  "base",
+  "base|r",
+  "rot180",
+  "rot180|r"
+ ],
+ "seconds_render_all_models": 779.7
+}

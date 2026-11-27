@@ -1,0 +1,9 @@
+# Approach D as the pipeline reads it (config/iteration.yaml, references). Values as delivered.
+id: D
+model: ink9um_all1-r3d50
+checkpoint: D_greedy_5k-20k-25k.pth
+arch: r3d50                        # built by ink9um_r3d.py through the official configure_model hook
+views: [base, rs1.25_0.8, rot180]
+directions: [f, r]
+certain: {smooth_mm: 0.05, almost_certain: 0.75, likely: 0.615, no_ink: 0.26, no_ink_radius_mm: 0.27}
+finetune: {optimizer: adamw, learning_rate: 6.0e-5, weight_decay: 0.01}   # the rest as config ink9um (spatial_only)

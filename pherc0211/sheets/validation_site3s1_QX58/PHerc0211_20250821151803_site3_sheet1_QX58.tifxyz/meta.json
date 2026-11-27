@@ -1,0 +1,37 @@
+{
+ "format": "tifxyz",
+ "type": "seg",
+ "uuid": "PHerc0211_20250821151803_site3_sheet1_QX58",
+ "scale": [
+  0.19726085662841797,
+  0.19726085662841797
+ ],
+ "bbox": [
+  [
+   1189.5919189453125,
+   4516.9814453125,
+   2030.09130859375
+  ],
+  [
+   4453.78955078125,
+   6457.44970703125,
+   5197.40185546875
+  ]
+ ],
+ "vesuvius": {
+  "orientation": "rows ~ +z (top = low z), the recto (the face toward the scroll axis) seen from the front",
+  "frame": "the QX frame (the earlier version's flattened frame extended; 1250 x 1321 cells of 5.07 voxels)",
+  "frame_origin_cells": [
+   119,
+   559
+  ],
+  "source_version": "QX58",
+  "cells": 270467,
+  "cells_core": 178846,
+  "cells_accepted": 91621,
+  "area_mm2_true": 602.51,
+  "area_mm2_inside_core": 469.46,
+  "pipeline": "an earlier, officially flattened version of this sheet (475.75 mm2) as the fixed core; expanded on its fronts by a model-free surface solver, every block approved by the author on flattened renders; the whole sheet then flattened with the core fixed (a mesh fix + the official VC3D SLIM flatten, flatboi 50 symmetric_dirichlet)",
+  "no_ink": "no ink model, prediction or label was used to make it"
+ }
+}

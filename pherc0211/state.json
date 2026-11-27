@@ -1,0 +1,338 @@
+{
+ "sample": "PHerc0211",
+ "scroll_volume": "20250821151803",
+ "pitch_um": 9.362,
+ "created": "2026-11-28T06:58:24+00:00",
+ "holdout": "PHerc0211_20250821151803_site3_sheet1_QX58",
+ "holdout_short": "site3s1_QX58",
+ "holdout_rows": null,
+ "holdout_mm2": 602.5,
+ "training": [
+  "PHerc0211_20250821151803_site1_sheet2_sel_v3final"
+ ],
+ "guard_radius_mm": 0.0,
+ "guard": {
+  "PHerc0211_20250821151803_site1_sheet2_sel_v3final": {
+   "area_mm2": 416.2,
+   "blank_mm2": 0.0,
+   "labelable_mm2": 416.2
+  }
+ },
+ "trainable_mm2": 416.2,
+ "iteration": 1,
+ "predicted": 1,
+ "models": {
+  "0": {
+   "labels": null
+  },
+  "1": {
+   "steps": {
+    "D": 500,
+    "B": 1000,
+    "A": 500,
+    "D1": 500
+   },
+   "folder": "iter_01_DBAD1_w4_tta00v2r2",
+   "approach": "D",
+   "approaches": [
+    "D",
+    "B",
+    "A",
+    "D1"
+   ],
+   "from_iteration": 0,
+   "drawings": true,
+   "labelled_by": "you",
+   "auto": "no-ink",
+   "auto_models": [
+    "A"
+   ],
+   "auto_sheets": null,
+   "base_labels": null,
+   "auto_ink_level": null,
+   "auto_from_iteration": 0,
+   "auto_ink_tier": null,
+   "partial_band_mm": 1.0,
+   "max_ink_share": 0.0,
+   "tta_labels": {
+    "from": 0,
+    "ink_views": 2,
+    "red_panels": 2,
+    "borrow": true
+   },
+   "ink9um": {
+    "run": "ink_detection_iteration/runs/PHerc0211/iter_01_D_w4_tta00v2r2_ink9um",
+    "checkpoint": "ink_detection_iteration/runs/PHerc0211/iter_01_D_w4_tta00v2r2_ink9um/run/ckpt_000500.pth",
+    "init": "$INK_MODELS/ink9um_all1-r3d50/D_greedy_5k-20k-25k.pth",
+    "steps": 500,
+    "learning_rate": 4.242640687119285e-05,
+    "warmup_steps": 200,
+    "optimizer": "adamw",
+    "weight_decay": 0.01,
+    "job": "ink_detection_iteration/runs/PHerc0211/iter_01_D_w4_tta00v2r2_ink9um/job.json",
+    "arch": "r3d50",
+    "batch_size": 8,
+    "ema_decay": 0.99498743710662,
+    "augmentation": "spatial_only",
+    "depth_jitter": 2,
+    "depth_warp": 0.0,
+    "geom_aug": null,
+    "train_only": null,
+    "anchor": null,
+    "label_smoothing": 0.5,
+    "ema_start": "checkpoint",
+    "seed": 42,
+    "supervised_mm2": 123.36,
+    "ink_mm2": 49.66,
+    "ink_px_left_out": 0,
+    "ink_share": {
+     "site1s2_sel_v3final": 0.403
+    },
+    "max_ink_share": 0.0,
+    "drawn_weight": 4.0,
+    "drawn_mm2": 54.23,
+    "drawn_loss_share": {
+     "site1s2_sel_v3final": 0.758
+    },
+    "loss_first": 0.5166,
+    "loss_last": 0.4976,
+    "from_iteration": 0,
+    "batch_scaled": {
+     "recipe_batch": 16,
+     "recipe_steps": 250,
+     "batch": 8,
+     "steps": 500,
+     "recipe_learning_rate": 6e-05,
+     "learning_rate": 4.242640687119285e-05,
+     "learning_rate_rule": "square root (AdamW)",
+     "ema_decay": 0.994987,
+     "warmup_steps": 200
+    }
+   },
+   "fine_tunes": {
+    "D": {
+     "run": "ink_detection_iteration/runs/PHerc0211/iter_01_D_w4_tta00v2r2_ink9um",
+     "checkpoint": "ink_detection_iteration/runs/PHerc0211/iter_01_D_w4_tta00v2r2_ink9um/run/ckpt_000500.pth",
+     "init": "$INK_MODELS/ink9um_all1-r3d50/D_greedy_5k-20k-25k.pth",
+     "steps": 500,
+     "learning_rate": 4.242640687119285e-05,
+     "warmup_steps": 200,
+     "optimizer": "adamw",
+     "weight_decay": 0.01,
+     "job": "ink_detection_iteration/runs/PHerc0211/iter_01_D_w4_tta00v2r2_ink9um/job.json",
+     "arch": "r3d50",
+     "batch_size": 8,
+     "ema_decay": 0.99498743710662,
+     "augmentation": "spatial_only",
+     "depth_jitter": 2,
+     "depth_warp": 0.0,
+     "geom_aug": null,
+     "train_only": null,
+     "anchor": null,
+     "label_smoothing": 0.5,
+     "ema_start": "checkpoint",
+     "seed": 42,
+     "supervised_mm2": 123.36,
+     "ink_mm2": 49.66,
+     "ink_px_left_out": 0,
+     "ink_share": {
+      "site1s2_sel_v3final": 0.403
+     },
+     "max_ink_share": 0.0,
+     "drawn_weight": 4.0,
+     "drawn_mm2": 54.23,
+     "drawn_loss_share": {
+      "site1s2_sel_v3final": 0.758
+     },
+     "loss_first": 0.5166,
+     "loss_last": 0.4976,
+     "from_iteration": 0,
+     "batch_scaled": {
+      "recipe_batch": 16,
+      "recipe_steps": 250,
+      "batch": 8,
+      "steps": 500,
+      "recipe_learning_rate": 6e-05,
+      "learning_rate": 4.242640687119285e-05,
+      "learning_rate_rule": "square root (AdamW)",
+      "ema_decay": 0.994987,
+      "warmup_steps": 200
+     }
+    },
+    "B": {
+     "run": "ink_detection_iteration/runs/PHerc0211/iter_01_DB_w4_tta00v2r2_B_ink9um",
+     "checkpoint": "ink_detection_iteration/runs/PHerc0211/iter_01_DB_w4_tta00v2r2_B_ink9um/run/ckpt_001000.pth",
+     "init": "$INK_MODELS/ink9um_all1-p128/ckpt_035000.pth",
+     "steps": 1000,
+     "learning_rate": 0.002,
+     "warmup_steps": 100,
+     "optimizer": "sgd (the official recipe's)",
+     "weight_decay": 3e-05,
+     "job": "ink_detection_iteration/runs/PHerc0211/iter_01_DB_w4_tta00v2r2_B_ink9um/job.json",
+     "batch_size": 16,
+     "ema_decay": 0.99,
+     "augmentation": "spatial_only",
+     "depth_jitter": 2,
+     "depth_warp": 0.0,
+     "geom_aug": null,
+     "train_only": null,
+     "anchor": null,
+     "label_smoothing": 0.5,
+     "ema_start": "checkpoint",
+     "seed": 42,
+     "supervised_mm2": 123.36,
+     "ink_mm2": 49.66,
+     "ink_px_left_out": 0,
+     "ink_share": {
+      "site1s2_sel_v3final": 0.403
+     },
+     "max_ink_share": 0.0,
+     "drawn_weight": 4.0,
+     "drawn_mm2": 54.23,
+     "drawn_loss_share": {
+      "site1s2_sel_v3final": 0.758
+     },
+     "loss_first": 0.5754,
+     "loss_last": 0.5051,
+     "from_iteration": 0,
+     "added_by": "development/add_fine_tune.py"
+    },
+    "A": {
+     "run": "ink_detection_iteration/runs/PHerc0211/iter_01_DBA_w4_tta00v2r2_A_ink9um",
+     "checkpoint": "ink_detection_iteration/runs/PHerc0211/iter_01_DBA_w4_tta00v2r2_A_ink9um/run/ckpt_000500.pth",
+     "init": "$INK_MODELS/ink9um_all1-w256/A_ckpt_035000.pth",
+     "steps": 500,
+     "learning_rate": 0.001,
+     "warmup_steps": 200,
+     "optimizer": "sgd (the official recipe's)",
+     "weight_decay": 3e-05,
+     "job": "ink_detection_iteration/runs/PHerc0211/iter_01_DBA_w4_tta00v2r2_A_ink9um/job.json",
+     "batch_size": 8,
+     "ema_decay": 0.99498743710662,
+     "augmentation": "spatial_only",
+     "depth_jitter": 2,
+     "depth_warp": 0.0,
+     "geom_aug": null,
+     "train_only": null,
+     "anchor": null,
+     "label_smoothing": 0.5,
+     "ema_start": "checkpoint",
+     "seed": 42,
+     "supervised_mm2": 123.36,
+     "ink_mm2": 49.66,
+     "ink_px_left_out": 0,
+     "ink_share": {
+      "site1s2_sel_v3final": 0.403
+     },
+     "max_ink_share": 0.0,
+     "drawn_weight": 4.0,
+     "drawn_mm2": 54.23,
+     "drawn_loss_share": {
+      "site1s2_sel_v3final": 0.758
+     },
+     "loss_first": 0.5021,
+     "loss_last": 0.4841,
+     "from_iteration": 0,
+     "added_by": "development/add_fine_tune.py",
+     "batch_scaled": {
+      "recipe_batch": 16,
+      "recipe_steps": 250,
+      "batch": 8,
+      "steps": 500,
+      "recipe_learning_rate": 0.002,
+      "learning_rate": 0.001,
+      "learning_rate_rule": "linear (SGD)",
+      "ema_decay": 0.994987,
+      "warmup_steps": 200
+     }
+    },
+    "D1": {
+     "run": "ink_detection_iteration/runs/PHerc0211/iter_01_DBAD1_w4_tta00v2r2_D1_ink9um",
+     "checkpoint": "ink_detection_iteration/runs/PHerc0211/iter_01_DBAD1_w4_tta00v2r2_D1_ink9um/run/ckpt_000500.pth",
+     "init": "$INK_MODELS/ink9um_all1-r3d50-geom/d1_avg_20k-25k.pth",
+     "steps": 500,
+     "learning_rate": 4.242640687119285e-05,
+     "warmup_steps": 200,
+     "optimizer": "adamw",
+     "weight_decay": 0.01,
+     "job": "ink_detection_iteration/runs/PHerc0211/iter_01_DBAD1_w4_tta00v2r2_D1_ink9um/job.json",
+     "arch": "r3d50",
+     "batch_size": 8,
+     "ema_decay": 0.99498743710662,
+     "augmentation": "curated",
+     "depth_jitter": 2,
+     "depth_warp": 0.0,
+     "geom_aug": "default",
+     "train_only": null,
+     "anchor": null,
+     "label_smoothing": 0.5,
+     "ema_start": "checkpoint",
+     "seed": 42,
+     "supervised_mm2": 123.36,
+     "ink_mm2": 49.66,
+     "ink_px_left_out": 0,
+     "ink_share": {
+      "site1s2_sel_v3final": 0.403
+     },
+     "max_ink_share": 0.0,
+     "drawn_weight": 4.0,
+     "drawn_mm2": 54.23,
+     "drawn_loss_share": {
+      "site1s2_sel_v3final": 0.758
+     },
+     "loss_first": 0.5415,
+     "loss_last": 0.5327,
+     "from_iteration": 0,
+     "added_by": "development/add_fine_tune.py",
+     "batch_scaled": {
+      "recipe_batch": 16,
+      "recipe_steps": 250,
+      "batch": 8,
+      "steps": 500,
+      "recipe_learning_rate": 6e-05,
+      "learning_rate": 4.242640687119285e-05,
+      "learning_rate_rule": "square root (AdamW)",
+      "ema_decay": 0.994987,
+      "warmup_steps": 200
+     }
+    }
+   },
+   "labels": {
+    "site1s2_sel_v3final": {
+     "ink_partial_mm2": 12.386,
+     "ink_letter_mm2": 16.811,
+     "ink_auto_mm2": 20.466,
+     "no_ink_red_mm2": 11.832,
+     "no_ink_letter_box_mm2": 13.2,
+     "no_ink_auto_mm2": 48.67,
+     "ignored_band_mm2": 39.062,
+     "likely_mm2": 0.025,
+     "ink_mm2": 49.663,
+     "no_ink_mm2": 73.702,
+     "supervised_mm2": 123.365,
+     "strokes": 79,
+     "letters": 4,
+     "marks_in_guard_mm2": 0.0,
+     "marks_outside_surface_mm2": 0.0,
+     "auto": "tta",
+     "drawings": true,
+     "partial_band_mm": 1.0,
+     "tta": {
+      "from": 0,
+      "ink_views": 2,
+      "red_panels": 2,
+      "borrow": true,
+      "ratio": 3.0
+     },
+     "tta_no_ink_pool_mm2": 51.805,
+     "tta_no_ink_needed_mm2": 123.956,
+     "tta_no_ink_own_mm2": 51.805,
+     "tta_no_ink_short_mm2": 72.15,
+     "tta_no_ink_for_others_mm2": 0.0
+    }
+   },
+   "labels_from_iteration": 0,
+   "created": "2026-11-28T08:02:13+00:00"
+  }
+ }
+}

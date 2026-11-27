@@ -1,0 +1,47 @@
+{
+ "_about": "Masked-reconstruction pretraining of A's network (train.py, docs/METHOD.md \u00a74). Schedule wsd: warm-up, constant rate, a 4k-step linear cool-down started by `touch <run>/COOLDOWN` (a person decides from metrics.jsonl; a plateau only logs PLATEAU SIGNAL) or in time to end at `steps`.",
+ "data_roots": [
+  "/workspace/pt_data"
+ ],
+ "batch_size": 64,
+ "micro_batch": 32,
+ "steps": 60000,
+ "warmup_steps": 2000,
+ "lr": 0.0003,
+ "min_lr_frac": 0.01,
+ "weight_decay": 0.05,
+ "betas": [
+  0.9,
+  0.95
+ ],
+ "clip": 1.0,
+ "amp": "bf16",
+ "compile": true,
+ "channels_last": false,
+ "workers": 12,
+ "seed": 0,
+ "depth": 17,
+ "window": 256,
+ "depth_jitter": 2,
+ "mask": {
+  "unit": 16,
+  "ratio": 0.6
+ },
+ "loss": {
+  "visible_weight": 0.0
+ },
+ "volume_weights": "area",
+ "save_every": 5000,
+ "log_every": 50,
+ "preview_every": 2500,
+ "schedule": "wsd",
+ "cooldown_steps": 4000,
+ "plateau": {
+  "window": 2500,
+  "rel": 0.01,
+  "patience": 2,
+  "min_steps": 15000,
+  "auto_cooldown": false
+ },
+ "reference_config": "/workspace/vesuvius/ink_detection/ink256_pretraining/configs/reference/all1-w256_train_config.json"
+}

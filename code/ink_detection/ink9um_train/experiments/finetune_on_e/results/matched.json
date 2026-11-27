@@ -1,0 +1,46 @@
+{
+ "green_purity": [
+  0.975,
+  0.95,
+  0.9
+ ],
+ "red_purity": [
+  0.999,
+  0.995
+ ],
+ "readings": {
+  "A (iteration 0)": {
+   "green_covers_at_0.975": 11.2,
+   "green_threshold_at_0.975": 0.751,
+   "green_covers_at_0.95": 18.2,
+   "green_threshold_at_0.95": 0.721,
+   "green_covers_at_0.9": 36.3,
+   "green_threshold_at_0.9": 0.652,
+   "red_covers_at_0.999": 8.2,
+   "red_covers_at_0.995": 25.9,
+   "forward_mean_on_held": 0.318
+  },
+  "E (iteration 0)": {
+   "green_covers_at_0.975": 12.1,
+   "green_threshold_at_0.975": 0.734,
+   "green_covers_at_0.95": 16.9,
+   "green_threshold_at_0.95": 0.707,
+   "green_covers_at_0.9": 31.4,
+   "green_threshold_at_0.9": 0.646,
+   "red_covers_at_0.999": 36.6,
+   "red_covers_at_0.995": 57.5,
+   "forward_mean_on_held": 0.325
+  },
+  "A fine-tuned on E's labels": {
+   "green_covers_at_0.975": 0.0,
+   "green_threshold_at_0.975": null,
+   "green_covers_at_0.95": 0.0,
+   "green_threshold_at_0.95": null,
+   "green_covers_at_0.9": 19.4,
+   "green_threshold_at_0.9": 0.795,
+   "red_covers_at_0.999": 9.5,
+   "red_covers_at_0.995": 15.6,
+   "forward_mean_on_held": 0.342
+  }
+ }
+}

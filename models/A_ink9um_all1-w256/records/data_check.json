@@ -1,0 +1,89 @@
+{
+ "run": "all1-w256",
+ "layout": "all1",
+ "ok": true,
+ "checks": {
+  "validation is the sentinel only": {
+   "ok": true,
+   "detail": "['phercparis4-w02']"
+  },
+  "sentinel validation mask = its supervision": {
+   "ok": true,
+   "detail": ""
+  },
+  "sentinel not trained": {
+   "ok": true,
+   "detail": ""
+  },
+  "Fragment 6 not in the config": {
+   "ok": true,
+   "detail": ""
+  },
+  "pherc0500p2-1 trains in group 0500P2": {
+   "ok": true,
+   "detail": "0500P2"
+  },
+  "pherc0500p2-1-c936 trains in group 0500P2": {
+   "ok": true,
+   "detail": "0500P2"
+  },
+  "pherc0841-w00: test block restored and trained": {
+   "ok": true,
+   "detail": ""
+  },
+  "pherc0841-ag0144552896: test block restored and trained": {
+   "ok": true,
+   "detail": ""
+  },
+  "pherc0841-ag0174252405: test block restored and trained": {
+   "ok": true,
+   "detail": ""
+  },
+  "pherc0009b-ag0055754487: test block restored and trained": {
+   "ok": true,
+   "detail": ""
+  },
+  "Diamond renders trained = the 11 expected": {
+   "ok": true,
+   "detail": "['pherc1667-w013-dls791', 'pherc1667-w018-dls791', 'pherc1667-w023-dls791', 'pherc1667-w031-dls791', 'phercparis4-w00-dls791', 'phercparis4-w01-dls791', 'phercparis4-w03-dls791', 'phercparis4-w05-dls791', 'phercparis4-w06-dls791', 'phercparis4-w07-dls791', 'phercparis4-w09-dls791']"
+  },
+  "no validation mask in a training folder": {
+   "ok": true,
+   "detail": "[]"
+  },
+  "official region pherc0139-w016: no supervised pixel inside": {
+   "ok": true,
+   "detail": "0 px"
+  },
+  "official region pherc0814-46527: no supervised pixel inside": {
+   "ok": true,
+   "detail": "0 px"
+  },
+  "official region pherc1667-w029: no supervised pixel inside": {
+   "ok": true,
+   "detail": "0 px"
+  }
+ },
+ "train_items": 59,
+ "groups": [
+  "0009B",
+  "0139",
+  "0500P2",
+  "0814",
+  "0841",
+  "1667",
+  "Paris4",
+  "fragments"
+ ],
+ "quotas": {
+  "0139": 20,
+  "1667": 14,
+  "Paris4": 7,
+  "0814": 2,
+  "fragments": 6,
+  "0841": 5,
+  "0009B": 6,
+  "0500P2": 4
+ },
+ "written": "2026-10-01T23:34:43Z"
+}

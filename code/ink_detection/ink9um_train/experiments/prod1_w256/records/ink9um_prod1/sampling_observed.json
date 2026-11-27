@@ -1,0 +1,455 @@
+{
+  "batches_yielded_to_dataloader": 40216,
+  "observed_by_physical_segment": {
+    "0009B:pherc0009b-ag0055754487": 321728,
+    "0139:w016": 89368,
+    "0139:w017": 89369,
+    "0139:w029": 89369,
+    "0139:w035": 89369,
+    "0139:w039": 89369,
+    "0139:w040": 89369,
+    "0139:w041": 89369,
+    "0139:w043": 89369,
+    "0139:w044": 89369,
+    "0814:46527": 80432,
+    "0841:pherc0841-ag0144552896": 93837,
+    "0841:pherc0841-ag0174252405": 93838,
+    "0841:pherc0841-w00": 93837,
+    "1667:w013": 93837,
+    "1667:w018": 93837,
+    "1667:w023": 93837,
+    "1667:w028": 93838,
+    "1667:w029": 93838,
+    "1667:w031": 93837,
+    "PHerc1667:frag5": 48260,
+    "PHercParis1:frag3": 48259,
+    "PHercParis1:frag4": 48259,
+    "PHercParis2:frag1": 48259,
+    "PHercParis2:frag2": 48259,
+    "Paris4:w00": 35189,
+    "Paris4:w01": 35189,
+    "Paris4:w02": 35189,
+    "Paris4:w03": 35189,
+    "Paris4:w05": 35189,
+    "Paris4:w06": 35189,
+    "Paris4:w07": 35189,
+    "Paris4:w09": 35189
+  },
+  "observed_by_representation": {
+    "coarse_8p64_level0:pherc0009b-ag0055754487-c864": 160864,
+    "coarse_9p362_level0:pherc0139-w016-c936": 44684,
+    "coarse_9p362_level0:pherc0139-w017-c936": 44684,
+    "coarse_9p362_level0:pherc0139-w029-c936": 44684,
+    "coarse_9p362_level0:pherc0139-w043-c936": 44685,
+    "coarse_9p362_level0:pherc0814-46527-c936": 40216,
+    "coarse_9p366_level0:pherc0841-ag0144552896-c936": 46918,
+    "coarse_9p366_level0:pherc0841-ag0174252405-c936": 46919,
+    "coarse_9p366_level0:pherc0841-w00-c936": 46919,
+    "dls_7p91_level0:pherc1667-w013-dls791": 46919,
+    "dls_7p91_level0:pherc1667-w018-dls791": 46919,
+    "dls_7p91_level0:pherc1667-w023-dls791": 46919,
+    "dls_7p91_level0:pherc1667-w031-dls791": 46918,
+    "dls_7p91_level0:phercparis4-w00-dls791": 17594,
+    "dls_7p91_level0:phercparis4-w09-dls791": 17594,
+    "fragment_3p24_resampled_9p6:frag1": 48259,
+    "fragment_3p24_resampled_9p6:frag2": 48259,
+    "fragment_3p24_resampled_9p6:frag3": 48259,
+    "fragment_3p24_resampled_9p6:frag4": 48259,
+    "fragment_3p24_resampled_9p6:frag5": 48260,
+    "native_9p362_level0:w035": 44684,
+    "native_9p362_level0:w039": 44684,
+    "native_9p362_level0:w040": 44685,
+    "native_9p362_level0:w041": 44684,
+    "native_9p362_level0:w044": 44685,
+    "public_2p401_level2_zmean4:pherc0009b-ag0055754487": 160864,
+    "public_2p403_level2_zmean4:pherc0841-ag0144552896": 46919,
+    "public_2p403_level2_zmean4:pherc0841-ag0174252405": 46919,
+    "public_2p403_level2_zmean4:pherc0841-w00": 46918,
+    "public_2p4_level2_zmean4:pherc0139-w016": 44684,
+    "public_2p4_level2_zmean4:pherc0139-w017": 44685,
+    "public_2p4_level2_zmean4:pherc0139-w028": 44684,
+    "public_2p4_level2_zmean4:pherc0139-w029": 44685,
+    "public_2p4_level2_zmean4:pherc0139-w035": 44685,
+    "public_2p4_level2_zmean4:pherc0139-w039": 44685,
+    "public_2p4_level2_zmean4:pherc0139-w040": 44684,
+    "public_2p4_level2_zmean4:pherc0139-w041": 44685,
+    "public_2p4_level2_zmean4:pherc0139-w043": 44684,
+    "public_2p4_level2_zmean4:pherc0814-46527": 40216,
+    "public_2p4_level2_zmean4:pherc1667-w013": 46918,
+    "public_2p4_level2_zmean4:pherc1667-w018": 46918,
+    "public_2p4_level2_zmean4:pherc1667-w023": 46918,
+    "public_2p4_level2_zmean4:pherc1667-w028": 93838,
+    "public_2p4_level2_zmean4:pherc1667-w029": 93838,
+    "public_2p4_level2_zmean4:pherc1667-w031": 46919,
+    "public_2p4_level2_zmean4:phercparis4-w00": 17595,
+    "public_2p4_level2_zmean4:phercparis4-w01": 35189,
+    "public_2p4_level2_zmean4:phercparis4-w02": 35189,
+    "public_2p4_level2_zmean4:phercparis4-w03": 35189,
+    "public_2p4_level2_zmean4:phercparis4-w05": 35189,
+    "public_2p4_level2_zmean4:phercparis4-w06": 35189,
+    "public_2p4_level2_zmean4:phercparis4-w07": 35189,
+    "public_2p4_level2_zmean4:phercparis4-w09": 17595
+  },
+  "observed_by_scroll": {
+    "0009B": 321728,
+    "0139": 804320,
+    "0814": 80432,
+    "0841": 281512,
+    "1667": 563024,
+    "Paris4": 281512,
+    "fragments": 241296
+  },
+  "patch_queue_recycles": {
+    "coarse_8p64_level0:pherc0009b-ag0055754487-c864": 76,
+    "coarse_9p362_level0:pherc0139-w016-c936": 112,
+    "coarse_9p362_level0:pherc0139-w017-c936": 48,
+    "coarse_9p362_level0:pherc0139-w029-c936": 74,
+    "coarse_9p362_level0:pherc0139-w043-c936": 81,
+    "coarse_9p362_level0:pherc0814-46527-c936": 114,
+    "coarse_9p366_level0:pherc0841-ag0144552896-c936": 84,
+    "coarse_9p366_level0:pherc0841-ag0174252405-c936": 69,
+    "coarse_9p366_level0:pherc0841-w00-c936": 46,
+    "dls_7p91_level0:pherc1667-w013-dls791": 8,
+    "dls_7p91_level0:pherc1667-w018-dls791": 2,
+    "dls_7p91_level0:pherc1667-w023-dls791": 5,
+    "dls_7p91_level0:pherc1667-w031-dls791": 11,
+    "dls_7p91_level0:phercparis4-w00-dls791": 1,
+    "dls_7p91_level0:phercparis4-w09-dls791": 2,
+    "fragment_3p24_resampled_9p6:frag1": 13,
+    "fragment_3p24_resampled_9p6:frag2": 4,
+    "fragment_3p24_resampled_9p6:frag3": 16,
+    "fragment_3p24_resampled_9p6:frag4": 9,
+    "fragment_3p24_resampled_9p6:frag5": 18,
+    "native_9p362_level0:w035": 35,
+    "native_9p362_level0:w039": 66,
+    "native_9p362_level0:w040": 23,
+    "native_9p362_level0:w041": 71,
+    "native_9p362_level0:w044": 34,
+    "public_2p401_level2_zmean4:pherc0009b-ag0055754487": 94,
+    "public_2p403_level2_zmean4:pherc0841-ag0144552896": 89,
+    "public_2p403_level2_zmean4:pherc0841-ag0174252405": 73,
+    "public_2p403_level2_zmean4:pherc0841-w00": 48,
+    "public_2p4_level2_zmean4:pherc0139-w016": 78,
+    "public_2p4_level2_zmean4:pherc0139-w017": 51,
+    "public_2p4_level2_zmean4:pherc0139-w028": 23,
+    "public_2p4_level2_zmean4:pherc0139-w029": 79,
+    "public_2p4_level2_zmean4:pherc0139-w035": 37,
+    "public_2p4_level2_zmean4:pherc0139-w039": 71,
+    "public_2p4_level2_zmean4:pherc0139-w040": 24,
+    "public_2p4_level2_zmean4:pherc0139-w041": 73,
+    "public_2p4_level2_zmean4:pherc0139-w043": 87,
+    "public_2p4_level2_zmean4:pherc0814-46527": 83,
+    "public_2p4_level2_zmean4:pherc1667-w013": 12,
+    "public_2p4_level2_zmean4:pherc1667-w018": 3,
+    "public_2p4_level2_zmean4:pherc1667-w023": 7,
+    "public_2p4_level2_zmean4:pherc1667-w028": 107,
+    "public_2p4_level2_zmean4:pherc1667-w029": 67,
+    "public_2p4_level2_zmean4:pherc1667-w031": 16,
+    "public_2p4_level2_zmean4:phercparis4-w00": 2,
+    "public_2p4_level2_zmean4:phercparis4-w01": 3,
+    "public_2p4_level2_zmean4:phercparis4-w02": 6,
+    "public_2p4_level2_zmean4:phercparis4-w03": 5,
+    "public_2p4_level2_zmean4:phercparis4-w05": 1,
+    "public_2p4_level2_zmean4:phercparis4-w06": 2,
+    "public_2p4_level2_zmean4:phercparis4-w07": 2,
+    "public_2p4_level2_zmean4:phercparis4-w09": 3
+  },
+  "samples_yielded_to_dataloader": 2573824,
+  "seed": 42,
+  "strategy": "fixed_scroll_prior_stratified",
+  "target": {
+    "batch_size": 64,
+    "batches_per_loader_epoch": 3656,
+    "physical_segments_by_scroll": {
+      "0009B": [
+        "0009B:pherc0009b-ag0055754487"
+      ],
+      "0139": [
+        "0139:w016",
+        "0139:w017",
+        "0139:w029",
+        "0139:w035",
+        "0139:w039",
+        "0139:w040",
+        "0139:w041",
+        "0139:w043",
+        "0139:w044"
+      ],
+      "0814": [
+        "0814:46527"
+      ],
+      "0841": [
+        "0841:pherc0841-ag0144552896",
+        "0841:pherc0841-ag0174252405",
+        "0841:pherc0841-w00"
+      ],
+      "1667": [
+        "1667:w013",
+        "1667:w018",
+        "1667:w023",
+        "1667:w028",
+        "1667:w029",
+        "1667:w031"
+      ],
+      "Paris4": [
+        "Paris4:w00",
+        "Paris4:w01",
+        "Paris4:w02",
+        "Paris4:w03",
+        "Paris4:w05",
+        "Paris4:w06",
+        "Paris4:w07",
+        "Paris4:w09"
+      ],
+      "fragments": [
+        "PHerc1667:frag5",
+        "PHercParis1:frag3",
+        "PHercParis1:frag4",
+        "PHercParis2:frag1",
+        "PHercParis2:frag2"
+      ]
+    },
+    "representations_by_physical_segment": {
+      "0009B:pherc0009b-ag0055754487": [
+        "coarse_8p64_level0:pherc0009b-ag0055754487-c864",
+        "public_2p401_level2_zmean4:pherc0009b-ag0055754487"
+      ],
+      "0139:w016": [
+        "coarse_9p362_level0:pherc0139-w016-c936",
+        "public_2p4_level2_zmean4:pherc0139-w016"
+      ],
+      "0139:w017": [
+        "coarse_9p362_level0:pherc0139-w017-c936",
+        "public_2p4_level2_zmean4:pherc0139-w017"
+      ],
+      "0139:w029": [
+        "coarse_9p362_level0:pherc0139-w029-c936",
+        "public_2p4_level2_zmean4:pherc0139-w029"
+      ],
+      "0139:w035": [
+        "native_9p362_level0:w035",
+        "public_2p4_level2_zmean4:pherc0139-w035"
+      ],
+      "0139:w039": [
+        "native_9p362_level0:w039",
+        "public_2p4_level2_zmean4:pherc0139-w039"
+      ],
+      "0139:w040": [
+        "native_9p362_level0:w040",
+        "public_2p4_level2_zmean4:pherc0139-w040"
+      ],
+      "0139:w041": [
+        "native_9p362_level0:w041",
+        "public_2p4_level2_zmean4:pherc0139-w041"
+      ],
+      "0139:w043": [
+        "coarse_9p362_level0:pherc0139-w043-c936",
+        "public_2p4_level2_zmean4:pherc0139-w043"
+      ],
+      "0139:w044": [
+        "native_9p362_level0:w044",
+        "public_2p4_level2_zmean4:pherc0139-w028"
+      ],
+      "0814:46527": [
+        "coarse_9p362_level0:pherc0814-46527-c936",
+        "public_2p4_level2_zmean4:pherc0814-46527"
+      ],
+      "0841:pherc0841-ag0144552896": [
+        "coarse_9p366_level0:pherc0841-ag0144552896-c936",
+        "public_2p403_level2_zmean4:pherc0841-ag0144552896"
+      ],
+      "0841:pherc0841-ag0174252405": [
+        "coarse_9p366_level0:pherc0841-ag0174252405-c936",
+        "public_2p403_level2_zmean4:pherc0841-ag0174252405"
+      ],
+      "0841:pherc0841-w00": [
+        "coarse_9p366_level0:pherc0841-w00-c936",
+        "public_2p403_level2_zmean4:pherc0841-w00"
+      ],
+      "1667:w013": [
+        "dls_7p91_level0:pherc1667-w013-dls791",
+        "public_2p4_level2_zmean4:pherc1667-w013"
+      ],
+      "1667:w018": [
+        "dls_7p91_level0:pherc1667-w018-dls791",
+        "public_2p4_level2_zmean4:pherc1667-w018"
+      ],
+      "1667:w023": [
+        "dls_7p91_level0:pherc1667-w023-dls791",
+        "public_2p4_level2_zmean4:pherc1667-w023"
+      ],
+      "1667:w028": [
+        "public_2p4_level2_zmean4:pherc1667-w028"
+      ],
+      "1667:w029": [
+        "public_2p4_level2_zmean4:pherc1667-w029"
+      ],
+      "1667:w031": [
+        "dls_7p91_level0:pherc1667-w031-dls791",
+        "public_2p4_level2_zmean4:pherc1667-w031"
+      ],
+      "PHerc1667:frag5": [
+        "fragment_3p24_resampled_9p6:frag5"
+      ],
+      "PHercParis1:frag3": [
+        "fragment_3p24_resampled_9p6:frag3"
+      ],
+      "PHercParis1:frag4": [
+        "fragment_3p24_resampled_9p6:frag4"
+      ],
+      "PHercParis2:frag1": [
+        "fragment_3p24_resampled_9p6:frag1"
+      ],
+      "PHercParis2:frag2": [
+        "fragment_3p24_resampled_9p6:frag2"
+      ],
+      "Paris4:w00": [
+        "dls_7p91_level0:phercparis4-w00-dls791",
+        "public_2p4_level2_zmean4:phercparis4-w00"
+      ],
+      "Paris4:w01": [
+        "public_2p4_level2_zmean4:phercparis4-w01"
+      ],
+      "Paris4:w02": [
+        "public_2p4_level2_zmean4:phercparis4-w02"
+      ],
+      "Paris4:w03": [
+        "public_2p4_level2_zmean4:phercparis4-w03"
+      ],
+      "Paris4:w05": [
+        "public_2p4_level2_zmean4:phercparis4-w05"
+      ],
+      "Paris4:w06": [
+        "public_2p4_level2_zmean4:phercparis4-w06"
+      ],
+      "Paris4:w07": [
+        "public_2p4_level2_zmean4:phercparis4-w07"
+      ],
+      "Paris4:w09": [
+        "dls_7p91_level0:phercparis4-w09-dls791",
+        "public_2p4_level2_zmean4:phercparis4-w09"
+      ]
+    },
+    "seed": 42,
+    "source_patches": 234012,
+    "source_patches_by_physical_segment": {
+      "0009B:pherc0009b-ag0055754487": 3795,
+      "0139:w016": 964,
+      "0139:w017": 1783,
+      "0139:w029": 1165,
+      "0139:w035": 2454,
+      "0139:w039": 1306,
+      "0139:w040": 3768,
+      "0139:w041": 1236,
+      "0139:w043": 1060,
+      "0139:w044": 3188,
+      "0814:46527": 830,
+      "0841:pherc0841-ag0144552896": 1077,
+      "0841:pherc0841-ag0174252405": 1320,
+      "0841:pherc0841-w00": 1980,
+      "1667:w013": 9047,
+      "1667:w018": 37235,
+      "1667:w023": 14573,
+      "1667:w028": 873,
+      "1667:w029": 1394,
+      "1667:w031": 7083,
+      "PHerc1667:frag5": 2634,
+      "PHercParis1:frag3": 2940,
+      "PHercParis1:frag4": 5135,
+      "PHercParis2:frag1": 3450,
+      "PHercParis2:frag2": 11258,
+      "Paris4:w00": 15621,
+      "Paris4:w01": 9074,
+      "Paris4:w02": 5075,
+      "Paris4:w03": 6750,
+      "Paris4:w05": 32553,
+      "Paris4:w06": 12018,
+      "Paris4:w07": 17348,
+      "Paris4:w09": 14025
+    },
+    "source_patches_by_representation": {
+      "coarse_8p64_level0:pherc0009b-ag0055754487-c864": 2100,
+      "coarse_9p362_level0:pherc0139-w016-c936": 396,
+      "coarse_9p362_level0:pherc0139-w017-c936": 913,
+      "coarse_9p362_level0:pherc0139-w029-c936": 600,
+      "coarse_9p362_level0:pherc0139-w043-c936": 548,
+      "coarse_9p362_level0:pherc0814-46527-c936": 351,
+      "coarse_9p366_level0:pherc0841-ag0144552896-c936": 555,
+      "coarse_9p366_level0:pherc0841-ag0174252405-c936": 679,
+      "coarse_9p366_level0:pherc0841-w00-c936": 1016,
+      "dls_7p91_level0:pherc1667-w013-dls791": 5373,
+      "dls_7p91_level0:pherc1667-w018-dls791": 22128,
+      "dls_7p91_level0:pherc1667-w023-dls791": 8663,
+      "dls_7p91_level0:pherc1667-w031-dls791": 4217,
+      "dls_7p91_level0:phercparis4-w00-dls791": 9313,
+      "dls_7p91_level0:phercparis4-w09-dls791": 8369,
+      "fragment_3p24_resampled_9p6:frag1": 3450,
+      "fragment_3p24_resampled_9p6:frag2": 11258,
+      "fragment_3p24_resampled_9p6:frag3": 2940,
+      "fragment_3p24_resampled_9p6:frag4": 5135,
+      "fragment_3p24_resampled_9p6:frag5": 2634,
+      "native_9p362_level0:w035": 1247,
+      "native_9p362_level0:w039": 677,
+      "native_9p362_level0:w040": 1928,
+      "native_9p362_level0:w041": 628,
+      "native_9p362_level0:w044": 1306,
+      "public_2p401_level2_zmean4:pherc0009b-ag0055754487": 1695,
+      "public_2p403_level2_zmean4:pherc0841-ag0144552896": 522,
+      "public_2p403_level2_zmean4:pherc0841-ag0174252405": 641,
+      "public_2p403_level2_zmean4:pherc0841-w00": 964,
+      "public_2p4_level2_zmean4:pherc0139-w016": 568,
+      "public_2p4_level2_zmean4:pherc0139-w017": 870,
+      "public_2p4_level2_zmean4:pherc0139-w028": 1882,
+      "public_2p4_level2_zmean4:pherc0139-w029": 565,
+      "public_2p4_level2_zmean4:pherc0139-w035": 1207,
+      "public_2p4_level2_zmean4:pherc0139-w039": 629,
+      "public_2p4_level2_zmean4:pherc0139-w040": 1840,
+      "public_2p4_level2_zmean4:pherc0139-w041": 608,
+      "public_2p4_level2_zmean4:pherc0139-w043": 512,
+      "public_2p4_level2_zmean4:pherc0814-46527": 479,
+      "public_2p4_level2_zmean4:pherc1667-w013": 3674,
+      "public_2p4_level2_zmean4:pherc1667-w018": 15107,
+      "public_2p4_level2_zmean4:pherc1667-w023": 5910,
+      "public_2p4_level2_zmean4:pherc1667-w028": 873,
+      "public_2p4_level2_zmean4:pherc1667-w029": 1394,
+      "public_2p4_level2_zmean4:pherc1667-w031": 2866,
+      "public_2p4_level2_zmean4:phercparis4-w00": 6308,
+      "public_2p4_level2_zmean4:phercparis4-w01": 9074,
+      "public_2p4_level2_zmean4:phercparis4-w02": 5075,
+      "public_2p4_level2_zmean4:phercparis4-w03": 6750,
+      "public_2p4_level2_zmean4:phercparis4-w05": 32553,
+      "public_2p4_level2_zmean4:phercparis4-w06": 12018,
+      "public_2p4_level2_zmean4:phercparis4-w07": 17348,
+      "public_2p4_level2_zmean4:phercparis4-w09": 5656
+    },
+    "source_patches_by_scroll": {
+      "0009B": 3795,
+      "0139": 16924,
+      "0814": 830,
+      "0841": 4377,
+      "1667": 70205,
+      "Paris4": 112464,
+      "fragments": 25417
+    },
+    "strategy": "fixed_scroll_prior_stratified",
+    "target_fraction": {
+      "0009B": 0.125,
+      "0139": 0.3125,
+      "0814": 0.03125,
+      "0841": 0.109375,
+      "1667": 0.21875,
+      "Paris4": 0.109375,
+      "fragments": 0.09375
+    },
+    "target_per_batch": {
+      "0009B": 8,
+      "0139": 20,
+      "0814": 2,
+      "0841": 7,
+      "1667": 14,
+      "Paris4": 7,
+      "fragments": 6
+    }
+  },
+  "training_step_completed": 40200
+}

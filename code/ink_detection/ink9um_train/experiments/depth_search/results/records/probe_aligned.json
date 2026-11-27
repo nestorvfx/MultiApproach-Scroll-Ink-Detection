@@ -1,0 +1,66 @@
+[
+ {
+  "sign": -1.0,
+  "delta_planes": 0.0,
+  "exact_share": 0.7169,
+  "within_1": 0.9323,
+  "max_diff": 30,
+  "mean_abs_diff": 0.4389,
+  "kind": "aligned",
+  "key": "pherc0139-w016",
+  "tile_yx": [
+   14080,
+   13824
+  ],
+  "official_planes": 109,
+  "valid_px": 16384
+ },
+ {
+  "sign": -1.0,
+  "delta_planes": 0.0,
+  "exact_share": 0.4683,
+  "within_1": 0.7819,
+  "max_diff": 56,
+  "mean_abs_diff": 1.2638,
+  "kind": "aligned",
+  "key": "pherc0814-46527",
+  "tile_yx": [
+   3840,
+   6144
+  ],
+  "official_planes": 109,
+  "valid_px": 16384
+ },
+ {
+  "sign": -1.0,
+  "delta_planes": 0.0,
+  "exact_share": 0.4113,
+  "within_1": 0.7264,
+  "max_diff": 102,
+  "mean_abs_diff": 1.5586,
+  "kind": "aligned",
+  "key": "pherc1667-w029",
+  "tile_yx": [
+   18304,
+   16512
+  ],
+  "official_planes": 109,
+  "valid_px": 16384
+ },
+ {
+  "sign": -1.0,
+  "delta_planes": 0.0,
+  "exact_share": 0.4098,
+  "within_1": 0.7035,
+  "max_diff": 60,
+  "mean_abs_diff": 1.5311,
+  "kind": "aligned",
+  "key": "phercparis4-w02",
+  "tile_yx": [
+   16768,
+   22784
+  ],
+  "official_planes": 109,
+  "valid_px": 16384
+ }
+]

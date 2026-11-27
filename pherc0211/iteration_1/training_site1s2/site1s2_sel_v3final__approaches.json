@@ -1,0 +1,304 @@
+{
+ "iteration": 1,
+ "model": "D",
+ "ink9um_iteration": 1,
+ "panels": [
+  "A: 256 px, 9 \u00b5m all1-w256, ckpt 35k, plain + 180\u00b0, iteration 1 (fine-tuned)",
+  "A's rules: certain ink (green, >= 0.75: 44.994 mm\u00b2), very likely (orange, >= 0.6: 85.47 mm\u00b2), no ink (red, <= 0.28 within \u00b1 0.27 mm: 13%)",
+  "B: 128 px, 9 \u00b5m all1-p128, ckpt 35k, plain + 180\u00b0, iteration 1 (fine-tuned)",
+  "B's rules: certain ink (green, >= 0.743: 34.099 mm\u00b2), very likely (orange, >= 0.6: 84.807 mm\u00b2), no ink (red, <= 0.307 within \u00b1 0.27 mm: 8%)",
+  "C: 256 px pretrained, 9 \u00b5m all1-w256-pt1, avg 20k-30k, 180\u00b0 + vertical flip, iteration 0",
+  "C's rules: certain ink (green, >= 0.765: 8.166 mm\u00b2), very likely (orange, >= 0.665: 29.597 mm\u00b2), no ink (red, <= 0.27 within \u00b1 0.27 mm: 3%)",
+  "D: 1667 network, 9 \u00b5m all1-r3d50, greedy 5k+20k+25k, plain + depth \u00d71.25 + 180\u00b0, iteration 1 (fine-tuned)",
+  "D's rules: certain ink (green, >= 0.75: 35.01 mm\u00b2), very likely (orange, >= 0.615: 73.758 mm\u00b2), no ink (red, <= 0.26 within \u00b1 0.27 mm: 17%)",
+  "E: mean of A (iteration 1), B (iteration 1), C (as stored), D (iteration 1), iteration 1",
+  "E's rules: certain ink (green, >= 0.7: 32.447 mm\u00b2), very likely (orange, >= 0.6: 62.772 mm\u00b2), no ink (red, <= 0.3 within \u00b1 0.27 mm: 13%)",
+  "D1: 1667 network + geometric augmentation, avg 20k-25k, mean of 20 views, iteration 1 (fine-tuned)",
+  "D1's rules: certain ink (green, >= 0.785: 0.853 mm\u00b2), very likely (orange, >= 0.625: 60.779 mm\u00b2), no ink (red, <= 0.245 within \u00b1 0.27 mm: 0%)",
+  "F: A, B, C, D, E, D1's green and red added up, light = 1 approach ... dark = all 6: green by 1 / ... / 6: 18.522 / 9.877 / 9.88 / 12.561 / 6.86 / 0.518 mm\u00b2 (any 58.218, sum of the greens 155.569); red by 1 / ... / 6: 53.548 / 23.449 / 18.763 / 13.468 / 3.073 / 0.165 mm\u00b2 (any 112.467); magenta = green by some, red by others: 0.413 mm\u00b2"
+ ],
+ "image": {
+  "scale": 0.25,
+  "size": [
+   2192,
+   2708
+  ],
+  "grid": [
+   4,
+   4
+  ],
+  "band": 41
+ },
+ "drawable_panels": [
+  0,
+  2,
+  4,
+  6,
+  8,
+  10
+ ],
+ "tier_sums": {
+  "approaches": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "D1"
+  ],
+  "green_by_count_mm2": {
+   "1": 18.522,
+   "2": 9.877,
+   "3": 9.88,
+   "4": 12.561,
+   "5": 6.86,
+   "6": 0.518
+  },
+  "green_any_mm2": 58.218,
+  "green_sum_mm2": 155.569,
+  "red_by_count_mm2": {
+   "1": 53.548,
+   "2": 23.449,
+   "3": 18.763,
+   "4": 13.468,
+   "5": 3.073,
+   "6": 0.165
+  },
+  "red_any_mm2": 112.467,
+  "conflict_mm2": 0.413
+ },
+ "a": {
+  "mean_prob": 0.3791164457798004,
+  "share_above_0.5": 0.24058892371626178
+ },
+ "display": "each map's within-sheet rank: black up to quantile 0.5, white from 0.995, power 2.0 between",
+ "a_cut": {
+  "nominal_fdr": 0.01,
+  "cut": 0.9995813965797424,
+  "share_of_sheet": 0.00084,
+  "decoy_share": 0.0
+ },
+ "top1pct_overlap": {
+  "ink9um | B": 0.1402,
+  "ink9um | C": 0.1193,
+  "ink9um | D": 0.267,
+  "ink9um | E": 0.2382,
+  "ink9um | D1": 0.2057,
+  "B | C": 0.1831,
+  "B | D": 0.1624,
+  "B | E": 0.3432,
+  "B | D1": 0.225,
+  "C | D": 0.2219,
+  "C | E": 0.5988,
+  "C | D1": 0.3819,
+  "D | E": 0.407,
+  "D | D1": 0.385,
+  "E | D1": 0.4484
+ },
+ "approaches": {
+  "A": {
+   "id": "ink9um",
+   "iteration": 1,
+   "views": [
+    "base",
+    "rot180"
+   ],
+   "certain": {
+    "rule": "A's probability smoothed 0.05 mm",
+    "almost_certain": 0.75,
+    "likely": 0.6,
+    "almost_certain_mm2": 44.994,
+    "likely_mm2": 85.47,
+    "no_ink_rule": "A's probability at most 0.28 within \u00b1 0.27 mm",
+    "no_ink": 0.28,
+    "no_ink_radius_mm": 0.27,
+    "no_ink_mm2": 52.693,
+    "no_ink_share": 0.1266
+   },
+   "rules_own": true,
+   "cut": {
+    "nominal_fdr": 0.01,
+    "cut": null,
+    "share_of_sheet": 0.0,
+    "decoy_share": 0.0
+   },
+   "mean_prob": 0.39594775438308716,
+   "share_above_0.5": 0.2672887163944278
+  },
+  "B": {
+   "id": "B",
+   "iteration": 1,
+   "views": [
+    "base",
+    "rot180"
+   ],
+   "certain": {
+    "rule": "B's probability smoothed 0.05 mm",
+    "almost_certain": 0.743,
+    "likely": 0.6,
+    "almost_certain_mm2": 34.099,
+    "likely_mm2": 84.807,
+    "no_ink_rule": "B's probability at most 0.307 within \u00b1 0.27 mm",
+    "no_ink": 0.307,
+    "no_ink_radius_mm": 0.27,
+    "no_ink_mm2": 34.807,
+    "no_ink_share": 0.0836
+   },
+   "rules_own": true,
+   "cut": {
+    "nominal_fdr": 0.01,
+    "cut": 0.9997798800468445,
+    "share_of_sheet": 0.00044,
+    "decoy_share": 0.0
+   },
+   "mean_prob": 0.41274765133857727,
+   "share_above_0.5": 0.28749006661840526
+  },
+  "C": {
+   "id": "C",
+   "iteration": 0,
+   "views": [
+    "rot180",
+    "flipy"
+   ],
+   "certain": {
+    "rule": "C's probability smoothed 0.05 mm",
+    "almost_certain": 0.765,
+    "likely": 0.665,
+    "almost_certain_mm2": 8.166,
+    "likely_mm2": 29.597,
+    "no_ink_rule": "C's probability at most 0.27 within \u00b1 0.27 mm",
+    "no_ink": 0.27,
+    "no_ink_radius_mm": 0.27,
+    "no_ink_mm2": 13.58,
+    "no_ink_share": 0.0326
+   },
+   "rules_own": true,
+   "cut": {
+    "nominal_fdr": 0.01,
+    "cut": 0.9906140565872192,
+    "share_of_sheet": 0.0186,
+    "decoy_share": 0.00018
+   },
+   "mean_prob": 0.36837321519851685,
+   "share_above_0.5": 0.1776328672698077
+  },
+  "D": {
+   "id": "D",
+   "iteration": 1,
+   "views": [
+    "base",
+    "rs1.25_0.8",
+    "rot180"
+   ],
+   "certain": {
+    "rule": "D's probability smoothed 0.05 mm",
+    "almost_certain": 0.75,
+    "likely": 0.615,
+    "almost_certain_mm2": 35.01,
+    "likely_mm2": 73.758,
+    "no_ink_rule": "D's probability at most 0.26 within \u00b1 0.27 mm",
+    "no_ink": 0.26,
+    "no_ink_radius_mm": 0.27,
+    "no_ink_mm2": 71.976,
+    "no_ink_share": 0.1729
+   },
+   "rules_own": true,
+   "cut": {
+    "nominal_fdr": 0.01,
+    "cut": 0.9995813965797424,
+    "share_of_sheet": 0.00084,
+    "decoy_share": 0.0
+   },
+   "mean_prob": 0.3810774087905884,
+   "share_above_0.5": 0.24167585780830123
+  },
+  "E": {
+   "id": "E",
+   "iteration": 1,
+   "views": [
+    "mean"
+   ],
+   "certain": {
+    "rule": "E's probability smoothed 0.05 mm",
+    "almost_certain": 0.7,
+    "likely": 0.6,
+    "almost_certain_mm2": 32.447,
+    "likely_mm2": 62.772,
+    "no_ink_rule": "E's probability at most 0.3 within \u00b1 0.27 mm",
+    "no_ink": 0.3,
+    "no_ink_radius_mm": 0.27,
+    "no_ink_mm2": 53.489,
+    "no_ink_share": 0.1285
+   },
+   "rules_own": true,
+   "cut": {
+    "nominal_fdr": 0.01,
+    "cut": 0.9851197600364685,
+    "share_of_sheet": 0.02981,
+    "decoy_share": 0.00026
+   },
+   "mean_prob": 0.3895364999771118,
+   "share_above_0.5": 0.23011354902721293
+  },
+  "D1": {
+   "id": "D1",
+   "iteration": 1,
+   "views": [
+    "base",
+    "rot90",
+    "rot180",
+    "rot270",
+    "flipx",
+    "flipy",
+    "transpose",
+    "transverse",
+    "xy0.8",
+    "xy0.9",
+    "xy1.15",
+    "xy1.3",
+    "rs1.25_0.8",
+    "rs0.85_1",
+    "rs1.15_1",
+    "dz-2",
+    "dz-1",
+    "dz1",
+    "dz2",
+    "blur0.8"
+   ],
+   "certain": {
+    "rule": "D1's probability smoothed 0.05 mm",
+    "almost_certain": 0.785,
+    "likely": 0.625,
+    "almost_certain_mm2": 0.853,
+    "likely_mm2": 60.779,
+    "no_ink_rule": "D1's probability at most 0.245 within \u00b1 0.27 mm",
+    "no_ink": 0.245,
+    "no_ink_radius_mm": 0.27,
+    "no_ink_mm2": 0.42,
+    "no_ink_share": 0.001
+   },
+   "rules_own": true,
+   "cut": {
+    "nominal_fdr": 0.01,
+    "cut": 0.9965144991874695,
+    "share_of_sheet": 0.00691,
+    "decoy_share": 7e-05
+   },
+   "mean_prob": 0.3836889863014221,
+   "share_above_0.5": 0.21966133643621222
+  }
+ },
+ "certain": {
+  "rule": "D's probability smoothed 0.05 mm",
+  "almost_certain": 0.75,
+  "likely": 0.615,
+  "almost_certain_mm2": 35.01,
+  "likely_mm2": 73.758,
+  "no_ink_rule": "D's probability at most 0.26 within \u00b1 0.27 mm",
+  "no_ink": 0.26,
+  "no_ink_radius_mm": 0.27,
+  "no_ink_mm2": 71.976,
+  "no_ink_share": 0.1729
+ }
+}

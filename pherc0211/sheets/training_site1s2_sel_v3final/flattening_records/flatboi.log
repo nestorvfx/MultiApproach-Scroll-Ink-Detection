@@ -1,0 +1,115 @@
+Using SLIM energy: symmetric_dirichlet  (max_iter=50, tol=0)
+Threading env: PASTIX_NUM_THREADS=<unset, PaStiX auto via hwloc>, OMP_NUM_THREADS=26, hardware_concurrency=32
+Starting metrics from VC3D flattening -- L2(mean): 0.999288, L2(median): 0.995111, Linf: 3.25408, Area Error: 0.0230462
+PROGRESS 0/50
+[pastix] IPARM_THREAD_NBR=32 (matrix n=376112, lower_nnz=2812880)
+[it 1] E = 8.00344
+PROGRESS 1/50
+[it 2] E = 8.00248
+PROGRESS 2/50
+[it 3] E = 8.00233
+PROGRESS 3/50
+[it 4] E = 8.00228
+PROGRESS 4/50
+[it 5] E = 8.00225
+PROGRESS 5/50
+[it 6] E = 8.00224
+PROGRESS 6/50
+[it 7] E = 8.00224
+PROGRESS 7/50
+[it 8] E = 8.00224
+PROGRESS 8/50
+[it 9] E = 8.00223
+PROGRESS 9/50
+[it 10] E = 8.00223
+PROGRESS 10/50
+[it 11] E = 8.00223
+PROGRESS 11/50
+[it 12] E = 8.00223
+PROGRESS 12/50
+[it 13] E = 8.00223
+PROGRESS 13/50
+[it 14] E = 8.00223
+PROGRESS 14/50
+[it 15] E = 8.00223
+PROGRESS 15/50
+[it 16] E = 8.00223
+PROGRESS 16/50
+[it 17] E = 8.00223
+PROGRESS 17/50
+[it 18] E = 8.00223
+PROGRESS 18/50
+[it 19] E = 8.00223
+PROGRESS 19/50
+[it 20] E = 8.00223
+PROGRESS 20/50
+  stretch: L2(mean)=1.00014, L2(median)=0.999015, Linf=1.53327, AreaErr=0.00927261
+[it 21] E = 8.00223
+PROGRESS 21/50
+[it 22] E = 8.00223
+PROGRESS 22/50
+[it 23] E = 8.00223
+PROGRESS 23/50
+[it 24] E = 8.00223
+PROGRESS 24/50
+[it 25] E = 8.00223
+PROGRESS 25/50
+[it 26] E = 8.00223
+PROGRESS 26/50
+[it 27] E = 8.00223
+PROGRESS 27/50
+[it 28] E = 8.00223
+PROGRESS 28/50
+[it 29] E = 8.00223
+PROGRESS 29/50
+[it 30] E = 8.00223
+PROGRESS 30/50
+[it 31] E = 8.00223
+PROGRESS 31/50
+[it 32] E = 8.00223
+PROGRESS 32/50
+[it 33] E = 8.00223
+PROGRESS 33/50
+[it 34] E = 8.00223
+PROGRESS 34/50
+[it 35] E = 8.00223
+PROGRESS 35/50
+[it 36] E = 8.00223
+PROGRESS 36/50
+[it 37] E = 8.00223
+PROGRESS 37/50
+[it 38] E = 8.00223
+PROGRESS 38/50
+[it 39] E = 8.00223
+PROGRESS 39/50
+[it 40] E = 8.00223
+PROGRESS 40/50
+  stretch: L2(mean)=1.00014, L2(median)=0.999026, Linf=1.53319, AreaErr=0.00927093
+[it 41] E = 8.00223
+PROGRESS 41/50
+[it 42] E = 8.00223
+PROGRESS 42/50
+[it 43] E = 8.00223
+PROGRESS 43/50
+[it 44] E = 8.00223
+PROGRESS 44/50
+[it 45] E = 8.00223
+PROGRESS 45/50
+[it 46] E = 8.00223
+PROGRESS 46/50
+[it 47] E = 8.00223
+PROGRESS 47/50
+[it 48] E = 8.00223
+PROGRESS 48/50
+[it 49] E = 8.00223
+PROGRESS 49/50
+[it 50] E = 8.00223
+PROGRESS 50/50
+Final stretch -- L2(mean): 1.00014, L2(median): 0.999028, Linf: 1.53319, Area Error: 0.00927089
+Wrote: "/workspace/flat/work/site1s2_sel_v3final/s_energies_flatboi.txt"
+Wrote: "/workspace/flat/work/site1s2_sel_v3final/s_flatboi.obj"
+Wrote heatmap (PNG): "/workspace/flat/work/site1s2_sel_v3final/s_heat_L2.png"
+Wrote heatmap (PNG): "/workspace/flat/work/site1s2_sel_v3final/s_heat_Linf.png"
+Wrote heatmap (PNG): "/workspace/flat/work/site1s2_sel_v3final/s_heat_kappa.png"
+Wrote heatmap (PNG): "/workspace/flat/work/site1s2_sel_v3final/s_heat_logarea.png"
+Wrote: /workspace/flat/work/site1s2_sel_v3final/s_heat_ranges.txt

@@ -1,0 +1,61 @@
+{
+ "_about": "The papyrus A and the 128-px model were evaluated on (ink9um_train all1 sentinel). Whole-segment bounding boxes + margin become configs/exclusions.json (`ink256pt exclusions`). Mesh paths: docs/DATA_SOURCES.md \u00a74. Fragment 6 has no CT in the bucket (never read).",
+ "margin_mm": 2.0,
+ "items": [
+  {
+   "name": "PHerc0139 w016 (official validation region; S3 segment 20250108000004-w029_2025010827)",
+   "meshes": [
+    {
+     "volume_id": "20250728140407",
+     "level0_um": "9.362",
+     "mesh_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/segments/20250108000004-w029_2025010827/mesh/20250108000004-on-20250728140407-9.362um.tifxyz"
+    }
+   ]
+  },
+  {
+   "name": "PHerc0814 46527 (official validation region)",
+   "meshes": [
+    {
+     "volume_id": "20250804134230",
+     "level0_um": "9.362",
+     "mesh_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0814/segments/20260226000000-46527_2um_try2/mesh/20260226000000-on-20250804134230-9.362um.tifxyz"
+    },
+    {
+     "volume_id": "20260309142202",
+     "level0_um": "2.399",
+     "mesh_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0814/segments/20260226000000-46527_2um_try2/mesh/20260226000000-on-20260309142202-2.399um.tifxyz"
+    }
+   ]
+  },
+  {
+   "name": "PHerc1667 w029 (official validation region)",
+   "meshes": [
+    {
+     "volume_id": "20251217075048",
+     "level0_um": "2.399",
+     "mesh_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/segments/20251212185248-w029_20251212185248662_flatboi/mesh/20251212185248-on-20251217075048-2.399um.tifxyz"
+    },
+    {
+     "volume_id": "20231117161658",
+     "level0_um": "7.91",
+     "mesh_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/segments/20251212185248-w029_20251212185248662_flatboi/mesh/20251212185248-on-20231117161658-7.91um.tifxyz"
+    }
+   ]
+  },
+  {
+   "name": "PHerc Paris 4 w02 (whole surface, every scan)",
+   "meshes": [
+    {
+     "volume_id": "20260411134726",
+     "level0_um": "2.4",
+     "mesh_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHercParis4/segments/20231031143852/mesh/20231031143852-on-20260411134726-2.4um.tifxyz"
+    },
+    {
+     "volume_id": "20230205180739",
+     "level0_um": "7.91",
+     "mesh_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHercParis4/segments/20231031143852/mesh/20231031143852-on-20230205180739-7.91um.tifxyz"
+    }
+   ]
+  }
+ ]
+}

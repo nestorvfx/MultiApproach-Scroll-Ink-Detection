@@ -1,0 +1,8 @@
+=== A
+[combo 17:26:44] A green step 1: blur0.8 green 0.2712 red 0.0130 thr {'green': 0.755, 'orange': 0.635, 'red': 0.25}
+[combo 17:28:11] A green step 2: blur0.8+xy0.8 green 0.3555 red 0.0281 thr {'green': 0.73, 'orange': 0.63, 'red': 0.25}
+=== B
+[combo 17:26:44] B green step 1: rs1.25_0.8 green 0.2112 red 0.0158 thr {'green': 0.735, 'orange': 0.65, 'red': 0.27}
+[combo 17:28:10] B green step 2: rs1.25_0.8+transpose green 0.2623 red 0.1176 thr {'green': 0.705, 'orange': 0.59, 'red': 0.295}
+=== C
+=== D

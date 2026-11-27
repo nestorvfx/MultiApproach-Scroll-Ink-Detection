@@ -1,0 +1,4 @@
+# PHerc0211: the held-out sheet QX58 (site 3 sheet 1, never labelled, never trained on) and the training sheet site1s2
+# (site 1 sheet 2, the author's drawing). Every approach: A, B, C, D, E (the mean of A-D) and D1; F adds up their green
+# and red. Read by ink_iter.config (use_sample).
+approaches: [A, B, C, D, E, D1]

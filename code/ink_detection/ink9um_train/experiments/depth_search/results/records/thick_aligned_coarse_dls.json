@@ -1,0 +1,443 @@
+[
+ {
+  "part": "test_region_pherc0139-w016",
+  "kind": "aligned",
+  "source": "pherc0139-w016",
+  "box_yx": [
+   4432,
+   5937,
+   1291,
+   4467
+  ],
+  "render_box_on_part": [
+   256,
+   1249,
+   256,
+   2920
+  ],
+  "scan_level": 1,
+  "planes": 191,
+  "plane_um": 2.399,
+  "official_planes": 109,
+  "pad": 41,
+  "offsets_voxels": [
+   95.0,
+   -95.0
+  ],
+  "seconds": 230,
+  "check": {
+   "exact_share": 0.3526,
+   "within_2": 0.8401,
+   "mean_abs_diff": 1.29,
+   "signed_mean": -0.25,
+   "per_plane_exact": [
+    0.383,
+    0.379,
+    0.371,
+    0.356,
+    0.338,
+    0.319,
+    0.301,
+    0.288,
+    0.281,
+    0.282,
+    0.297,
+    0.328,
+    0.362,
+    0.39,
+    0.405,
+    0.41,
+    0.406,
+    0.395,
+    0.382,
+    0.37,
+    0.361
+   ],
+   "corr_centre": 0.9991
+  }
+ },
+ {
+  "part": "test_region_pherc0814-46527",
+  "kind": "aligned",
+  "source": "pherc0814-46527",
+  "box_yx": [
+   1112,
+   2130,
+   0,
+   1329
+  ],
+  "render_box_on_part": [
+   256,
+   1018,
+   2,
+   1073
+  ],
+  "scan_level": 1,
+  "planes": 191,
+  "plane_um": 2.399,
+  "official_planes": 109,
+  "pad": 41,
+  "offsets_voxels": [
+   95.0,
+   -95.0
+  ],
+  "seconds": 82,
+  "check": {
+   "exact_share": 0.2487,
+   "within_2": 0.7556,
+   "mean_abs_diff": 2.496,
+   "signed_mean": -1.078,
+   "per_plane_exact": [
+    0.259,
+    0.261,
+    0.262,
+    0.262,
+    0.256,
+    0.244,
+    0.232,
+    0.222,
+    0.214,
+    0.206,
+    0.207,
+    0.224,
+    0.247,
+    0.275,
+    0.289,
+    0.287,
+    0.278,
+    0.267,
+    0.255,
+    0.243,
+    0.233
+   ],
+   "corr_centre": 0.9747
+  }
+ },
+ {
+  "part": "test_region_pherc1667-w029",
+  "kind": "aligned",
+  "source": "pherc1667-w029",
+  "box_yx": [
+   2598,
+   5685,
+   4405,
+   7731
+  ],
+  "render_box_on_part": [
+   256,
+   2831,
+   256,
+   3070
+  ],
+  "scan_level": 1,
+  "planes": 191,
+  "plane_um": 2.399,
+  "official_planes": 109,
+  "pad": 41,
+  "offsets_voxels": [
+   95.0,
+   -95.0
+  ],
+  "seconds": 677,
+  "check": {
+   "exact_share": 0.319,
+   "within_2": 0.779,
+   "mean_abs_diff": 1.709,
+   "signed_mean": -0.251,
+   "per_plane_exact": [
+    0.282,
+    0.276,
+    0.269,
+    0.261,
+    0.252,
+    0.245,
+    0.24,
+    0.238,
+    0.24,
+    0.249,
+    0.271,
+    0.308,
+    0.352,
+    0.39,
+    0.413,
+    0.422,
+    0.42,
+    0.411,
+    0.4,
+    0.387,
+    0.375
+   ],
+   "corr_centre": 0.9989
+  }
+ },
+ {
+  "part": "test_block_pherc0139-w016-c936",
+  "kind": "coarse",
+  "source": "pherc0139-w016-c936",
+  "box_yx": [
+   0,
+   1173,
+   0,
+   2460
+  ],
+  "render_box_on_part": [
+   82,
+   1089,
+   0,
+   2460
+  ],
+  "planes": 56,
+  "plane_um": 9.362,
+  "official_planes": 28,
+  "pad": 14,
+  "offsets_voxels": [
+   27.5,
+   -27.5
+  ],
+  "seconds": 50,
+  "check": {
+   "exact_share": 0.4582,
+   "within_2": 0.8411,
+   "mean_abs_diff": 1.546,
+   "signed_mean": 0.014,
+   "per_plane_exact": [
+    0.302,
+    0.316,
+    0.33,
+    0.343,
+    0.358,
+    0.371,
+    0.383,
+    0.396,
+    0.414,
+    0.44,
+    0.484,
+    0.553,
+    0.671,
+    0.865,
+    0.871,
+    0.704,
+    0.612,
+    0.557,
+    0.518,
+    0.485,
+    0.452,
+    0.419,
+    0.389,
+    0.361,
+    0.337,
+    0.317,
+    0.298,
+    0.285
+   ],
+   "corr_centre": 1.0
+  }
+ },
+ {
+  "part": "test_block_pherc0814-46527-c936",
+  "kind": "coarse",
+  "source": "pherc0814-46527-c936",
+  "box_yx": [
+   310,
+   1349,
+   0,
+   1346
+  ],
+  "render_box_on_part": [
+   256,
+   1039,
+   2,
+   1090
+  ],
+  "planes": 56,
+  "plane_um": 9.362,
+  "official_planes": 28,
+  "pad": 14,
+  "offsets_voxels": [
+   27.5,
+   -27.5
+  ],
+  "seconds": 23,
+  "check": {
+   "exact_share": 0.3605,
+   "within_2": 0.7508,
+   "mean_abs_diff": 5.284,
+   "signed_mean": -3.296,
+   "per_plane_exact": [
+    0.197,
+    0.21,
+    0.223,
+    0.237,
+    0.254,
+    0.271,
+    0.29,
+    0.31,
+    0.334,
+    0.367,
+    0.416,
+    0.49,
+    0.607,
+    0.812,
+    0.814,
+    0.62,
+    0.513,
+    0.449,
+    0.403,
+    0.363,
+    0.328,
+    0.294,
+    0.265,
+    0.239,
+    0.219,
+    0.201,
+    0.188,
+    0.178
+   ],
+   "corr_centre": 0.9068
+  }
+ },
+ {
+  "part": "sent_w02_fine_00",
+  "kind": "aligned",
+  "source": "phercparis4-w02",
+  "box_yx": [
+   156,
+   8545,
+   1697,
+   8397
+  ],
+  "render_box_on_part": [
+   256,
+   8379,
+   256,
+   6444
+  ],
+  "scan_level": 1,
+  "planes": 191,
+  "plane_um": 2.399,
+  "official_planes": 109,
+  "pad": 41,
+  "offsets_voxels": [
+   95.0,
+   -95.0
+  ],
+  "seconds": 2876,
+  "check": {
+   "exact_share": 0.3298,
+   "within_2": 0.8454,
+   "mean_abs_diff": 1.32,
+   "signed_mean": -0.25,
+   "per_plane_exact": [
+    0.325,
+    0.316,
+    0.302,
+    0.285,
+    0.27,
+    0.257,
+    0.249,
+    0.249,
+    0.265,
+    0.295,
+    0.335,
+    0.371,
+    0.398,
+    0.412,
+    0.413,
+    0.406,
+    0.391,
+    0.374,
+    0.355,
+    0.337,
+    0.323
+   ],
+   "corr_centre": 0.9991
+  }
+ },
+ {
+  "part": "sent_w02_fine_01",
+  "kind": "aligned",
+  "source": "phercparis4-w02",
+  "box_yx": [
+   6035,
+   8545,
+   8990,
+   11005
+  ],
+  "render_box_on_part": [
+   256,
+   2510,
+   256,
+   2015
+  ],
+  "scan_level": 1,
+  "planes": 191,
+  "plane_um": 2.399,
+  "official_planes": 109,
+  "pad": 41,
+  "offsets_voxels": [
+   95.0,
+   -95.0
+  ],
+  "seconds": 290,
+  "check": {
+   "exact_share": 0.3247,
+   "within_2": 0.8479,
+   "mean_abs_diff": 1.501,
+   "signed_mean": -0.448,
+   "per_plane_exact": [
+    0.331,
+    0.331,
+    0.329,
+    0.318,
+    0.302,
+    0.284,
+    0.264,
+    0.249,
+    0.248,
+    0.267,
+    0.295,
+    0.328,
+    0.361,
+    0.382,
+    0.395,
+    0.395,
+    0.384,
+    0.366,
+    0.347,
+    0.33,
+    0.314
+   ],
+   "corr_centre": 0.9903
+  }
+ },
+ {
+  "part": "sent_w02_dls_00",
+  "kind": "dls",
+  "error": "FileNotFoundError('s5cmd is not on PATH (scripts/setup.sh installs it)')"
+ },
+ {
+  "part": "sent_w02_dls_01",
+  "kind": "dls",
+  "error": "FileNotFoundError('s5cmd is not on PATH (scripts/setup.sh installs it)')"
+ },
+ {
+  "part": "sent_w02_dls_02",
+  "kind": "dls",
+  "error": "FileNotFoundError('s5cmd is not on PATH (scripts/setup.sh installs it)')"
+ },
+ {
+  "part": "sent_w02_dls_03",
+  "kind": "dls",
+  "error": "FileNotFoundError('s5cmd is not on PATH (scripts/setup.sh installs it)')"
+ },
+ {
+  "part": "sent_w02_dls_04",
+  "kind": "dls",
+  "error": "FileNotFoundError('s5cmd is not on PATH (scripts/setup.sh installs it)')"
+ },
+ {
+  "part": "sent_w02_dls_05",
+  "kind": "dls",
+  "error": "FileNotFoundError('s5cmd is not on PATH (scripts/setup.sh installs it)')"
+ }
+]

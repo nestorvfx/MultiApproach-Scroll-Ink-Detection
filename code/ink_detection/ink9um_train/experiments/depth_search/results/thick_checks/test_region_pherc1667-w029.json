@@ -1,0 +1,57 @@
+{
+ "part": "test_region_pherc1667-w029",
+ "kind": "aligned",
+ "source": "pherc1667-w029",
+ "box_yx": [
+  2598,
+  5685,
+  4405,
+  7731
+ ],
+ "render_box_on_part": [
+  256,
+  2831,
+  256,
+  3070
+ ],
+ "scan_level": 1,
+ "planes": 191,
+ "plane_um": 2.399,
+ "official_planes": 109,
+ "pad": 41,
+ "offsets_voxels": [
+  95.0,
+  -95.0
+ ],
+ "seconds": 677,
+ "check": {
+  "exact_share": 0.319,
+  "within_2": 0.779,
+  "mean_abs_diff": 1.709,
+  "signed_mean": -0.251,
+  "per_plane_exact": [
+   0.282,
+   0.276,
+   0.269,
+   0.261,
+   0.252,
+   0.245,
+   0.24,
+   0.238,
+   0.24,
+   0.249,
+   0.271,
+   0.308,
+   0.352,
+   0.39,
+   0.413,
+   0.422,
+   0.42,
+   0.411,
+   0.4,
+   0.387,
+   0.375
+  ],
+  "corr_centre": 0.9989
+ }
+}

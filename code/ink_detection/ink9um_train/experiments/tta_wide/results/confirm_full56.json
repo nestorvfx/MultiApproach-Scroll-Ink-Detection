@@ -1,0 +1,93 @@
+{
+ "production": {
+  "mean": 0.3607,
+  "vs_production": {
+   "diff": 0.0,
+   "se": 0.0
+  }
+ },
+ "mean of symmetries": {
+  "mean": 0.3574,
+  "vs_production": {
+   "diff": -0.0034,
+   "se": 0.0083
+  }
+ },
+ "symmetries: 7th largest of 8": {
+  "mean": 0.3569,
+  "vs_production": {
+   "diff": -0.0039,
+   "se": 0.0093
+  }
+ },
+ "symmetries: min of 8": {
+  "mean": 0.3546,
+  "vs_production": {
+   "diff": -0.0061,
+   "se": 0.0108
+  }
+ },
+ "symmetries: 6th largest of 8": {
+  "mean": 0.3576,
+  "vs_production": {
+   "diff": -0.0031,
+   "se": 0.008
+  }
+ },
+ "rot180": {
+  "mean": 0.3187,
+  "vs_production": {
+   "diff": -0.0421,
+   "se": 0.0198
+  }
+ },
+ "production OR rot180": {
+  "mean": 0.3629,
+  "vs_production": {
+   "diff": 0.0022,
+   "se": 0.0097
+  }
+ },
+ "flipx": {
+  "mean": 0.3364,
+  "vs_production": {
+   "diff": -0.0244,
+   "se": 0.0121
+  }
+ },
+ "production OR flipx": {
+  "mean": 0.3636,
+  "vs_production": {
+   "diff": 0.0029,
+   "se": 0.0069
+  }
+ },
+ "transpose": {
+  "mean": 0.3448,
+  "vs_production": {
+   "diff": -0.0159,
+   "se": 0.0174
+  }
+ },
+ "production OR transpose": {
+  "mean": 0.3677,
+  "vs_production": {
+   "diff": 0.007,
+   "se": 0.01
+  }
+ },
+ "flipy": {
+  "mean": 0.3409,
+  "vs_production": {
+   "diff": -0.0198,
+   "se": 0.0182
+  }
+ },
+ "production OR flipy": {
+  "mean": 0.3699,
+  "vs_production": {
+   "diff": 0.0092,
+   "se": 0.0103
+  }
+ }
+}

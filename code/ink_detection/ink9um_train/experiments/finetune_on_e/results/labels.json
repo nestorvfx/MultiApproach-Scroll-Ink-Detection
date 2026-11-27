@@ -1,0 +1,45 @@
+{
+ "item": "test_frag6",
+ "auto_ink": "E smoothed 0.05 mm >= 0.6 (green + orange)",
+ "ink_share_cap": 0.25,
+ "no_ink_loosen": 0.0,
+ "no_ink_rule": "E <= 0.30 within +-0.27 mm",
+ "compiled": {
+  "ink_partial_mm2": 0.0,
+  "ink_letter_mm2": 0.0,
+  "ink_auto_mm2": 5.556,
+  "no_ink_red_mm2": 0.0,
+  "no_ink_letter_box_mm2": 0.0,
+  "no_ink_auto_mm2": 17.042,
+  "ignored_band_mm2": 0.0,
+  "likely_mm2": 0.0,
+  "ink_mm2": 5.556,
+  "no_ink_mm2": 17.042,
+  "supervised_mm2": 22.597,
+  "strokes": 20,
+  "letters": 0,
+  "marks_in_guard_mm2": 0.0,
+  "marks_outside_surface_mm2": 0.0
+ },
+ "trained": {
+  "ink_mm2": 5.56,
+  "no_ink_mm2": 17.04,
+  "ink_share": 0.246,
+  "ink_px_left_out": 0,
+  "green_mm2": 3.01
+ },
+ "vs_official_labels": {
+  "ink": {
+   "on_official_mm2": 5.56,
+   "correct_pct": 89.9,
+   "covers_pct_of_official": 30.2
+  },
+  "no_ink": {
+   "on_official_mm2": 17.04,
+   "correct_pct": 99.2,
+   "covers_pct_of_official": 9.6
+  },
+  "official_ink_in_train_mm2": 16.56,
+  "official_no_ink_in_train_mm2": 175.71
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "out_dir": "ink_detection_iteration/runs/PHerc0211/iter_01_DB_w4_tta00v2r2_B_ink9um",
+ "recipe": "ink_detection_iteration/villa/vesuvius/src/vesuvius/ink_detection/configs/aligned21_hybrid_3d2d.json",
+ "init_checkpoint": "$INK_MODELS/ink9um_all1-p128/ckpt_035000.pth",
+ "steps": 1000,
+ "learning_rate": 0.002,
+ "warmup_steps": 100,
+ "batch_size": 16,
+ "ema_decay": 0.99,
+ "augmentation": "spatial_only",
+ "depth_jitter": 2,
+ "sample": "PHerc0211",
+ "workers": 16,
+ "supervision_weight_unit": 25,
+ "surfaces": [
+  {
+   "name": "PHerc0211_20250821151803_site1_sheet2_sel_v3final",
+   "render": "ink_detection_iteration/data/renders/PHerc0211/PHerc0211_20250821151803_site1_sheet2_sel_v3final/surface.zarr",
+   "surface_layer": 16,
+   "ink_png": "ink_detection_iteration/runs/PHerc0211/iter_01_DB_w4_tta00v2r2_B_ink9um/labels/PHerc0211_20250821151803_site1_sheet2_sel_v3final/ink.png",
+   "supervision_png": "ink_detection_iteration/runs/PHerc0211/iter_01_DB_w4_tta00v2r2_B_ink9um/labels/PHerc0211_20250821151803_site1_sheet2_sel_v3final/supervision.png",
+   "blank_png": null
+  }
+ ],
+ "seed": 42
+}
